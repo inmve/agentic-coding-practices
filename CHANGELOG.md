@@ -2,6 +2,21 @@
 
 All notable changes to this collection are documented here.
 
+## December 2026
+
+### Added
+- The site is an index of tier lists: one page per list, each with its own address, preview picture and "Make your own".
+- A page for every practice with its definition, scheme and the practitioners' quotes.
+- A list for fun, "What to do when your agent thinks".
+- Ten practices: Grilling, Agent pipeline responsibility, Semantic review of agent-edited prose, Reviewable exceptions to lint rules, Generated glossary, Context profiling, Graph-grounded codebase reasoning, Agent suggestion box, Self-improving harness, Unattended overnight agentic builds.
+
+### Changed
+- A card in a list shows the text; the scheme and the quotes are in the opened card.
+- Tier D reads "not for me".
+
+### Removed
+- The timeline and the introduction.
+
 ## November 19, 2026
 
 ### Changed

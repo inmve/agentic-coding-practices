@@ -1,19 +1,28 @@
 <!-- Generated from data/entries.json. Do not edit by hand. -->
 
-# Agentic software development practices
+# Agentic coding practices and tier lists
 
 Practices from people who build software with agents. Each entry has a definition, dated sources with a verbatim quote and, where there is one, the older practice it grew from. The site and this README are generated from [one JSON file](data/entries.json).
 
-```
-██████   ██████  ██████   ██████
-     ██ ██  ████      ██ ██
- █████  ██ ██ ██  █████  ███████
-██      ████  ██ ██      ██    ██
-███████  ██████  ███████  ██████
- agentic software development survey
+**[Rank them: make your own tier list →](https://inmve.github.io/agentic-coding-practices/)** One list per topic, to share as an image or a link.
+
+Lists: [Planning & prototyping](https://inmve.github.io/agentic-coding-practices/lists/planning-and-prototyping/) · [Coding & debugging](https://inmve.github.io/agentic-coding-practices/lists/coding-and-debugging/) · [Tests and verification](https://inmve.github.io/agentic-coding-practices/lists/tests-and-verification/) · [Review & release](https://inmve.github.io/agentic-coding-practices/lists/review-and-release/) · [Prompts and models](https://inmve.github.io/agentic-coding-practices/lists/prompts-and-models/) · [Agent instructions](https://inmve.github.io/agentic-coding-practices/lists/agent-instructions/) · [Maintaining the agent setup](https://inmve.github.io/agentic-coding-practices/lists/maintaining-the-agent-setup/) · [Context and memory](https://inmve.github.io/agentic-coding-practices/lists/context-and-memory/) · [Parallel work](https://inmve.github.io/agentic-coding-practices/lists/parallel-work/) · [Unattended runs](https://inmve.github.io/agentic-coding-practices/lists/unattended-runs/) · [Steering the agent](https://inmve.github.io/agentic-coding-practices/lists/steering-the-agent/) · [Staying hands-on](https://inmve.github.io/agentic-coding-practices/lists/staying-hands-on/) · [Approaches](https://inmve.github.io/agentic-coding-practices/lists/approaches/) · [Review rules](https://inmve.github.io/agentic-coding-practices/lists/review-rules/) · [Risk and ownership](https://inmve.github.io/agentic-coding-practices/lists/risk-and-ownership/) · [Contributions to open-source projects](https://inmve.github.io/agentic-coding-practices/lists/contributions-to-open-source-projects/) · [Hiring](https://inmve.github.io/agentic-coding-practices/lists/hiring/) · [What to do while your coding agent works](https://inmve.github.io/agentic-coding-practices/lists/what-to-do-when-your-agent-thinks/) · [Where to spend the tokens left at the end of the week](https://inmve.github.io/agentic-coding-practices/lists/where-to-spend-the-tokens-left-at-the-end-of-the-week/) · [Is it AGI yet?](https://inmve.github.io/agentic-coding-practices/lists/is-it-agi-yet/)
+
+## How to use
+
+Ask your coding agent, in your project, to check your work against these practices.
+
+**Once.** Paste this into your agent:
+
+```text
+Check how I use the practices from https://github.com/inmve/agentic-coding-practices in this project: its code, tests, CI and the agent setup (AGENTS.md, CLAUDE.md, skills, hooks). What do I already do well, and which practices should I catch up on? For each one to catch up on, propose the smallest first step.
 ```
 
-**[Take the Agentic Software Development Survey, 2026 →](https://inmve.github.io/agentic-coding-practices/)** Each section of the site ends with a few questions; everyone’s answers go up on 1 December.
+**Every week.** Ask for the same review on a schedule, so you see what changed:
+
+```text
+Every week, review how I use the practices from https://github.com/inmve/agentic-coding-practices in this project. Keep the review in docs/practices-review.md: what I do well, what I should catch up on, and what changed since last week.
+```
 
 Inside every section the newest practices come first.
 
@@ -49,6 +58,15 @@ Inside every section the newest practices come first.
 <tr>
 <td width="50%" valign="top">
 
+**Grilling**
+
+Before acting on a plan, the agent interviews the developer about it to resolve what is ambiguous.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/grilling).
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://inmve.github.io/agentic-coding-practices/#self-contained-task-with-proof/play"><img src="figures/self-contained-task-with-proof.svg" width="400" alt="Example scheme: Self-contained task with proof"></a>
 
 **Self-contained task with proof**
@@ -60,6 +78,8 @@ Sources: [Addy Osmani, 2026-10-06](https://claude.dev/blog/claude-code-in-the-cl
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#self-contained-task-with-proof/play)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#confidence-markers-on-extracted-facts/play"><img src="figures/confidence-markers-on-extracted-facts.svg" width="400" alt="Example scheme: Confidence markers on extracted facts"></a>
@@ -73,8 +93,6 @@ Sources: [Shashank Mishra, 2026-07-13](https://www.thoughtworks.com/insights/art
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#confidence-markers-on-extracted-facts/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#source-traceability"><img src="figures/source-traceability.svg" width="400" alt="Example scheme: Source traceability"></a>
@@ -86,6 +104,8 @@ Every fact the agent extracts from legacy code carries a file:line reference bac
 Sources: [Shashank Mishra, 2026-07-13](https://www.thoughtworks.com/insights/articles/ai-assisted-migration-lessons).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#visual-iteration-technique/play"><img src="figures/visual-iteration-technique.svg" width="400" alt="Example scheme: Screenshot iteration"></a>
@@ -99,8 +119,6 @@ Sources: [kent-tokyo, 2026-06-03](https://dev.to/kent-tokyo/what-i-do-before-let
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#visual-iteration-technique/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Throwaway editor with export**
@@ -110,6 +128,8 @@ The agent builds a disposable interface for editing something by hand, and the i
 Sources: [Thariq Shihipar, 2026-05-20](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#plan-first-before-coding/play"><img src="figures/plan-first-before-coding.svg" width="400" alt="Example scheme: Plan before code"></a>
@@ -123,8 +143,6 @@ Sources: [Indragie Karunaratne, 2025-07-01](https://www.indragie.com/blog/i-ship
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#plan-first-before-coding/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#prototype-first-development/play"><img src="figures/prototype-first-development.svg" width="400" alt="Example scheme: Generated prototype"></a>
@@ -140,6 +158,8 @@ Roots: Spike solution.
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#prototype-first-development/play)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Choose boring technology** (2015)
@@ -149,8 +169,6 @@ A team spends a small, fixed number of “innovation tokens” on new technologi
 Sources: [Dan McKinley, 2015-03-30](https://mcfunley.com/choose-boring-technology); [Simon Willison, 2025-03-11](https://simonwillison.net/2025/Mar/11/using-llms-for-code/).
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Tracer bullets** (1999)
@@ -160,6 +178,8 @@ A developer first builds a small end-to-end slice of functionality that touches 
 Sources: [Matt Pocock, 2026-01-22](https://www.aihero.dev/tracer-bullets); [Andy Hunt and Dave Thomas, 1999-01-01](https://www.artima.com/articles/tracer-bullets-and-prototypes).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Spec walkthrough with the reviewer**
@@ -169,8 +189,6 @@ Before the agent writes code, the author walks the future pull request reviewer 
 Sources: [Dex](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md).
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Spike solution**
@@ -180,6 +198,8 @@ Before building, a team writes the smallest throwaway program that shows whether
 Sources: [Ward Cunningham](http://c2.com/xp/SpikeSolution.html); [Alex Grebenyuk, 2025-06-23](https://kean.github.io/post/experiencing-claude-code).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#vertical-slices-for-agents"><img src="figures/vertical-slices-for-agents.svg" width="400" alt="Example scheme: Vertical slices in agent work plans"></a>
@@ -193,6 +213,7 @@ Sources: [shinpr](https://github.com/shinpr/claude-code-workflows); [Dex](https:
 Roots: Tracer bullets (1999).
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -462,6 +483,17 @@ Sources: [Raymond Wang, Sam Attard, and Issac G., 2026-09-23](https://claude.dev
 </td>
 <td width="50%" valign="top">
 
+**Reviewable exceptions to lint rules**
+
+The lint message allows the agent to raise a threshold slightly when it finds a refactoring unnecessary or impossible in a particular case.
+
+Sources: [Birgitta Böckeler, 2026-05-27](https://martinfowler.com/articles/sensors-for-coding-agents.html).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://inmve.github.io/agentic-coding-practices/#test-driven-development-ai/play"><img src="figures/test-driven-development-ai.svg" width="400" alt="Example scheme: Tests before agent code"></a>
 
 **Tests before agent code**
@@ -475,8 +507,6 @@ Roots: Test-driven development (2002).
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#test-driven-development-ai/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#mutation-testing-of-agent-written-tests/play"><img src="figures/mutation-testing-of-agent-written-tests.svg" width="400" alt="Example scheme: Mutation testing of agent-written tests"></a>
@@ -492,6 +522,8 @@ Roots: Mutation testing.
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#mutation-testing-of-agent-written-tests/play)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#browser-verification-by-agent/play"><img src="figures/browser-verification-by-agent.svg" width="400" alt="Example scheme: Browser checks by an agent"></a>
@@ -505,8 +537,6 @@ Sources: [Abhishek Ray, 2026-03-10](https://www.claudecodecamp.com/p/i-m-buildin
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#browser-verification-by-agent/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#ci-rounds-cap/play"><img src="figures/ci-rounds-cap.svg" width="400" alt="Example scheme: Cap on CI rounds per agent run"></a>
@@ -520,6 +550,8 @@ Sources: [Alistair Gray, 2026-02-09](https://stripe.dev/blog/minions-stripes-one
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#ci-rounds-cap/play)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#agent-readable-test-output"><img src="figures/agent-readable-test-output.svg" width="400" alt="Example scheme: Agent-readable test output"></a>
@@ -531,8 +563,6 @@ Test output is kept short for the agent, a few lines on screen and the details i
 Sources: [Nicholas Carlini, 2026-02-05](https://www.anthropic.com/engineering/building-c-compiler); [Liz Fong-Jones, 2026-07-16](https://www.honeycomb.io/blog/ai-amplifies-existing-practices-lessons-ai-first-strategy).
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#known-good-oracle/play"><img src="figures/known-good-oracle.svg" width="400" alt="Example scheme: Known-good oracle"></a>
@@ -546,6 +576,8 @@ Sources: [Nicholas Carlini, 2026-02-05](https://www.anthropic.com/engineering/bu
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#known-good-oracle/play)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#comprehensive-testing-mandate/play"><img src="figures/comprehensive-testing-mandate.svg" width="400" alt="Example scheme: Manual verification of agent code"></a>
@@ -559,8 +591,6 @@ Sources: [Simon Willison, 2025-03-11](https://simonwillison.net/2025/Mar/11/usin
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#comprehensive-testing-mandate/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Test-driven development** (2002)
@@ -570,6 +600,8 @@ A test is written first and shown to fail, the code is then written until the te
 Sources: [Simon Willison](https://simonwillison.net/guides/agentic-engineering-patterns/red-green-tdd/); [Louis Antonopoulos, 2026-01-12](https://thoughtbot.com/blog/prevent-the-robocalypse-with-tdd).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Mutation testing**
@@ -579,12 +611,33 @@ Deliberate faults are introduced into the code to check whether the tests detect
 Sources: [Senko Rašić, 2026-03-22](https://blog.senko.net/improving-ai-generated-tests-using-mutation-testing).
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
 ### Review & release
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+**Agent pipeline responsibility**
+
+The agent reads the build status and logs through its tools and helps fix failures, and pre-push and server-side gates stop it from pushing broken changes.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/agent-pipeline-responsibility).
+
+</td>
+<td width="50%" valign="top">
+
+**Semantic review of agent-edited prose**
+
+When an agent edits a document, a model reports what changed in meaning, such as facts, conflicts, acceptance criteria and scope, on top of the text diff.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/semantic-review-of-ai-edited-prose).
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -678,7 +731,7 @@ Sources: [Addy Osmani, Morgan Westlee Lunt, and Qing Wang, 2026-10-15](https://c
 
 One agent does the work and a second agent, often on a different model, reviews it with the task of finding problems.
 
-Sources: [Anthropic](https://www.anthropic.com/engineering/claude-code-best-practices#:~:text=By%20someone%20who%20didn%E2%80%99t%20write%20the); [Jesse Vincent, 2025-10-05](https://blog.fsck.com/2025/10/05/how-im-using-coding-agents-in-september-2025/#:~:text=I%20typically%20double); [Arpan Patel, 2026-05-26](https://arps18.github.io/posts/claude-code-mastery/); [Thariq Shihipar and Sid Bidasaria, 2026-06-02](https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/); [Zack Deveau, 2026-07-29](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model).
+Sources: [Anthropic](https://www.anthropic.com/engineering/claude-code-best-practices#:~:text=By%20someone%20who%20didn%E2%80%99t%20write%20the); [Jesse Vincent, 2025-10-05](https://blog.fsck.com/2025/10/05/how-im-using-coding-agents-in-september-2025/#:~:text=I%20typically%20double); [Arpan Patel, 2026-05-26](https://arps18.github.io/posts/claude-code-mastery/); [Thariq Shihipar and Sid Bidasaria, 2026-06-02](https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/); [Zack Deveau, 2026-07-29](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model); [Barrett Lattimer, Derek Chong, Ananjan Nandi et al., 2026-12-01](https://agent-sciences.org/blog/ams/).
 
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#adversarial-review/play)
 
@@ -923,11 +976,31 @@ Sources: [Andrey Sitnik and Travis Turner, 2026-05-26](https://evilmartians.com/
 <tr>
 <td width="50%" valign="top">
 
+**Agent suggestion box**
+
+A running agent has a place to report the problems it meets, such as a bug in a tool or a missing dependency.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/agent-suggestion-box).
+
+</td>
+<td width="50%" valign="top">
+
+**Self-improving harness**
+
+Agents analyse execution traces and evaluation feedback and propose or make improvements to the prompts, skills, tools and workflows around the model.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/self-improving-harness).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **Evals for agent instructions**
 
 A team runs the same agent tasks as evals with and without a change to instruction files or documentation and compares the results.
 
-Sources: [Addie Beach, Rui Martins Lacerda, 2026-09-09](https://www.datadoghq.com/blog/ai-development-golden-paths/).
+Sources: [Addie Beach, Rui Martins Lacerda, 2026-09-09](https://www.datadoghq.com/blog/ai-development-golden-paths/); [Barrett Lattimer, Derek Chong, Ananjan Nandi et al., 2026-12-01](https://agent-sciences.org/blog/ams/).
 
 </td>
 <td width="50%" valign="top">
@@ -1010,6 +1083,35 @@ Sources: [Ron Meldiner, 2026-11-04](https://www.faros.ai/blog/how-to-use-ai-sess
 <tr>
 <td width="50%" valign="top">
 
+**Generated glossary**
+
+The agent produces a glossary of specialised vocabulary, with alternative definitions and their contexts where a term is used in different ways.
+
+Sources: [Martin Fowler, 2026-11-12](https://martinfowler.com/bliki/GeneratedGlossary.html).
+
+</td>
+<td width="50%" valign="top">
+
+**Context profiling**
+
+Before optimising, developers analyse where the tokens of their agent sessions go, for example file reads or tool calls.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/context-profiling).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Graph-grounded codebase reasoning**
+
+Code, documentation and their relationships are represented as a graph, and the agent retrieves the relevant part of it as context.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/graph-grounded-codebase-reasoning).
+
+</td>
+<td width="50%" valign="top">
+
 **Shared experiment log**
 
 Agents log every attempted idea and its result, and later agent sessions read the log to see whether an idea was already tried.
@@ -1017,6 +1119,8 @@ Agents log every attempted idea and its result, and later agent sessions read th
 Sources: [Sankalp, 2026-07-08](https://sankalp.bearblog.dev/autoresearch/).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#context-compaction/play"><img src="figures/context-compaction.svg" width="400" alt="Example scheme: Compaction"></a>
@@ -1030,8 +1134,6 @@ Sources: [Arpan Patel, 2026-05-26](https://arps18.github.io/posts/claude-code-ma
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#context-compaction/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Knowledge base from project history**
@@ -1041,6 +1143,8 @@ Agents read the codebase, issues, pull requests and discussion threads and write
 Sources: [.txt, 2026-04-29](https://www.thetypicalset.com/blog/thoughts-on-coding-agents).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Repository knowledge as the system of record**
@@ -1052,8 +1156,6 @@ Sources: [Ryan Lopopolo, 2026-02-11](https://openai.com/index/harness-engineerin
 Roots: Architecture Decision Records (2011).
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#plan-and-progress-file/play"><img src="figures/plan-and-progress-file.svg" width="400" alt="Example scheme: Document & Clear"></a>
@@ -1067,6 +1169,8 @@ Sources: [Shrivu Shankar, 2025-11-02](https://blog.sshh.io/p/how-i-use-every-cla
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#plan-and-progress-file/play)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Context priming with code**
@@ -1076,8 +1180,6 @@ A session starts by placing existing code into the context, and changes are made
 Sources: [Simon Willison, 2025-03-11](https://simonwillison.net/2025/Mar/11/using-llms-for-code/#:~:text=I%20often%20start%20a%20new%20chat).
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Documentation for new libraries**
@@ -1087,6 +1189,8 @@ The agent is given current documentation and examples for a library that is miss
 Sources: [Simon Willison, 2025-03-11](https://simonwillison.net/2025/Mar/11/using-llms-for-code/#:~:text=LLMs%20can%20still%20help%20you%20work%20with%20libraries); [Jude Gao, 2026-01-27](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Architecture Decision Records** (2011)
@@ -1096,6 +1200,7 @@ A team writes down each significant architectural decision as a short record kep
 Sources: [Edy Silva, 2026-10-16](https://blog.codeminer42.com/stale-docs-are-prompt-injection-you-wrote-yourself/).
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -1208,6 +1313,15 @@ Sources: [Javier Ron, Benoit Baudry, Martin Monperrus, 2026-06-18](https://arxiv
 <tr>
 <td width="50%" valign="top">
 
+**Unattended overnight agentic builds**
+
+The team gives an agent a feature-sized piece of work when it leaves for the evening and reviews the result the next morning.
+
+Sources: [Thoughtworks, 2026-11-04](https://www.thoughtworks.com/radar/techniques/unattended-overnight-agentic-builds).
+
+</td>
+<td width="50%" valign="top">
+
 **Observable long-running commands**
 
 Long-running tasks are started in terminal panes, such as tmux panes, that the agent observes in real time, instead of the agent sleeping or setting timeouts while it waits.
@@ -1215,6 +1329,8 @@ Long-running tasks are started in terminal panes, such as tmux panes, that the a
 Sources: [Michael Garfinkle, Mauricio de Meirelles, David Cortes, 2026-10-22](https://shopify.engineering/remote-dev).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#untrusted-content-quarantine/play"><img src="figures/untrusted-content-quarantine.svg" width="400" alt="Example scheme: Quarantine"></a>
@@ -1228,8 +1344,6 @@ Sources: [Thariq Shihipar and Sid Bidasaria, 2026-06-02](https://claude.dev/blog
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#untrusted-content-quarantine/play)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Scheduled agent runs**
@@ -1239,6 +1353,8 @@ Agent tasks run on a schedule without anyone starting them: a nightly review of 
 Sources: [Ryan Lopopolo, 2026-02-11](https://openai.com/index/harness-engineering/); [Anthropic](https://code.claude.com/docs/en/common-workflows); [Addy Osmani, Morgan Westlee Lunt, and Qing Wang, 2026-10-15](https://claude.dev/blog/solving-code-review-at-anthropic/); [Michael Garfinkle, Mauricio de Meirelles, David Cortes, 2026-10-22](https://shopify.engineering/remote-dev); [Georgiana Calancea, 2026-09-10](https://www.deel.com/blog/deel-engineering-rolling-out-with-confidence-pt2/).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Warm environment pool for agents**
@@ -1248,8 +1364,6 @@ A team keeps a pool of prepared machines for agents, with the main branch checke
 Sources: [Michael Garfinkle, Mauricio de Meirelles, David Cortes, 2026-10-22](https://shopify.engineering/remote-dev); [Alistair Gray, 2026-02-09](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents).
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Disposable machine for the agent**
@@ -1259,6 +1373,8 @@ The agent runs with broad permissions on a fresh machine or virtual machine that
 Sources: [Granda, 2026-01-02](https://granda.org/en/2026/01/02/claude-code-on-the-go/); [Harper Reed, 2026-09-22](https://harper.blog/2026/09/22/break-away/); [crawshaw, 2026-02-08](https://crawshaw.io/blog/eight-more-months-of-agents).
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Asynchronous agent work**
@@ -1268,8 +1384,6 @@ The agent works on a task while the developer is busy with something else.
 Sources: [Mitchell Hashimoto, 2025-10-11](https://mitchellh.com/writing/non-trivial-vibing#:~:text=I%20think%20the%20faster); [Granda, 2026-01-02](https://granda.org/en/2026/01/02/claude-code-on-the-go/); [Sankalp, 2026-07-08](https://sankalp.bearblog.dev/autoresearch/).
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://inmve.github.io/agentic-coding-practices/#agent-loop/play"><img src="figures/agent-loop.svg" width="400" alt="Example scheme: Ralph loop"></a>
@@ -1283,6 +1397,8 @@ Sources: [Nicholas Carlini, 2026-02-05](https://www.anthropic.com/engineering/bu
 [▶ Play on the site](https://inmve.github.io/agentic-coding-practices/#agent-loop/play)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Permission-free mode**
@@ -1292,6 +1408,7 @@ The agent's permission prompts are switched off, sometimes inside a container.
 Sources: [Armin Ronacher, 2025-06-12](https://lucumr.pocoo.org/2025/6/12/agentic-coding/#:~:text=I%20disable%20all%20permission%20checks); [Jökull Sólberg, 2025-07-03](https://www.solberg.is/claude-devcontainer).
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
