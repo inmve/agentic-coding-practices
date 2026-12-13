@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orchestrator and workers · Agentic coding practices</title>
+<meta name="description" content="One agent holds the plan, hands subtasks to worker agents and merges their results.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/orchestrator-worker/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Orchestrator and workers">
+<meta property="og:description" content="One agent holds the plan, hands subtasks to worker agents and merges their results.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/orchestrator-worker/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/orchestrator-worker.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Orchestrator and workers: One agent holds the plan, hands subtasks to worker agents and merges their results.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Orchestrator and workers", "description": "One agent holds the plan, hands subtasks to worker agents and merges their results.", "url": "https://inmve.github.io/agentic-coding-practices/p/orchestrator-worker/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Parallel work", "item": "https://inmve.github.io/agentic-coding-practices/lists/parallel-work/"}, {"@type": "ListItem", "position": 3, "name": "Orchestrator and workers", "item": "https://inmve.github.io/agentic-coding-practices/p/orchestrator-worker/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/parallel-work/#orchestrator-worker" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/parallel-work/#orchestrator-worker" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/parallel-work/">Parallel work</a></nav>
+<h1>Orchestrator and workers</h1>
+
+<p class="def">One agent holds the plan, hands subtasks to worker agents and merges their results.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 1800 2000 2300" data-poster="1"><svg viewBox="0 0 560 196">
+  <rect class="box" data-good="3" x="200" y="14" width="160" height="48" fill="#fff" stroke="#111"/>
+  <text x="216" y="43">lead</text>
+  <text x="290" y="43">1 2 3</text>
+  <text class="part d3" x="376" y="43" fill="#2a7d3f" data-on="3">merged</text>
+  <path class="draw" d="M280 62 V96 H100 V128" fill="none" stroke="#111" data-on="1 2"/>
+  <path class="draw" d="M280 62 V128" fill="none" stroke="#111" data-on="1 2"/>
+  <path class="draw" d="M280 62 V96 H460 V128" fill="none" stroke="#111" data-on="1 2"/>
+  <path class="draw" d="M100 130 V96 H280 V64" fill="none" stroke="#2a7d3f" data-on="3"/>
+  <path class="draw" d="M460 130 V96 H280 V64" fill="none" stroke="#2a7d3f" data-on="3"/>
+  <path class="part d2" d="M275 72 L280 64 L285 72" fill="none" stroke="#2a7d3f" data-on="3"/>
+  <rect class="part box d1" x="40" y="130" width="120" height="46" fill="#fff" stroke="#111" data-on="1 2 3"/>
+  <rect class="part box d2" x="220" y="130" width="120" height="46" fill="#fff" stroke="#111" data-on="1 2 3"/>
+  <rect class="part box d3" x="400" y="130" width="120" height="46" fill="#fff" stroke="#111" data-on="1 2 3"/>
+  <text class="part d1" x="54" y="158" data-on="1 2 3">1</text>
+  <text class="part d2" x="234" y="158" data-on="1 2 3">2</text>
+  <text class="part d3" x="414" y="158" data-on="1 2 3">3</text>
+  <rect class="part" x="74" y="148" width="60" height="10" fill="none" stroke="#999" data-on="1 2 3"/>
+  <rect class="part" x="254" y="148" width="60" height="10" fill="none" stroke="#999" data-on="1 2 3"/>
+  <rect class="part" x="434" y="148" width="60" height="10" fill="none" stroke="#999" data-on="1 2 3"/>
+  <rect class="move" x="74" y="148" width="60" height="10" fill="#111" data-t="0:scaleX(0);2:scaleX(1)"/>
+  <rect class="move" x="254" y="148" width="60" height="10" fill="#111" data-t="0:scaleX(0);2:scaleX(1)"/>
+  <rect class="move" x="434" y="148" width="60" height="10" fill="#111" data-t="0:scaleX(0);2:scaleX(1)"/>
+  <text class="part mark d1" x="142" y="158" fill="#2a7d3f" data-on="3">✓</text>
+  <text class="part mark d2" x="322" y="158" fill="#2a7d3f" data-on="3">✓</text>
+  <text class="part mark d3" x="502" y="158" fill="#2a7d3f" data-on="3">✓</text>
+</svg></div><figcaption>Scheme of Orchestrator and workers. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/">“We call this the thin orchestrator pattern: a router that owns sequencing and reliability checks, and leaves every domain decision to specialists.”</blockquote><p class="by">Plawan Rath, Akhil Jindal, Ashwini Verma · <a href="https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/" rel="noopener">The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do</a> · <time datetime="2026-10-19">2026</time></p></li><li><blockquote cite="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/">“Split up a task into many smaller steps, run an agent on each step and then synthesize those results.”</blockquote><p class="by">Thariq Shihipar and Sid Bidasaria · <a href="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/" rel="noopener">A harness for every task: dynamic workflows in Claude Code</a> · <time datetime="2026-06-02">2026</time></p></li><li><blockquote cite="https://cursor.com/blog/scaling-agents">“Planners continuously explore the codebase and create tasks. They can spawn sub-planners for specific areas, making planning itself parallel and recursive.”</blockquote><p class="by">Wilson Lin · <a href="https://cursor.com/blog/scaling-agents" rel="noopener">Scaling long-running autonomous coding</a> · <time datetime="2026-01-14">2026</time></p></li><li><blockquote cite="https://www.anthropic.com/engineering/multi-agent-research-system">“Our Research system uses a multi-agent architecture with an orchestrator-worker pattern, where a lead agent coordinates the process while delegating to specialized subagents that operate in parallel.”</blockquote><p class="by">Anthropic · <a href="https://www.anthropic.com/engineering/multi-agent-research-system" rel="noopener">How we built our multi-agent research system</a> · <time datetime="2025-06-13">2025</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/parallel-work/#orchestrator-worker">Rank it in the Parallel work tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

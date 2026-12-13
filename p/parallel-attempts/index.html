@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallel attempts · Agentic coding practices</title>
+<meta name="description" content="Several agents or models work on the same problem at the same time, each with its own approach, and the developer compares the results.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/parallel-attempts/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Parallel attempts">
+<meta property="og:description" content="Several agents or models work on the same problem at the same time, each with its own approach, and the developer compares the results.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/parallel-attempts/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/parallel-attempts.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Parallel attempts: Several agents or models work on the same problem at the same time, each with its own approach, and the developer compares the results.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Parallel attempts", "description": "Several agents or models work on the same problem at the same time, each with its own approach, and the developer compares the results.", "url": "https://inmve.github.io/agentic-coding-practices/p/parallel-attempts/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Parallel work", "item": "https://inmve.github.io/agentic-coding-practices/lists/parallel-work/"}, {"@type": "ListItem", "position": 3, "name": "Parallel attempts", "item": "https://inmve.github.io/agentic-coding-practices/p/parallel-attempts/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/parallel-work/#parallel-attempts" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/parallel-work/#parallel-attempts" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/parallel-work/">Parallel work</a></nav>
+<h1>Parallel attempts</h1>
+
+<p class="def">Several agents or models work on the same problem at the same time, each with its own approach, and the developer compares the results.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 1800 2100 2300" data-poster="2"><svg viewBox="0 0 560 176">
+  <rect x="20" y="66" width="80" height="44" fill="#fff" stroke="#111"/>
+  <text x="36" y="93">#142</text>
+  <path class="draw d1" d="M100 88 H150 V38 H198" fill="none" stroke="#111" data-on="1 2 3"/>
+  <path class="draw d2" d="M100 88 H198" fill="none" stroke="#111" data-on="1 2 3"/>
+  <path class="draw d3" d="M100 88 H150 V138 H198" fill="none" stroke="#111" data-on="1 2 3"/>
+  <rect class="part box d1" x="200" y="18" width="170" height="40" fill="#fff" stroke="#111" data-on="1 2 3"/>
+  <rect class="part box d2" data-good="3" x="200" y="68" width="170" height="40" fill="#fff" stroke="#111" data-on="1 2 3"/>
+  <rect class="part box d3" x="200" y="118" width="170" height="40" fill="#fff" stroke="#111" data-on="1 2 3"/>
+  <text class="part d1" x="214" y="43" data-on="1 2 3">A</text>
+  <text class="part d2" x="214" y="93" data-on="1 2 3">B</text>
+  <text class="part d3" x="214" y="143" data-on="1 2 3">C</text>
+  <text class="part d1" x="244" y="43" fill="#c0392b" data-on="2 3">✕ tests</text>
+  <text class="part mark d2" x="244" y="93" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part d3" x="244" y="143" fill="#c0392b" data-on="2 3">✕ diff 900</text>
+  <path class="draw d1" d="M370 88 H404" fill="none" stroke="#2a7d3f" data-on="3"/>
+  <text class="part d2" x="412" y="93" fill="#2a7d3f" data-on="3">merge B</text>
+</svg></div><figcaption>Scheme of Parallel attempts. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/">“Instead of dividing the work, have agents compete on it. Spawn N agents that each attempt the same task using different approaches.”</blockquote><p class="by">Thariq Shihipar and Sid Bidasaria · <a href="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/" rel="noopener">A harness for every task: dynamic workflows in Claude Code</a> · <time datetime="2026-06-02">2026</time></p></li><li><blockquote cite="https://cursor.com/blog/agent-best-practices">“We&#x27;ve found that having multiple models attempt the same problem and picking the best result significantly improves the final output, especially for harder tasks.”</blockquote><p class="by">Lee Robinson · <a href="https://cursor.com/blog/agent-best-practices" rel="noopener">Cursor agent best practices</a> · <time datetime="2026-01-09">2026</time></p></li></ul></section>
+<p class="rel"><b>Grew from:</b> <a href="../n-version-programming/">N-version programming</a></p>
+
+<p class="back">Where would you put it? <a href="../../lists/parallel-work/#parallel-attempts">Rank it in the Parallel work tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

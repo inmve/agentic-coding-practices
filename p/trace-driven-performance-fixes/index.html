@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance fixes from production traces · Agentic coding practices</title>
+<meta name="description" content="The agent is connected to the team&#x27;s own production traces and asked to find issues on hot code paths, and each resulting pull request links an example…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/trace-driven-performance-fixes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Performance fixes from production traces">
+<meta property="og:description" content="The agent is connected to the team&#x27;s own production traces and asked to find issues on hot code paths, and each resulting pull request links an example…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/trace-driven-performance-fixes/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/trace-driven-performance-fixes.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Performance fixes from production traces: The agent is connected to the team&#x27;s own production traces and asked to find issues on hot code paths, and each resulting pull request links an example…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Performance fixes from production traces", "description": "The agent is connected to the team's own production traces and asked to find issues on hot code paths, and each resulting pull request links an example trace that shows the extra query or call.", "url": "https://inmve.github.io/agentic-coding-practices/p/trace-driven-performance-fixes/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Coding & debugging", "item": "https://inmve.github.io/agentic-coding-practices/lists/coding-and-debugging/"}, {"@type": "ListItem", "position": 3, "name": "Performance fixes from production traces", "item": "https://inmve.github.io/agentic-coding-practices/p/trace-driven-performance-fixes/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/coding-and-debugging/#trace-driven-performance-fixes" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/coding-and-debugging/#trace-driven-performance-fixes" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/coding-and-debugging/">Coding &amp; debugging</a></nav>
+<h1>Performance fixes from production traces</h1>
+
+<p class="def">The agent is connected to the team&#x27;s own production traces and asked to find issues on hot code paths, and each resulting pull request links an example trace that shows the extra query or call.</p>
+<figure class="scheme"><div class="mfig" data-durations="1800 2000 2000 2400" data-poster="3"><svg viewBox="0 0 300 196">
+  <text x="10" y="16">before <tspan fill="#999">GET /orders 1.8 s</tspan></text>
+  <rect x="10" y="24" width="280" height="12" fill="#ddd"/>
+  <path class="draw" d="M12 50 h7 M23 50 h7 M34 50 h7 M45 50 h7 M56 50 h7 M67 50 h7 M78 50 h7 M89 50 h7 M100 50 h7 M111 50 h7 M122 50 h7 M133 50 h7 M144 50 h7 M155 50 h7 M166 50 h7 M177 50 h7 M188 50 h7 M199 50 h7 M210 50 h7 M221 50 h7 M232 50 h7 M243 50 h7 M254 50 h7 M265 50 h7 M276 50 h7 " fill="none" stroke="#c0392b" stroke-width="10" data-on="1 2 3"/>
+  <text class="part d2" x="10" y="78" fill="#c0392b" data-on="1 2 3">SELECT item ×48</text>
+  <rect class="part box" x="10" y="92" width="70" height="30" fill="#fff" stroke="#111" data-on="2 3"/>
+  <text class="part" x="34" y="112" data-on="2 3">PR</text>
+  <path class="draw d1" d="M80 107 H200 V84" fill="none" stroke="#111" stroke-dasharray="3 3" data-on="2 3"/>
+  <text class="part d2" x="96" y="102" data-on="2 3">↗ trace</text>
+  <text class="part" x="10" y="152" data-on="3">after <tspan fill="#999">GET /orders 0.3 s</tspan></text>
+  <rect class="part d1" x="10" y="160" width="50" height="12" fill="#ddd" data-on="3"/>
+  <rect class="part d2" x="12" y="178" width="7" height="10" fill="#2a7d3f" data-on="3"/>
+</svg></div><figcaption>Scheme of Performance fixes from production traces. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://blog.sentry.io/performance-wins-traces-coding-agent/">“For the last few weeks I’ve used a coding agent to find and fix backend performance issues in Sentry, starting from the traces Sentry sends to itself.”</blockquote><p class="by">Scott Cooper · <a href="https://blog.sentry.io/performance-wins-traces-coding-agent/" rel="noopener">Finding backend performance wins with a coding agent</a> · <time datetime="2026-11-03">2026</time></p></li><li><blockquote cite="https://blog.sentry.io/performance-wins-traces-coding-agent/">“Every PR links an example trace showing the extra query or call, so that it&#x27;s a bit easier for a reviewer to understand.”</blockquote><p class="by">Scott Cooper · <a href="https://blog.sentry.io/performance-wins-traces-coding-agent/" rel="noopener">Finding backend performance wins with a coding agent</a> · <time datetime="2026-11-03">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/coding-and-debugging/#trace-driven-performance-fixes">Rank it in the Coding &amp; debugging tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

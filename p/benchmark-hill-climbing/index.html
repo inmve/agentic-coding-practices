@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hill climbing on a metric · Agentic coding practices</title>
+<meta name="description" content="An agent is given a measured number to beat and repeatedly changes the code and re-measures until the number improves.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/benchmark-hill-climbing/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Hill climbing on a metric">
+<meta property="og:description" content="An agent is given a measured number to beat and repeatedly changes the code and re-measures until the number improves.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/benchmark-hill-climbing/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/benchmark-hill-climbing.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hill climbing on a metric: An agent is given a measured number to beat and repeatedly changes the code and re-measures until the number improves.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Hill climbing on a metric", "description": "An agent is given a measured number to beat and repeatedly changes the code and re-measures until the number improves.", "url": "https://inmve.github.io/agentic-coding-practices/p/benchmark-hill-climbing/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Coding & debugging", "item": "https://inmve.github.io/agentic-coding-practices/lists/coding-and-debugging/"}, {"@type": "ListItem", "position": 3, "name": "Hill climbing on a metric", "item": "https://inmve.github.io/agentic-coding-practices/p/benchmark-hill-climbing/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/coding-and-debugging/#benchmark-hill-climbing" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/coding-and-debugging/#benchmark-hill-climbing" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/coding-and-debugging/">Coding &amp; debugging</a></nav>
+<h1>Hill climbing on a metric</h1>
+
+<p class="def">An agent is given a measured number to beat and repeatedly changes the code and re-measures until the number improves.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 1700 1700 2600" data-poster="2"><svg viewBox="0 0 300 178">
+  <path d="M30 10 V150 H290" fill="none" stroke="#111"/>
+  <path class="box" data-good="3" d="M30 122 H290" fill="none" stroke="#111" stroke-dasharray="4 4"/>
+  <text x="36" y="116" fill="#999">target</text>
+  <path class="draw" d="M60 38 L130 66" fill="none" stroke="#111" stroke-width="1.6" data-on="1 2 3"/>
+  <path class="draw" d="M130 66 L200 94" fill="none" stroke="#111" stroke-width="1.6" data-on="2 3"/>
+  <path class="draw" d="M200 94 L270 122" fill="none" stroke="#2a7d3f" stroke-width="1.6" data-on="3"/>
+  <circle class="part mark" cx="60" cy="38" r="4" fill="#111" data-on="0 1 2 3"/>
+  <circle class="part mark d3" cx="130" cy="66" r="4" fill="#111" data-on="1 2 3"/>
+  <circle class="part mark d3" cx="200" cy="94" r="4" fill="#111" data-on="2 3"/>
+  <circle class="part mark d3" cx="270" cy="122" r="4" fill="#2a7d3f" data-on="3"/>
+  <text class="part" x="70" y="34" data-on="0 1 2 3">420</text>
+  <text class="part d3" x="140" y="62" data-on="1 2 3">340</text>
+  <text class="part d3" x="210" y="90" data-on="2 3">260</text>
+  <text class="part d4" x="252" y="112" fill="#2a7d3f" data-on="3">180</text>
+  <text class="part" x="42" y="168" fill="#999" data-on="0 1 2 3">try 1</text>
+  <text class="part d2" x="112" y="168" fill="#999" data-on="1 2 3">try 2</text>
+  <text class="part d2" x="182" y="168" fill="#999" data-on="2 3">try 3</text>
+  <text class="part d2" x="252" y="168" fill="#999" data-on="3">try 4</text>
+</svg></div><figcaption>Scheme of Hill climbing on a metric. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/how-we-made-claude-ai-faster/">“As soon as Claude had a number to beat, it could start optimizing.”</blockquote><p class="by">Raymond Wang, Sam Attard, and Issac G. · <a href="https://claude.dev/blog/how-we-made-claude-ai-faster/" rel="noopener">How we made claude.ai 3x faster in two weeks</a> · <time datetime="2026-09-23">2026</time></p></li><li><blockquote cite="https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/">“So we defined what healthy meant, instrumented the surface to answer it, and ran the whole change → measure → improve loop unattended.”</blockquote><p class="by">Alberto Gimeno · <a href="https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/" rel="noopener">Rendering huge pull requests in the GitHub Copilot app</a> · <time datetime="2026-09-23">2026</time></p></li><li><blockquote cite="https://sankalp.bearblog.dev/autoresearch/">“Agents yearn for tight feedback loops. They allow them to hill-climb to their heart&#x27;s content.”</blockquote><p class="by">Sankalp · <a href="https://sankalp.bearblog.dev/autoresearch/" rel="noopener">Auto-research with codex: How I achieved a 232x Faster Kernel over baseline with Codex in GPU Mode&#x27;s qr_v2 problem</a> · <time datetime="2026-07-08">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/coding-and-debugging/#benchmark-hill-climbing">Rank it in the Coding &amp; debugging tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

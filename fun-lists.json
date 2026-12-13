@@ -1,0 +1,829 @@
+{
+  "lists": [
+    {
+      "id": "agent-thinks",
+      "title": {
+        "en": "What to do when your agent thinks",
+        "ru": "Чем заняться, пока агент думает",
+        "zh": "agent 思考时做什么",
+        "es": "Qué hacer mientras tu agente piensa",
+        "pt": "O que fazer enquanto seu agente pensa",
+        "ja": "エージェントが考えている間にすること"
+      },
+      "items": [
+        {
+          "id": "fun-second-agent",
+          "draftTier": 2,
+          "title": {
+            "en": "Second agent, different task",
+            "ru": "Второй агент, другая задача",
+            "zh": "让另一个助手做别的任务",
+            "es": "Otro agente, otra tarea",
+            "pt": "Outro agente, outra tarefa",
+            "ja": "別のエージェントに別の作業"
+          },
+          "shareSlot": 2,
+          "definition": {
+            "en": "B if it runs independently. C if you keep switching back to answer questions.",
+            "ru": "B, если агент справится сам. C, если приходится постоянно переключаться.",
+            "zh": "能独立完成就选 B，得不停切换就选 C。",
+            "es": "B si avanza solo. C si tienes que cambiar de tarea a cada rato.",
+            "pt": "B se avança sozinho. C se você precisa trocar de tarefa toda hora.",
+            "ja": "任せきれるならB。何度も切り替えるならC。"
+          }
+        },
+        {
+          "id": "fun-write-next-task",
+          "draftTier": 0,
+          "title": {
+            "en": "Write the next task",
+            "ru": "Описать следующую задачу",
+            "zh": "写下下一个任务",
+            "es": "Escribir la siguiente tarea",
+            "pt": "Escrever a próxima tarefa",
+            "ja": "次のタスクを書く"
+          },
+          "shareSlot": 1,
+          "definition": {
+            "en": "Describe the problem, the expected result and how to verify it.",
+            "ru": "Опиши проблему, ожидаемый результат и способ проверки.",
+            "zh": "写下问题、预期结果和验证方法。",
+            "es": "Describe el problema, el resultado y cómo comprobarlo.",
+            "pt": "Descreva o problema, o resultado e como verificá-lo.",
+            "ja": "問題、期待する結果、確認方法を書く。"
+          }
+        },
+        {
+          "id": "fun-same-task",
+          "shareSlot": 14,
+          "title": {
+            "en": "Same task, different agent",
+            "ru": "Та же задача, другой агент",
+            "zh": "让另一个助手做同一任务",
+            "es": "Misma tarea, otro agente",
+            "pt": "Mesma tarefa, outro agente",
+            "ja": "別のエージェントに同じ作業"
+          },
+          "definition": {
+            "en": "Give a second agent the same bug in a separate Git worktree. Run the same tests on both fixes and compare the diffs.",
+            "ru": "Дай второму агенту тот же баг в отдельном Git worktree. Прогони одинаковые тесты и сравни изменения.",
+            "zh": "在独立的 Git 工作树里让另一个助手修同一个问题。运行相同测试并比较改动。",
+            "es": "Dale el mismo error a otro agente en un worktree de Git aparte. Ejecuta las mismas pruebas y compara los cambios.",
+            "pt": "Passe o mesmo bug a outro agente em outro worktree do Git. Rode os mesmos testes e compare as mudanças.",
+            "ja": "別の Git worktree で同じバグを直してもらい、同じテストを実行して差分を比べる。"
+          },
+          "draftTier": 1
+        },
+        {
+          "id": "fun-test-cases",
+          "shareSlot": 15,
+          "title": {
+            "en": "Write a test case",
+            "ru": "Написать тест-кейс",
+            "zh": "写一个测试用例",
+            "es": "Escribir un caso de prueba",
+            "pt": "Escrever um caso de teste",
+            "ja": "テストケースを書く"
+          },
+          "definition": {
+            "en": "For the current task, write down an action and the result you expect. Double-click Pay. Only one charge should go through.",
+            "ru": "Для текущей задачи опиши действие и ожидаемый результат. Дважды нажимаю «Оплатить». Деньги списываются один раз.",
+            "zh": "为当前任务写下操作和预期结果。双击付款，只扣一次款。",
+            "es": "Anota una acción y el resultado esperado para esta tarea. Doble clic en Pagar. Un solo cobro.",
+            "pt": "Anote a ação e o resultado esperado na tarefa atual. Clique duas vezes em Pagar. Uma só cobrança.",
+            "ja": "今のタスクの操作と期待結果を書く。支払いをダブルクリックしても請求は1回だけ。"
+          },
+          "draftTier": 0
+        },
+        {
+          "id": "fun-review-last-diff",
+          "draftTier": 1,
+          "title": {
+            "en": "Check the previous diff",
+            "ru": "Проверить предыдущий diff",
+            "zh": "检查上一步的改动",
+            "es": "Revisar el diff anterior",
+            "pt": "Revisar o diff anterior",
+            "ja": "直前の差分を確認"
+          },
+          "shareSlot": 0,
+          "definition": {
+            "en": "In this same session, inspect what changed in the previous step. Did the agent edit files outside the task?",
+            "ru": "В этой же сессии проверь изменения предыдущего шага. Агент затронул лишние файлы?",
+            "zh": "查看本次会话上一步的改动。有没有改到无关文件？",
+            "es": "Revisa el paso anterior de esta misma sesión. ¿Tocó archivos ajenos a la tarea?",
+            "pt": "Confira a etapa anterior desta sessão. O agente alterou arquivos fora da tarefa?",
+            "ja": "同じセッションの直前の変更を確認。無関係なファイルまで編集していないか？"
+          }
+        },
+        {
+          "id": "fun-read-thinking",
+          "draftTier": 3,
+          "title": {
+            "en": "Read every line of reasoning",
+            "ru": "Читать каждую строчку рассуждений",
+            "zh": "逐行阅读推理过程",
+            "es": "Leer cada línea del razonamiento",
+            "pt": "Ler cada linha do raciocínio",
+            "ja": "推論を一行ずつ読む"
+          },
+          "shareSlot": 8,
+          "definition": {
+            "en": "I lose the thread trying to follow every line. I check the first action and come back if something stalls.",
+            "ru": "Когда читаю всё подряд, теряю нить. Проверяю первый шаг и возвращаюсь, если агент застрял.",
+            "zh": "逐行阅读反而容易跟丢。我先检查第一步，卡住了再回来。",
+            "es": "Si lo leo todo, pierdo el hilo. Reviso el primer paso y vuelvo si se atasca.",
+            "pt": "Quando leio tudo, perco o fio. Confiro o primeiro passo e volto se travar.",
+            "ja": "全部読むと流れを見失う。最初の一手を確認して、詰まったら戻る。"
+          }
+        },
+        {
+          "id": "fun-read-the-plan",
+          "draftTier": 0,
+          "title": {
+            "en": "Watch the first minute",
+            "ru": "Проследить за первой минутой",
+            "zh": "关注第一分钟",
+            "es": "Observar el primer minuto",
+            "pt": "Observar o primeiro minuto",
+            "ja": "最初の1分を見守る"
+          },
+          "shareSlot": 3,
+          "definition": {
+            "en": "Check the first files the agent opens. Interrupt early if it heads in the wrong direction.",
+            "ru": "Посмотри, с каких файлов агент начал. Если пошёл не туда, останови сразу.",
+            "zh": "检查助手最先打开的文件。方向不对就及时打断。",
+            "es": "Mira qué archivos abre primero. Si va mal, interrúmpelo pronto.",
+            "pt": "Veja quais arquivos ele abre primeiro. Se errar o caminho, interrompa logo.",
+            "ja": "最初に開くファイルを確認。方向が違ったらすぐ止める。"
+          }
+        },
+        {
+          "id": "fun-make-tea",
+          "draftTier": 1,
+          "title": {
+            "en": "Make tea",
+            "ru": "Сделать чай",
+            "zh": "泡茶",
+            "es": "Preparar té",
+            "pt": "Fazer um chá",
+            "ja": "お茶を淹れる"
+          },
+          "shareSlot": 5,
+          "definition": {
+            "en": "Put the kettle on. Leave the phone on your desk.",
+            "ru": "Поставь чайник. Телефон оставь на столе.",
+            "zh": "去烧壶水，手机留在桌上。",
+            "es": "Pon agua a hervir y deja el móvil en la mesa.",
+            "pt": "Ponha água para ferver e deixe o celular na mesa.",
+            "ja": "スマホを机に置いてお湯を沸かす。"
+          }
+        },
+        {
+          "id": "fun-open-twitter",
+          "draftTier": 3,
+          "title": {
+            "en": "Watch Reels like this one",
+            "ru": "Смотреть Reels вроде этого",
+            "zh": "刷这样的 Reels",
+            "es": "Ver reels como este",
+            "pt": "Ver reels como este",
+            "ja": "こんなリールを見る"
+          },
+          "shareSlot": 10,
+          "definition": {
+            "en": "Just one more.",
+            "ru": "Ещё один и всё.",
+            "zh": "再看一个。",
+            "es": "Solo uno más.",
+            "pt": "Só mais um.",
+            "ja": "あと一本だけ。"
+          }
+        },
+        {
+          "id": "fun-look-out-window",
+          "draftTier": 4,
+          "title": {
+            "en": "Stand up and look out the window",
+            "ru": "Встать и посмотреть в окно",
+            "zh": "起身看看窗外",
+            "es": "Levantarte y mirar por la ventana",
+            "pt": "Levantar e olhar pela janela",
+            "ja": "立って窓の外を見る"
+          },
+          "shareSlot": 13,
+          "definition": {
+            "en": "When the agent finishes, stand up and look out the window before reading the result. Use that same cue each time to break up long stretches of sitting.",
+            "ru": "Агент закончил? Перед тем как читать результат, встань и посмотри в окно. Каждый раз один и тот же сигнал напоминает размяться.",
+            "zh": "助手完成任务时，先站起来看看窗外，再读结果。每次都用同一个提示打断久坐。",
+            "es": "Cuando termine el agente, levántate y mira por la ventana antes de leer el resultado. Usa esa señal para interrumpir los ratos largos en la silla.",
+            "pt": "Quando o agente terminar, levante e olhe pela janela antes de ler o resultado. Use esse sinal para interromper longos períodos sentado.",
+            "ja": "エージェントの完了を合図に、結果を読む前に立って窓の外を見る。毎回同じ合図で座りっぱなしを中断する。"
+          }
+        },
+        {
+          "id": "fun-pushups",
+          "draftTier": 1,
+          "title": {
+            "en": "Stretch, do pushups",
+            "ru": "Размяться, отжаться",
+            "zh": "伸展一下，做俯卧撑",
+            "es": "Estirarse, hacer flexiones",
+            "pt": "Alongar, fazer flexões",
+            "ja": "ストレッチ、腕立て伏せ"
+          },
+          "shareSlot": 4,
+          "definition": {
+            "en": "Stand up for one set. Come back when the tests finish.",
+            "ru": "Встань и сделай один подход, пока идут тесты.",
+            "zh": "趁测试还在跑，起身活动一组。",
+            "es": "Haz una serie mientras corren las pruebas.",
+            "pt": "Faça uma série enquanto os testes rodam.",
+            "ja": "テストの間に立ち上がって1セット。"
+          }
+        },
+        {
+          "id": "fun-review-teammate",
+          "draftTier": 2,
+          "title": {
+            "en": "Review a teammate’s PR",
+            "ru": "Сделать ревью чужого PR",
+            "zh": "评审同事的 PR",
+            "es": "Revisar el PR de un compañero",
+            "pt": "Revisar o PR de um colega",
+            "ja": "同僚の PR をレビューする"
+          },
+          "shareSlot": 6,
+          "definition": {
+            "en": "A small diff fits. A full review needs its own time.",
+            "ru": "Небольшой diff успеешь посмотреть. На большое ревью выдели отдельное время.",
+            "zh": "小改动可以顺手看，大改动留出专门的时间。",
+            "es": "Un cambio pequeño cabe. Reserva tiempo para una revisión larga.",
+            "pt": "Dá para revisar uma mudança pequena. Reserve tempo para as grandes.",
+            "ja": "小さな差分なら読める。大きなレビューは別に時間を取る。"
+          }
+        },
+        {
+          "id": "fun-answer-slack",
+          "draftTier": 2,
+          "title": {
+            "en": "Answer Slack",
+            "ru": "Ответить в Slack",
+            "zh": "回 Slack 消息",
+            "es": "Responder en Slack",
+            "pt": "Responder no Slack",
+            "ja": "Slack に返信する"
+          },
+          "shareSlot": 7,
+          "definition": {
+            "en": "Unblock a teammate with one reply. Skip the unread backlog.",
+            "ru": "Ответь тому, кто ждёт тебя, чтобы продолжить. Остальное потом.",
+            "zh": "先回复正在等你的人，其他未读消息稍后再看。",
+            "es": "Responde a quien te necesita para seguir. El resto puede esperar.",
+            "pt": "Responda a quem depende de você para continuar. O resto pode esperar.",
+            "ja": "返事待ちの同僚に一言返す。残りの未読は後で。"
+          }
+        }
+      ],
+      "question": {
+        "en": "What do you do while your coding agent works?",
+        "ru": "Чем занимаешься, пока агент пишет код?",
+        "zh": "编程助手工作时，你会做什么？",
+        "es": "¿Qué haces mientras tu agente programa?",
+        "pt": "O que você faz enquanto seu agente programa?",
+        "ja": "エージェントがコードを書いている間、何をする？"
+      },
+      "tierLabels": {
+        "en": [
+          "Top pick",
+          "Worth it",
+          "Depends",
+          "Skip it",
+          "Favorite"
+        ],
+        "ru": [
+          "Лучшее",
+          "Стоит того",
+          "По ситуации",
+          "Пропустить",
+          "Фаворит"
+        ],
+        "zh": [
+          "首选",
+          "值得",
+          "看情况",
+          "跳过",
+          "最爱"
+        ],
+        "es": [
+          "Lo mejor",
+          "Vale la pena",
+          "Depende",
+          "Mejor evitar",
+          "Favorita"
+        ],
+        "pt": [
+          "Melhor opção",
+          "Vale a pena",
+          "Depende",
+          "Melhor evitar",
+          "Favorita"
+        ],
+        "ja": [
+          "おすすめ",
+          "やる価値あり",
+          "場合による",
+          "パス",
+          "お気に入り"
+        ]
+      },
+      "short": {
+        "en": "While the agent works",
+        "ru": "Пока агент работает",
+        "zh": "助手工作时",
+        "es": "Mientras el agente trabaja",
+        "pt": "Enquanto o agente trabalha",
+        "ja": "エージェントの作業中"
+      },
+      "displayTitle": {
+        "en": "What to do while your coding agent works",
+        "ru": "Чем заняться, пока агент пишет код",
+        "zh": "编程助手工作时可以做什么",
+        "es": "Qué hacer mientras tu agente programa",
+        "pt": "O que fazer enquanto seu agente programa",
+        "ja": "エージェントがコードを書いている間にできること"
+      },
+      "singleFavorite": true
+    },
+    {
+      "id": "spare-tokens",
+      "title": {
+        "en": "Where to spend the tokens left at the end of the week",
+        "ru": "Куда потратить токены, оставшиеся к концу недели",
+        "zh": "一周结束时剩下的 token 花在哪儿",
+        "es": "Dónde gastar los tokens que sobran al final de la semana",
+        "pt": "Onde gastar os tokens que sobram no fim da semana",
+        "ja": "週の終わりに残ったトークンの使い道"
+      },
+      "items": [
+        {
+          "id": "fun-tokens-instructions",
+          "draftTier": 0,
+          "title": {
+            "en": "Update CLAUDE.md from this week’s mistakes",
+            "ru": "Обновить CLAUDE.md по ошибкам недели",
+            "zh": "根据本周的错误更新 CLAUDE.md",
+            "es": "Actualizar CLAUDE.md con los errores de la semana",
+            "pt": "Atualizar o CLAUDE.md com os erros da semana",
+            "ja": "今週のミスから CLAUDE.md を更新する"
+          }
+        },
+        {
+          "id": "fun-tokens-skill",
+          "draftTier": 0,
+          "title": {
+            "en": "Turn what you repeated by hand into a skill",
+            "ru": "Превратить то, что повторял руками, в skill",
+            "zh": "把手动重复的事做成 skill",
+            "es": "Convertir en skill lo que repetiste a mano",
+            "pt": "Transformar em skill o que você repetiu à mão",
+            "ja": "手で繰り返したことを skill にする"
+          }
+        },
+        {
+          "id": "fun-tokens-tests",
+          "draftTier": 0,
+          "title": {
+            "en": "Cover with tests the code everyone fears to touch",
+            "ru": "Покрыть тестами код, который все боятся трогать",
+            "zh": "给大家都不敢碰的代码补上测试",
+            "es": "Cubrir con tests el código que nadie se atreve a tocar",
+            "pt": "Cobrir com testes o código que todos têm medo de mexer",
+            "ja": "誰も触りたがらないコードにテストを書く"
+          }
+        },
+        {
+          "id": "fun-tokens-flaky",
+          "draftTier": 0,
+          "title": {
+            "en": "Fix the flaky test everyone ignores",
+            "ru": "Починить flaky-тест, который все игнорируют",
+            "zh": "修好大家都无视的不稳定测试",
+            "es": "Arreglar el test flaky que todos ignoran",
+            "pt": "Consertar o teste flaky que todos ignoram",
+            "ja": "みんなが無視している flaky なテストを直す"
+          }
+        },
+        {
+          "id": "fun-tokens-risky-prototype",
+          "draftTier": 1,
+          "title": {
+            "en": "Prototype the risky idea you parked",
+            "ru": "Прототип отложенной рискованной идеи",
+            "zh": "给搁置的冒险想法做个原型",
+            "es": "Prototipar la idea arriesgada que dejaste aparcada",
+            "pt": "Prototipar a ideia arriscada que você engavetou",
+            "ja": "保留していたリスクの高いアイデアを試作する"
+          }
+        },
+        {
+          "id": "fun-tokens-research",
+          "draftTier": 1,
+          "title": {
+            "en": "Research a question not worth your own time",
+            "ru": "Ресёрч вопроса, на который жалко своего времени",
+            "zh": "调研一个不值得花自己时间的问题",
+            "es": "Investigar una pregunta que no vale tu propio tiempo",
+            "pt": "Pesquisar uma pergunta que não vale o seu tempo",
+            "ja": "自分の時間を使うほどではない疑問を調べさせる"
+          }
+        },
+        {
+          "id": "fun-tokens-review-week",
+          "draftTier": 1,
+          "title": {
+            "en": "Adversarial review of the week’s merged PRs",
+            "ru": "Adversarial review смерженных за неделю PR",
+            "zh": "对本周合并的 PR 做对抗式评审",
+            "es": "Revisión adversarial de los PR fusionados en la semana",
+            "pt": "Revisão adversarial dos PRs mesclados na semana",
+            "ja": "今週マージされた PR の敵対的レビュー"
+          }
+        },
+        {
+          "id": "fun-tokens-docs",
+          "draftTier": 1,
+          "title": {
+            "en": "Update the docs that went stale",
+            "ru": "Обновить устаревшую документацию",
+            "zh": "更新过时的文档",
+            "es": "Actualizar la documentación desactualizada",
+            "pt": "Atualizar a documentação desatualizada",
+            "ja": "古くなったドキュメントを更新する"
+          }
+        },
+        {
+          "id": "fun-tokens-pet-project",
+          "draftTier": 2,
+          "title": {
+            "en": "A pet project nobody asked for",
+            "ru": "Пет-проект, о котором никто не просил",
+            "zh": "一个没人要的个人项目",
+            "es": "Un proyecto personal que nadie pidió",
+            "pt": "Um projeto pessoal que ninguém pediu",
+            "ja": "誰にも頼まれていない個人プロジェクト"
+          }
+        },
+        {
+          "id": "fun-tokens-personal",
+          "draftTier": 2,
+          "title": {
+            "en": "Personal stuff: taxes, trip planning",
+            "ru": "Личное: налоги, план поездки",
+            "zh": "私事：报税、规划旅行",
+            "es": "Cosas personales: impuestos, planear un viaje",
+            "pt": "Coisas pessoais: impostos, planejar uma viagem",
+            "ja": "私用：税金、旅行の計画"
+          }
+        },
+        {
+          "id": "fun-tokens-refactor-all",
+          "draftTier": 2,
+          "title": {
+            "en": "“Refactor whatever you think needs it”",
+            "ru": "«Отрефактори всё, что считаешь нужным»",
+            "zh": "「你觉得哪里需要就重构哪里」",
+            "es": "«Refactoriza lo que creas que lo necesita»",
+            "pt": "“Refatore o que você achar que precisa”",
+            "ja": "「必要だと思うところを全部リファクタリングして」"
+          }
+        },
+        {
+          "id": "fun-tokens-compare-models",
+          "draftTier": 2,
+          "title": {
+            "en": "Compare models by vibes",
+            "ru": "Сравнить модели на глаз",
+            "zh": "凭感觉比较模型",
+            "es": "Comparar modelos a ojo",
+            "pt": "Comparar modelos no feeling",
+            "ja": "雰囲気でモデルを比べる"
+          }
+        },
+        {
+          "id": "fun-tokens-burn",
+          "draftTier": 3,
+          "title": {
+            "en": "Burn the limit on purpose, “so it doesn’t go to waste”",
+            "ru": "Сжечь лимит специально, «чтобы не пропал»",
+            "zh": "故意烧光额度，「免得浪费」",
+            "es": "Quemar el límite a propósito, «para que no se pierda»",
+            "pt": "Queimar o limite de propósito, “para não desperdiçar”",
+            "ja": "わざと上限まで使い切る、「無駄にしないように」"
+          }
+        },
+        {
+          "id": "fun-tokens-rust",
+          "draftTier": 3,
+          "title": {
+            "en": "Rewrite the app in Rust",
+            "ru": "Переписать приложение на Rust",
+            "zh": "用 Rust 重写应用",
+            "es": "Reescribir la app en Rust",
+            "pt": "Reescrever o app em Rust",
+            "ja": "アプリを Rust で書き直す"
+          }
+        },
+        {
+          "id": "fun-tokens-ten-agents",
+          "draftTier": 3,
+          "title": {
+            "en": "Ten agents on one feature, “let’s see who wins”",
+            "ru": "Десять агентов на одну фичу, «посмотрим, кто победит»",
+            "zh": "十个 agent 做同一个功能，「看谁赢」",
+            "es": "Diez agentes en una misma función, «a ver quién gana»",
+            "pt": "Dez agentes na mesma feature, “vamos ver quem ganha”",
+            "ja": "1つの機能に10体のエージェント、「どれが勝つか見てみよう」"
+          }
+        },
+        {
+          "id": "fun-tokens-max-typo",
+          "draftTier": 3,
+          "title": {
+            "en": "Max effort on a typo fix",
+            "ru": "Max effort на исправление опечатки",
+            "zh": "用 max effort 修一个错别字",
+            "es": "Max effort para corregir una errata",
+            "pt": "Max effort para corrigir um erro de digitação",
+            "ja": "誤字の修正に max effort"
+          }
+        }
+      ],
+      "question": {
+        "en": "Where do you spend the tokens left at the end of the week?",
+        "ru": "На что вы тратите токены, оставшиеся к концу недели?",
+        "zh": "一周结束时剩下的 token，你花在哪儿？",
+        "es": "¿En qué gastas los tokens que te sobran al final de la semana?",
+        "pt": "Onde você gasta os tokens que sobram no fim da semana?",
+        "ja": "週の終わりに残ったトークンを何に使いますか？"
+      },
+      "short": {
+        "en": "Spare tokens",
+        "ru": "Лишние токены",
+        "zh": "剩余 token",
+        "es": "Tokens sobrantes",
+        "pt": "Tokens sobrando",
+        "ja": "余ったトークン"
+      },
+      "tierLabels": {
+        "en": [
+          "Best use",
+          "Why not",
+          "Meh",
+          "Money down the drain"
+        ],
+        "ru": [
+          "Лучшее вложение",
+          "Почему бы нет",
+          "Ну такое",
+          "Деньги на ветер"
+        ],
+        "zh": [
+          "最值得",
+          "有何不可",
+          "一般般",
+          "打水漂"
+        ],
+        "es": [
+          "La mejor inversión",
+          "¿Por qué no?",
+          "Meh",
+          "Dinero tirado"
+        ],
+        "pt": [
+          "Melhor investimento",
+          "Por que não",
+          "Meh",
+          "Dinheiro jogado fora"
+        ],
+        "ja": [
+          "最高の使い道",
+          "悪くない",
+          "微妙",
+          "お金をドブに捨てる"
+        ]
+      }
+    },
+    {
+      "id": "agi-yet",
+      "title": {
+        "en": "Is it AGI yet?",
+        "ru": "Это уже AGI?",
+        "zh": "已经是 AGI 了吗？",
+        "es": "¿Ya es AGI?",
+        "pt": "Já é AGI?",
+        "ja": "もう AGI？"
+      },
+      "items": [
+        {
+          "id": "fun-agi-me-good-day",
+          "draftTier": 0,
+          "title": {
+            "en": "Me, on a good day",
+            "ru": "Я, в удачный день",
+            "zh": "状态好时的我",
+            "es": "Yo, en un buen día",
+            "pt": "Eu, num dia bom",
+            "ja": "調子のいい日の私"
+          }
+        },
+        {
+          "id": "fun-agi-claude-fable",
+          "draftTier": 0,
+          "title": {
+            "en": "Claude Fable 5.2",
+            "ru": "Claude Fable 5.2",
+            "zh": "Claude Fable 5.2",
+            "es": "Claude Fable 5.2",
+            "pt": "Claude Fable 5.2",
+            "ja": "Claude Fable 5.2"
+          }
+        },
+        {
+          "id": "fun-agi-claude-opus",
+          "draftTier": 1,
+          "title": {
+            "en": "Claude Opus 5.5",
+            "ru": "Claude Opus 5.5",
+            "zh": "Claude Opus 5.5",
+            "es": "Claude Opus 5.5",
+            "pt": "Claude Opus 5.5",
+            "ja": "Claude Opus 5.5"
+          }
+        },
+        {
+          "id": "fun-agi-gpt",
+          "draftTier": 1,
+          "title": {
+            "en": "GPT-6.1",
+            "ru": "GPT-6.1",
+            "zh": "GPT-6.1",
+            "es": "GPT-6.1",
+            "pt": "GPT-6.1",
+            "ja": "GPT-6.1"
+          }
+        },
+        {
+          "id": "fun-agi-gemini",
+          "draftTier": 1,
+          "title": {
+            "en": "Gemini 4",
+            "ru": "Gemini 4",
+            "zh": "Gemini 4",
+            "es": "Gemini 4",
+            "pt": "Gemini 4",
+            "ja": "Gemini 4"
+          }
+        },
+        {
+          "id": "fun-agi-grok",
+          "draftTier": 2,
+          "title": {
+            "en": "Grok",
+            "ru": "Grok",
+            "zh": "Grok",
+            "es": "Grok",
+            "pt": "Grok",
+            "ja": "Grok"
+          }
+        },
+        {
+          "id": "fun-agi-deepseek",
+          "draftTier": 2,
+          "title": {
+            "en": "DeepSeek V4",
+            "ru": "DeepSeek V4",
+            "zh": "DeepSeek V4",
+            "es": "DeepSeek V4",
+            "pt": "DeepSeek V4",
+            "ja": "DeepSeek V4"
+          }
+        },
+        {
+          "id": "fun-agi-kimi",
+          "draftTier": 2,
+          "title": {
+            "en": "Kimi K3",
+            "ru": "Kimi K3",
+            "zh": "Kimi K3",
+            "es": "Kimi K3",
+            "pt": "Kimi K3",
+            "ja": "Kimi K3"
+          }
+        },
+        {
+          "id": "fun-agi-glm",
+          "draftTier": 2,
+          "title": {
+            "en": "GLM-5",
+            "ru": "GLM-5",
+            "zh": "GLM-5",
+            "es": "GLM-5",
+            "pt": "GLM-5",
+            "ja": "GLM-5"
+          }
+        },
+        {
+          "id": "fun-agi-qwen",
+          "draftTier": 2,
+          "title": {
+            "en": "Qwen",
+            "ru": "Qwen",
+            "zh": "Qwen",
+            "es": "Qwen",
+            "pt": "Qwen",
+            "ja": "Qwen"
+          }
+        },
+        {
+          "id": "fun-agi-claude-haiku",
+          "draftTier": 3,
+          "title": {
+            "en": "Claude Haiku 5.5",
+            "ru": "Claude Haiku 5.5",
+            "zh": "Claude Haiku 5.5",
+            "es": "Claude Haiku 5.5",
+            "pt": "Claude Haiku 5.5",
+            "ja": "Claude Haiku 5.5"
+          }
+        },
+        {
+          "id": "fun-agi-clippy",
+          "draftTier": 3,
+          "title": {
+            "en": "Clippy",
+            "ru": "Скрепыш",
+            "zh": "大眼夹",
+            "es": "Clippy",
+            "pt": "Clippy",
+            "ja": "Clippy"
+          }
+        }
+      ],
+      "question": {
+        "en": "Is it AGI yet?",
+        "ru": "Это уже AGI?",
+        "zh": "已经是 AGI 了吗？",
+        "es": "¿Ya es AGI?",
+        "pt": "Já é AGI?",
+        "ja": "もう AGI？"
+      },
+      "short": {
+        "en": "AGI yet?",
+        "ru": "Уже AGI?",
+        "zh": "AGI 了吗？",
+        "es": "¿Ya es AGI?",
+        "pt": "Já é AGI?",
+        "ja": "もう AGI？"
+      },
+      "tierLabels": {
+        "en": [
+          "Yes",
+          "Rather yes",
+          "Rather no",
+          "No"
+        ],
+        "ru": [
+          "Да",
+          "Скорее да",
+          "Скорее нет",
+          "Нет"
+        ],
+        "zh": [
+          "是",
+          "倾向于是",
+          "倾向于不是",
+          "不是"
+        ],
+        "es": [
+          "Sí",
+          "Más bien sí",
+          "Más bien no",
+          "No"
+        ],
+        "pt": [
+          "Sim",
+          "Mais para sim",
+          "Mais para não",
+          "Não"
+        ],
+        "ja": [
+          "はい",
+          "どちらかといえばはい",
+          "どちらかといえばいいえ",
+          "いいえ"
+        ]
+      }
+    }
+  ]
+}

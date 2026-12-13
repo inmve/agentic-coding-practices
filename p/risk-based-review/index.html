@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk-based code review · Agentic coding practices</title>
+<meta name="description" content="The depth of review for a change depends on its risk: a low-risk change gets a light check or merges automatically, everything else gets full review…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/risk-based-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Risk-based code review">
+<meta property="og:description" content="The depth of review for a change depends on its risk: a low-risk change gets a light check or merges automatically, everything else gets full review…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/risk-based-review/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/risk-based-review.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Risk-based code review: The depth of review for a change depends on its risk: a low-risk change gets a light check or merges automatically, everything else gets full review…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Risk-based code review", "description": "The depth of review for a change depends on its risk: a low-risk change gets a light check or merges automatically, everything else gets full review, and some kinds of code are kept out of automated review.", "url": "https://inmve.github.io/agentic-coding-practices/p/risk-based-review/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}, "alternateName": ["Risk-proportional review"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Risk and ownership", "item": "https://inmve.github.io/agentic-coding-practices/lists/risk-and-ownership/"}, {"@type": "ListItem", "position": 3, "name": "Risk-based code review", "item": "https://inmve.github.io/agentic-coding-practices/p/risk-based-review/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/risk-and-ownership/#risk-based-review" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/risk-and-ownership/#risk-based-review" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/risk-and-ownership/">Risk and ownership</a></nav>
+<h1>Risk-based code review</h1>
+<p class="aka">Also called: Risk-proportional review</p>
+<p class="def">The depth of review for a change depends on its risk: a low-risk change gets a light check or merges automatically, everything else gets full review, and some kinds of code are kept out of automated review.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 2200 2300 1900" data-poster="2"><svg viewBox="0 0 560 170">
+  <rect class="box" data-good="1 2 3" x="20" y="30" width="140" height="44" fill="#fff" stroke="#111"/>
+  <text x="34" y="57">docs typo</text>
+  <text class="part d1" x="174" y="57" fill="#999" data-on="0 1 2 3">low</text>
+  <rect class="box" data-good="3" x="20" y="100" width="140" height="44" fill="#fff" stroke="#111"/>
+  <text x="34" y="127">payment code</text>
+  <text class="part d2" x="174" y="127" fill="#c0392b" data-on="0 1 2 3">high</text>
+  <path class="draw" d="M214 52 H252" fill="none" stroke="#111" data-on="1 2 3"/>
+  <text class="part d1" x="262" y="57" data-on="1 2 3">light check</text>
+  <text class="part mark d2" x="364" y="57" fill="#2a7d3f" data-on="1 2 3">✓</text>
+  <text class="part d3" x="456" y="57" fill="#2a7d3f" data-on="1 2 3">merged</text>
+  <path class="draw" d="M214 122 H252" fill="none" stroke="#111" data-on="2 3"/>
+  <text class="part d1" x="262" y="127" data-on="2 3">full review</text>
+  <text class="part mark d2" x="364" y="127" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part mark d3" x="382" y="127" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part mark d4" x="400" y="127" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part d1" x="456" y="127" fill="#2a7d3f" data-on="3">merged</text>
+</svg></div><figcaption>Scheme of Risk-based code review. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://blog.traderspost.io/article/risk-proportional-review-for-ai-agents">“Review depth is routed automatically: a trivial low-risk slice gets a one-reviewer scan, everything else gets a three-reviewer quorum, and code pull requests never skip deep review.”</blockquote><p class="by">Jonathan Wage · <a href="https://blog.traderspost.io/article/risk-proportional-review-for-ai-agents" rel="noopener">Risk-Proportional Review for AI Agents</a> · <time datetime="2026-10-13">2026</time></p></li><li><blockquote cite="https://arxiv.org/html/2605.30208">“Diffs that touch open-source code, SOX-scoped code, or code requiring additional reviews are excluded. These exclusions protect areas where constraints require human judgment.”</blockquote><p class="by">Chris Adams et al. · <a href="https://arxiv.org/html/2605.30208" rel="noopener">Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency</a> · <time datetime="2026-06-12">2026</time></p></li><li><blockquote cite="https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint">“We’re learning where to apply human judgment — auto-merging what’s safe, focusing review where it matters most — and rethinking how we plan and prioritize as the bottleneck moves from coding to decision-making.”</blockquote><p class="by">Spotify Engineering · <a href="https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint" rel="noopener">Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify</a></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/risk-and-ownership/#risk-based-review">Rank it in the Risk and ownership tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

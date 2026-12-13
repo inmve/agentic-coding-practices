@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task claiming by agents · Agentic coding practices</title>
+<meta name="description" content="Parallel agents take work from a shared list, and an agent claims a task, for example by writing a lock file, before working on it, so that no two…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/agent-task-claiming/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Task claiming by agents">
+<meta property="og:description" content="Parallel agents take work from a shared list, and an agent claims a task, for example by writing a lock file, before working on it, so that no two…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/agent-task-claiming/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/agent-task-claiming.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Task claiming by agents: Parallel agents take work from a shared list, and an agent claims a task, for example by writing a lock file, before working on it, so that no two…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Task claiming by agents", "description": "Parallel agents take work from a shared list, and an agent claims a task, for example by writing a lock file, before working on it, so that no two agents take the same task.", "url": "https://inmve.github.io/agentic-coding-practices/p/agent-task-claiming/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Parallel work", "item": "https://inmve.github.io/agentic-coding-practices/lists/parallel-work/"}, {"@type": "ListItem", "position": 3, "name": "Task claiming by agents", "item": "https://inmve.github.io/agentic-coding-practices/p/agent-task-claiming/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/parallel-work/#agent-task-claiming" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/parallel-work/#agent-task-claiming" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/parallel-work/">Parallel work</a></nav>
+<h1>Task claiming by agents</h1>
+
+<p class="def">Parallel agents take work from a shared list, and an agent claims a task, for example by writing a lock file, before working on it, so that no two agents take the same task.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 1800 2000 2400" data-poster="2"><svg viewBox="0 0 560 196">
+  <rect x="20" y="16" width="200" height="164" fill="#fff" stroke="#111"/>
+  <text x="36" y="50">lexer</text><text x="36" y="88">parser</text><text x="36" y="126">codegen</text><text x="36" y="164">tests</text>
+  <g class="part mark d2" data-on="1 2 3"><rect x="176" y="40" width="14" height="11" fill="#111"/><path d="M179 40 V36 a4 4 0 0 1 8 0 V40" fill="none" stroke="#111" stroke-width="1.6"/></g>
+  <text class="part d3" x="196" y="51" font-size="11" data-on="1 2 3">1</text>
+  <g class="part mark d2" data-on="3"><rect x="176" y="78" width="14" height="11" fill="#111"/><path d="M179 78 V74 a4 4 0 0 1 8 0 V78" fill="none" stroke="#111" stroke-width="1.6"/></g>
+  <text class="part d3" x="196" y="89" font-size="11" data-on="3">2</text>
+  <rect x="380" y="26" width="110" height="40" fill="#fff" stroke="#111"/><text x="396" y="51">agent 1</text>
+  <rect class="box" data-hot="2" x="380" y="124" width="110" height="40" fill="#fff" stroke="#111"/><text x="396" y="149">agent 2</text>
+  <path class="draw" d="M380 46 H230" fill="none" stroke="#111" data-on="1 2 3"/>
+  <path class="part d1" d="M238 41 L230 46 L238 51" fill="none" stroke="#111" data-on="1 2 3"/>
+  <path class="draw" d="M380 144 H320 V58 H234" fill="none" stroke="#c0392b" data-on="2"/>
+  <text class="part mark d3" x="246" y="76" fill="#c0392b" data-on="2">✕</text>
+  <path class="draw" d="M380 144 H320 V84 H230" fill="none" stroke="#111" data-on="3"/>
+  <path class="part d1" d="M238 79 L230 84 L238 89" fill="none" stroke="#111" data-on="3"/>
+</svg></div><figcaption>Scheme of Task claiming by agents. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">“Subtasks: A to-do list where any agent can add a task and the first helper to claim it owns it.”</blockquote><p class="by">Barry Zhang, Tianyi Peng, Elle Najt, Keller Scholl, and Lance Martin · <a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/" rel="noopener">Safely scaling multi-agent teams with Claude Fable 5.2</a> · <time datetime="2026-11-09">2026</time></p></li><li><blockquote cite="https://www.anthropic.com/engineering/building-c-compiler">“Claude takes a &quot;lock&quot; on a task by writing a text file to current_tasks/ (e.g., one agent might lock current_tasks/parse_if_statement.txt, while another locks current_tasks/codegen_function_definition.txt).”</blockquote><p class="by">Nicholas Carlini · <a href="https://www.anthropic.com/engineering/building-c-compiler" rel="noopener">Building a C compiler with parallel Claudes</a> · <time datetime="2026-02-05">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/parallel-work/#agent-task-claiming">Rank it in the Parallel work tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLI tools instead of MCP · Agentic coding practices</title>
+<meta name="description" content="Services are given to the agent as small command-line tools instead of MCP servers; the agent calls them from bash and, where a tool has a README…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/cli-instead-of-mcp/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="CLI tools instead of MCP">
+<meta property="og:description" content="Services are given to the agent as small command-line tools instead of MCP servers; the agent calls them from bash and, where a tool has a README…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/cli-instead-of-mcp/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/cli-instead-of-mcp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CLI tools instead of MCP: Services are given to the agent as small command-line tools instead of MCP servers; the agent calls them from bash and, where a tool has a README…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "CLI tools instead of MCP", "description": "Services are given to the agent as small command-line tools instead of MCP servers; the agent calls them from bash and, where a tool has a README, reads it only when it needs the tool.", "url": "https://inmve.github.io/agentic-coding-practices/p/cli-instead-of-mcp/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Coding & debugging", "item": "https://inmve.github.io/agentic-coding-practices/lists/coding-and-debugging/"}, {"@type": "ListItem", "position": 3, "name": "CLI tools instead of MCP", "item": "https://inmve.github.io/agentic-coding-practices/p/cli-instead-of-mcp/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/coding-and-debugging/#cli-instead-of-mcp" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/coding-and-debugging/#cli-instead-of-mcp" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/coding-and-debugging/">Coding &amp; debugging</a></nav>
+<h1>CLI tools instead of MCP</h1>
+
+<p class="def">Services are given to the agent as small command-line tools instead of MCP servers; the agent calls them from bash and, where a tool has a README, reads it only when it needs the tool.</p>
+<figure class="scheme"><div class="still"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" role="img" aria-label="Tool servers load their schemas into every session; a command-line tool costs only its README when used"><defs>
+<pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2e2a33" stroke-width="0.7"/></pattern>
+<marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#2e2a33" stroke-width="1"/></marker>
+</defs>
+<style>text{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:10.5px;fill:#2e2a33} .m{fill:#8a8490} .r{fill:#d2544a} .g{fill:#3f9a5a}</style><text x="10" y="28" class="m" style="paint-order:stroke;stroke:#fff;stroke-width:3px">MCP</text><rect x="60" y="14" width="360" height="22" fill="url(#h)" stroke="#2e2a33"/><text x="70" y="30" style="paint-order:stroke;stroke:#fff;stroke-width:3px">tool schemas, every session</text><text x="10" y="78" class="m" style="paint-order:stroke;stroke:#fff;stroke-width:3px">CLI</text><rect x="60" y="64" width="40" height="22" fill="none" stroke="#2e2a33"/><text x="110" y="80" class="m" style="paint-order:stroke;stroke:#fff;stroke-width:3px">README, read when needed</text></svg>
+</div><figcaption>Scheme of CLI tools instead of MCP.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://lucumr.pocoo.org/2026/10/6/codemode/">“One of the reasons we strongly lean towards CLI and bash is because it allows easy composition of calls, and because the model also learns how the file system works when it’s trained.”</blockquote><p class="by">Armin Ronacher · <a href="https://lucumr.pocoo.org/2026/10/6/codemode/" rel="noopener">What is Codemode</a> · <time datetime="2026-10-06">2026</time></p></li><li><blockquote cite="https://steipete.me/posts/2025/shipping-at-inference-speed/">“The simplest form is text, so by default, whatever I wanna build, it starts as CLI. Agents can call it directly and verify output - closing the loop.”</blockquote><p class="by">Peter Steinberger · <a href="https://steipete.me/posts/2025/shipping-at-inference-speed/" rel="noopener">Shipping at Inference-Speed</a> · <time datetime="2025-12-28">2025</time></p></li><li><blockquote cite="https://mariozechner.at/posts/2025-11-30-pi-coding-agent/">“The alternative is simple: build CLI tools with README files. The agent reads the README when it needs the tool, pays the token cost only when necessary (progressive disclosure), and can use bash to invoke the tool.”</blockquote><p class="by">Mario Zechner · <a href="https://mariozechner.at/posts/2025-11-30-pi-coding-agent/" rel="noopener">What I learned building an opinionated and minimal coding agent</a> · <time datetime="2025-11-30">2025</time></p></li><li><blockquote cite="https://blog.sshh.io/p/how-i-use-every-claude-code-feature">“All my stateless tools (like Jira, AWS, GitHub) have been migrated to simple CLIs.”</blockquote><p class="by">Shrivu Shankar · <a href="https://blog.sshh.io/p/how-i-use-every-claude-code-feature" rel="noopener">How I Use Every Claude Code Feature</a> · <time datetime="2025-11-02">2025</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/coding-and-debugging/#cli-instead-of-mcp">Rank it in the Coding &amp; debugging tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Early interruption · Agentic coding practices</title>
+<meta name="description" content="The developer stops the agent as soon as it goes in a wrong direction and gives it a correction.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/interrupt-and-redirect-often/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Early interruption">
+<meta property="og:description" content="The developer stops the agent as soon as it goes in a wrong direction and gives it a correction.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/interrupt-and-redirect-often/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/interrupt-and-redirect-often.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Early interruption: The developer stops the agent as soon as it goes in a wrong direction and gives it a correction.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Early interruption", "description": "The developer stops the agent as soon as it goes in a wrong direction and gives it a correction.", "url": "https://inmve.github.io/agentic-coding-practices/p/interrupt-and-redirect-often/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Steering the agent", "item": "https://inmve.github.io/agentic-coding-practices/lists/steering-the-agent/"}, {"@type": "ListItem", "position": 3, "name": "Early interruption", "item": "https://inmve.github.io/agentic-coding-practices/p/interrupt-and-redirect-often/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/steering-the-agent/#interrupt-and-redirect-often" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/steering-the-agent/#interrupt-and-redirect-often" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/steering-the-agent/">Steering the agent</a></nav>
+<h1>Early interruption</h1>
+
+<p class="def">The developer stops the agent as soon as it goes in a wrong direction and gives it a correction.</p>
+<figure class="scheme"><div class="mfig" data-durations="1600 1800 1600 2200" data-poster="3"><svg viewBox="0 0 300 165">
+  <text x="10" y="108">start</text>
+  <rect class="box" data-good="3" x="214" y="12" width="76" height="32" fill="#fff" stroke="#111"/><text x="230" y="33">goal</text>
+  <path class="draw" d="M52 104 H112" fill="none" stroke="#111" data-on="0 1 2 3"/>
+  <path class="draw" d="M112 104 V150" fill="none" stroke="#c0392b" data-on="1 2"/>
+  <text class="part d1" x="122" y="148" fill="#c0392b" data-on="1 2">wrong way</text>
+  <text class="part mark" x="104" y="134" fill="#c0392b" font-weight="700" data-on="2 3">✕</text>
+  <text class="part d1" x="122" y="128" data-on="2 3">stop: use the API</text>
+  <path class="draw" d="M112 104 V28 H212" fill="none" stroke="#2a7d3f" data-on="3"/>
+  <text class="part d3" x="122" y="62" fill="#2a7d3f" data-on="3">corrected</text>
+</svg></div><figcaption>Scheme of Early interruption. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://zed.dev/blog/on-programming-with-agents">“Watch for signs the agent is off-track: unexpected file changes, repetitive attempts at the same fix, or TODO comments where real code should be. When you see these, stop and try to understand why the agent ran aground.”</blockquote><p class="by">Mikayla Maki · <a href="https://zed.dev/blog/on-programming-with-agents" rel="noopener">On Programming with Agents</a> · <time datetime="2026-01-23">2026</time></p></li><li><blockquote cite="https://www.anthropic.com/engineering/claude-code-best-practices#:~:text=Watch%20the%20first%20minute%2C%20press%20Esc">“Watch the first minute, press Esc the moment Claude drifts, and after two failed corrections run /clear and write a better prompt instead of a third.”</blockquote><p class="by">Anthropic · <a href="https://www.anthropic.com/engineering/claude-code-best-practices#:~:text=Watch%20the%20first%20minute%2C%20press%20Esc" rel="noopener">Best practices for Claude Code</a></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/steering-the-agent/#interrupt-and-redirect-often">Rank it in the Steering the agent tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

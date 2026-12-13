@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cap on CI rounds per agent run · Agentic coding practices</title>
+<meta name="description" content="An unattended agent gets at most a fixed number of CI rounds per task, two at Stripe, because every round costs tokens, compute and time.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/ci-rounds-cap/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Cap on CI rounds per agent run">
+<meta property="og:description" content="An unattended agent gets at most a fixed number of CI rounds per task, two at Stripe, because every round costs tokens, compute and time.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/ci-rounds-cap/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/ci-rounds-cap.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cap on CI rounds per agent run: An unattended agent gets at most a fixed number of CI rounds per task, two at Stripe, because every round costs tokens, compute and time.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Cap on CI rounds per agent run", "description": "An unattended agent gets at most a fixed number of CI rounds per task, two at Stripe, because every round costs tokens, compute and time.", "url": "https://inmve.github.io/agentic-coding-practices/p/ci-rounds-cap/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Tests and verification", "item": "https://inmve.github.io/agentic-coding-practices/lists/tests-and-verification/"}, {"@type": "ListItem", "position": 3, "name": "Cap on CI rounds per agent run", "item": "https://inmve.github.io/agentic-coding-practices/p/ci-rounds-cap/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/tests-and-verification/#ci-rounds-cap" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/tests-and-verification/#ci-rounds-cap" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/tests-and-verification/">Tests and verification</a></nav>
+<h1>Cap on CI rounds per agent run</h1>
+
+<p class="def">An unattended agent gets at most a fixed number of CI rounds per task, two at Stripe, because every round costs tokens, compute and time.</p>
+<figure class="scheme"><div class="mfig" data-durations="1300 1800 1800 2400" data-poster="3"><svg viewBox="0 0 560 150">
+  <rect x="20" y="40" width="90" height="44" fill="#fff" stroke="#111"/>
+  <text x="36" y="67">agent</text>
+  <path class="draw" d="M110 62 H148" fill="none" stroke="#111" data-on="1 2 3"/>
+  <rect class="box" data-hot="1" x="150" y="40" width="110" height="44" fill="#fff" stroke="#111"/>
+  <text x="166" y="67">CI 1</text>
+  <text class="part mark d2" x="232" y="67" fill="#c0392b" data-on="1 2 3">✕</text>
+  <path class="draw" d="M260 62 H278" fill="none" stroke="#111" data-on="2 3"/>
+  <rect class="box" data-hot="2" x="280" y="40" width="110" height="44" fill="#fff" stroke="#111"/>
+  <text x="296" y="67">CI 2</text>
+  <text class="part mark d2" x="362" y="67" fill="#c0392b" data-on="2 3">✕</text>
+  <rect x="420" y="40" width="110" height="44" fill="#fff" stroke="#999" stroke-dasharray="4 3"/>
+  <text x="436" y="67" fill="#999">CI 3</text>
+  <path class="draw d1" d="M420 40 L530 84" fill="none" stroke="#c0392b" data-on="3"/>
+  <text class="part d2" x="420" y="112" fill="#c0392b" data-on="3">stop</text>
+</svg></div><figcaption>Scheme of Cap on CI rounds per agent run. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents">“Since CI runs cost tokens, compute, and time, we only have at most two rounds of CI.”</blockquote><p class="by">Alistair Gray · <a href="https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents" rel="noopener">Minions: Stripe’s one-shot, end-to-end coding agents</a> · <time datetime="2026-02-09">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/tests-and-verification/#ci-rounds-cap">Rank it in the Tests and verification tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

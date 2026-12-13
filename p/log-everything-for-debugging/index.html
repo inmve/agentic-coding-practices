@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logs for agent debugging · Agentic coding practices</title>
+<meta name="description" content="A system is built with detailed logging, so that an agent can read the logs and find the cause of a problem.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/log-everything-for-debugging/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Logs for agent debugging">
+<meta property="og:description" content="A system is built with detailed logging, so that an agent can read the logs and find the cause of a problem.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/log-everything-for-debugging/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/log-everything-for-debugging.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logs for agent debugging: A system is built with detailed logging, so that an agent can read the logs and find the cause of a problem.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Logs for agent debugging", "description": "A system is built with detailed logging, so that an agent can read the logs and find the cause of a problem.", "url": "https://inmve.github.io/agentic-coding-practices/p/log-everything-for-debugging/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Coding & debugging", "item": "https://inmve.github.io/agentic-coding-practices/lists/coding-and-debugging/"}, {"@type": "ListItem", "position": 3, "name": "Logs for agent debugging", "item": "https://inmve.github.io/agentic-coding-practices/p/log-everything-for-debugging/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/coding-and-debugging/#log-everything-for-debugging" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/coding-and-debugging/#log-everything-for-debugging" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/coding-and-debugging/">Coding &amp; debugging</a></nav>
+<h1>Logs for agent debugging</h1>
+
+<p class="def">A system is built with detailed logging, so that an agent can read the logs and find the cause of a problem.</p>
+<figure class="scheme"><div class="still"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" role="img" aria-label="Services write detailed logs, and the agent finds the cause there"><defs>
+<pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2e2a33" stroke-width="0.7"/></pattern>
+<marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#2e2a33" stroke-width="1"/></marker>
+</defs>
+<style>text{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:10.5px;fill:#2e2a33} .m{fill:#8a8490} .r{fill:#d2544a} .g{fill:#3f9a5a}</style><rect x="10" y="20" width="70" height="26" fill="none" stroke="#2e2a33"/><text x="18" y="37.0" style="paint-order:stroke;stroke:#fff;stroke-width:3px">api</text><rect x="10" y="70" width="70" height="26" fill="none" stroke="#2e2a33"/><text x="18" y="87.0" style="paint-order:stroke;stroke:#fff;stroke-width:3px">worker</text><path d="M80 33 H130 V50" fill="none" stroke="#2e2a33" stroke-dasharray="3 3" marker-end="url(#a)"/><path d="M80 83 H130 V66" fill="none" stroke="#2e2a33" stroke-dasharray="3 3" marker-end="url(#a)"/><path d="M132 14 h180 l10 10 v82 h-190 z M312 14 v10 h10" fill="#fff" stroke="#2e2a33"/><text x="140" y="30" style="paint-order:stroke;stroke:#fff;stroke-width:3px">app.log</text><text x="140" y="46" style="paint-order:stroke;stroke:#fff;stroke-width:3px">INFO  start</text><text x="140" y="60" style="paint-order:stroke;stroke:#fff;stroke-width:3px">WARN  retry 2</text><rect x="136" y="64" width="180" height="16" fill="url(#h)" stroke="#2e2a33"/><text x="140" y="76" class="r" style="paint-order:stroke;stroke:#fff;stroke-width:3px">ERROR db timeout</text><text x="140" y="96" style="paint-order:stroke;stroke:#fff;stroke-width:3px">INFO  stop</text><line x1="380" y1="72" x2="324" y2="72" stroke="#2e2a33" marker-end="url(#a)"/><rect x="380" y="56" width="52" height="30" fill="none" stroke="#2e2a33"/><text x="388" y="75.0" style="paint-order:stroke;stroke:#fff;stroke-width:3px">agent</text></svg>
+</div><figcaption>Scheme of Logs for agent debugging.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/">“Every measurement was mirrored to the app&#x27;s on-disk log, so an agent could read runtime behavior with nobody at the keyboard.”</blockquote><p class="by">Alberto Gimeno · <a href="https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/" rel="noopener">Rendering huge pull requests in the GitHub Copilot app</a> · <time datetime="2026-09-23">2026</time></p></li><li><blockquote cite="https://lucumr.pocoo.org/2025/6/12/agentic-coding/#:~:text=In%20general%20logging%20is%20super%20important">“In general logging is super important. For instance my app currently has a sign in and register flow that sends an email to the user. In debug mode (which the agent runs in), the email is just logged to stdout.”</blockquote><p class="by">Armin Ronacher · <a href="https://lucumr.pocoo.org/2025/6/12/agentic-coding/#:~:text=In%20general%20logging%20is%20super%20important" rel="noopener">Agentic Coding Recommendations</a> · <time datetime="2025-06-12">2025</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/coding-and-debugging/#log-everything-for-debugging">Rank it in the Coding &amp; debugging tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent-controlled feature flags · Agentic coding practices</title>
+<meta name="description" content="An agent puts its own changes behind feature flags for gradual rollout and reads the flag&#x27;s results as feedback on whether the change does what it claimed.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/agent-gated-feature-flags/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Agent-controlled feature flags">
+<meta property="og:description" content="An agent puts its own changes behind feature flags for gradual rollout and reads the flag&#x27;s results as feedback on whether the change does what it claimed.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/agent-gated-feature-flags/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/agent-gated-feature-flags.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agent-controlled feature flags: An agent puts its own changes behind feature flags for gradual rollout and reads the flag&#x27;s results as feedback on whether the change does what it claimed.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Agent-controlled feature flags", "description": "An agent puts its own changes behind feature flags for gradual rollout and reads the flag's results as feedback on whether the change does what it claimed.", "url": "https://inmve.github.io/agentic-coding-practices/p/agent-gated-feature-flags/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Review & release", "item": "https://inmve.github.io/agentic-coding-practices/lists/review-and-release/"}, {"@type": "ListItem", "position": 3, "name": "Agent-controlled feature flags", "item": "https://inmve.github.io/agentic-coding-practices/p/agent-gated-feature-flags/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/review-and-release/#agent-gated-feature-flags" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/review-and-release/#agent-gated-feature-flags" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/review-and-release/">Review &amp; release</a></nav>
+<h1>Agent-controlled feature flags</h1>
+
+<p class="def">An agent puts its own changes behind feature flags for gradual rollout and reads the flag&#x27;s results as feedback on whether the change does what it claimed.</p>
+<figure class="scheme"><div class="mfig" data-durations="1600 1700 2000 2100" data-poster="2"><svg viewBox="0 0 560 170">
+  <rect class="box" data-hot="2" x="20" y="52" width="100" height="46" fill="#fff" stroke="#111"/>
+  <text x="38" y="80">agent</text>
+  <path class="draw" d="M120 75 H208" fill="none" stroke="#111" data-on="0 1 3"/>
+  <text x="210" y="46">rollout</text>
+  <rect x="210" y="60" width="320" height="30" fill="#fff" stroke="#111"/>
+  <rect class="move fillbar" data-hot="2" x="210" y="60" width="320" height="30" fill="#111" data-t="0:scaleX(.05);1:scaleX(.25);3:scaleX(.05)"/>
+  <text class="part" x="210" y="112" data-on="0">5%</text>
+  <text class="part" x="210" y="112" data-on="1">25%</text>
+  <text class="part" x="210" y="112" fill="#c0392b" data-on="2">25%, error rate up</text>
+  <text class="part d2" x="210" y="112" fill="#2a7d3f" data-on="3">back to 5%</text>
+  <path class="draw" d="M370 90 V140 H70 V100" fill="none" stroke="#c0392b" data-on="2"/>
+  <text class="part d3" x="150" y="156" fill="#c0392b" data-on="2">the flag's own metrics</text>
+</svg></div><figcaption>Scheme of Agent-controlled feature flags. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.com/resources/articles/ai-ci-cd-on-call">“The first stage of our rollout process usually involves Claude managing canary traffic, monitoring for issues, and automatically ramping a given feature flag up or down.”</blockquote><p class="by">Sachin Malhotra · <a href="https://claude.com/resources/articles/ai-ci-cd-on-call" rel="noopener">How Claude Tag serves as Anthropic’s first responder for CI/CD failures</a> · <time datetime="2026-08-18">2026</time></p></li><li><blockquote cite="https://www.honeycomb.io/blog/ai-amplifies-existing-practices-lessons-ai-first-strategy">“The new angle is that agents can be given the ability to gate their own changes for gradual rollout; the flag itself becomes the feedback signal for whether the change is doing what it claimed.”</blockquote><p class="by">Liz Fong-Jones · <a href="https://www.honeycomb.io/blog/ai-amplifies-existing-practices-lessons-ai-first-strategy" rel="noopener">AI Amplifies Your Existing Practices: Lessons from Our Shift to an AI-First Strategy</a> · <time datetime="2026-07-16">2026</time></p></li></ul></section>
+<p class="rel"><b>Grew from:</b> <a href="../feature-flags/">Feature flags</a></p>
+
+<p class="back">Where would you put it? <a href="../../lists/review-and-release/#agent-gated-feature-flags">Rank it in the Review &amp; release tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

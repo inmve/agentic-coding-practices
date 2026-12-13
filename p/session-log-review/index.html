@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent session log review · Agentic coding practices</title>
+<meta name="description" content="Saved agent session logs are reviewed regularly, by scripts, people or another agent, for repeated errors and permission requests, and the agent&#x27;s…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/session-log-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Agent session log review">
+<meta property="og:description" content="Saved agent session logs are reviewed regularly, by scripts, people or another agent, for repeated errors and permission requests, and the agent&#x27;s…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/session-log-review/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/session-log-review.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agent session log review: Saved agent session logs are reviewed regularly, by scripts, people or another agent, for repeated errors and permission requests, and the agent&#x27;s…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Agent session log review", "description": "Saved agent session logs are reviewed regularly, by scripts, people or another agent, for repeated errors and permission requests, and the agent's instructions and tools are changed in response.", "url": "https://inmve.github.io/agentic-coding-practices/p/session-log-review/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Maintaining the agent setup", "item": "https://inmve.github.io/agentic-coding-practices/lists/maintaining-the-agent-setup/"}, {"@type": "ListItem", "position": 3, "name": "Agent session log review", "item": "https://inmve.github.io/agentic-coding-practices/p/session-log-review/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/maintaining-the-agent-setup/#session-log-review" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/maintaining-the-agent-setup/#session-log-review" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/maintaining-the-agent-setup/">Maintaining the agent setup</a></nav>
+<h1>Agent session log review</h1>
+
+<p class="def">Saved agent session logs are reviewed regularly, by scripts, people or another agent, for repeated errors and permission requests, and the agent&#x27;s instructions and tools are changed in response.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 2100 1800 2400" data-poster="3"><svg viewBox="0 0 560 170">
+  <text x="20" y="18">sessions</text>
+  <g stroke="#999" fill="none">
+    <rect x="20" y="26" width="80" height="120" stroke="#111"/><rect x="112" y="26" width="80" height="120" stroke="#111"/><rect x="204" y="26" width="80" height="120" stroke="#111"/>
+    <path d="M30 46 H86 M30 66 H78 M30 86 H90 M30 106 H70 M30 126 H84"/>
+    <path d="M122 46 H170 M122 66 H182 M122 86 H164 M122 106 H178 M122 126 H160"/>
+    <path d="M214 46 H274 M214 66 H262 M214 86 H270 M214 106 H256 M214 126 H272"/>
+  </g>
+  <path class="draw d1" d="M30 86 H90" fill="none" stroke="#c0392b" stroke-width="2.4" data-on="1 2 3"/>
+  <path class="draw d2" d="M122 66 H182" fill="none" stroke="#c0392b" stroke-width="2.4" data-on="1 2 3"/>
+  <path class="draw d3" d="M214 126 H274" fill="none" stroke="#c0392b" stroke-width="2.4" data-on="1 2 3"/>
+  <path class="draw" d="M284 86 H318" fill="none" stroke="#111" data-on="2 3"/>
+  <text class="part d2" x="326" y="91" fill="#c0392b" data-on="2 3">×3</text>
+  <path class="draw" d="M352 86 H388" fill="none" stroke="#111" data-on="3"/>
+  <rect class="box" data-good="3" x="390" y="36" width="150" height="100" fill="#fff" stroke="#111"/>
+  <text x="404" y="60">CLAUDE.md</text>
+  <path d="M404 78 H510 M404 96 H480" stroke="#999"/>
+  <text class="part d2" x="404" y="124" fill="#2a7d3f" data-on="3">+ rule</text>
+</svg></div><figcaption>Scheme of Agent session log review. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://shopify.engineering/remote-dev">“We categorize each conversation based on how good the outcome was, and use the failures as input for an LLM to find improvements.”</blockquote><p class="by">Michael Garfinkle, Mauricio de Meirelles, David Cortes · <a href="https://shopify.engineering/remote-dev" rel="noopener">We gave AI agents a mobile dev environment</a> · <time datetime="2026-10-22">2026</time></p></li><li><blockquote cite="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/">“Using a workflow, go through my last 50 sessions and mine them for corrections I keep making and turn the recurring ones into CLAUDE.md rules”</blockquote><p class="by">Thariq Shihipar and Sid Bidasaria · <a href="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/" rel="noopener">A harness for every task: dynamic workflows in Claude Code</a> · <time datetime="2026-06-02">2026</time></p></li><li><blockquote cite="https://blog.sshh.io/p/how-i-use-every-claude-code-feature">“I have scripts that run meta-analysis on these logs, looking for common exceptions, permission requests, and error patterns to help improve agent-facing context.”</blockquote><p class="by">Shrivu Shankar · <a href="https://blog.sshh.io/p/how-i-use-every-claude-code-feature" rel="noopener">How I Use Every Claude Code Feature</a> · <time datetime="2025-11-02">2025</time></p></li></ul></section>
+<p class="rel"><b>Grew from:</b> <a href="../retrospective/">Retrospective</a></p>
+
+<p class="back">Where would you put it? <a href="../../lists/maintaining-the-agent-setup/#session-log-review">Rank it in the Maintaining the agent setup tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

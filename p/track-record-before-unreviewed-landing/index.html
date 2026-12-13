@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track record before landing without review · Agentic coding practices</title>
+<meta name="description" content="A recurring automated source of code changes, such as a fixed prompt that an agent runs again and again, may land its changes without a person…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/track-record-before-unreviewed-landing/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Track record before landing without review">
+<meta property="og:description" content="A recurring automated source of code changes, such as a fixed prompt that an agent runs again and again, may land its changes without a person…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/track-record-before-unreviewed-landing/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/track-record-before-unreviewed-landing.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Track record before landing without review: A recurring automated source of code changes, such as a fixed prompt that an agent runs again and again, may land its changes without a person…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Track record before landing without review", "description": "A recurring automated source of code changes, such as a fixed prompt that an agent runs again and again, may land its changes without a person reviewing each one only after a clean record over a set period: no incidents, few reverts, few rejections by people and enough landed changes; a source that caused an incident is blocked.", "url": "https://inmve.github.io/agentic-coding-practices/p/track-record-before-unreviewed-landing/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Risk and ownership", "item": "https://inmve.github.io/agentic-coding-practices/lists/risk-and-ownership/"}, {"@type": "ListItem", "position": 3, "name": "Track record before landing without review", "item": "https://inmve.github.io/agentic-coding-practices/p/track-record-before-unreviewed-landing/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/risk-and-ownership/#track-record-before-unreviewed-landing" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/risk-and-ownership/#track-record-before-unreviewed-landing" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/risk-and-ownership/">Risk and ownership</a></nav>
+<h1>Track record before landing without review</h1>
+
+<p class="def">A recurring automated source of code changes, such as a fixed prompt that an agent runs again and again, may land its changes without a person reviewing each one only after a clean record over a set period: no incidents, few reverts, few rejections by people and enough landed changes; a source that caused an incident is blocked.</p>
+<figure class="scheme"><div class="mfig" data-durations="1500 2000 2100 2400" data-poster="3"><svg viewBox="0 0 560 210">
+  <rect x="20" y="40" width="90" height="36" fill="#fff" stroke="#111"/><text x="34" y="63">change</text>
+  <rect x="210" y="40" width="100" height="36" fill="#fff" stroke="#111"/><text x="224" y="63">review</text>
+  <rect class="box" data-good="3" x="410" y="40" width="110" height="36" fill="#fff" stroke="#111"/><text x="424" y="63">landed</text>
+  <path class="draw" d="M110 58 H208" fill="none" stroke="#111" data-on="0 1 2"/>
+  <path class="draw d2" d="M310 58 H408" fill="none" stroke="#111" data-on="0 1 2"/>
+  <path class="draw" d="M110 50 H150 V16 H370 V50 H408" fill="none" stroke="#2a7d3f" stroke-width="1.6" data-on="3"/>
+  <text x="20" y="112">60 days</text>
+  <rect x="100" y="100" width="440" height="14" fill="#fff" stroke="#111"/>
+  <rect class="move" x="100" y="100" width="440" height="14" fill="#111" data-t="0:scaleX(0);1:scaleX(1)"/>
+  <text class="part d1" x="100" y="148" data-on="2 3">0 incidents</text>
+  <text class="part d2" x="100" y="170" data-on="2 3">few reverts</text>
+  <text class="part d3" x="100" y="192" data-on="2 3">few rejections</text>
+  <text class="part mark d1" x="240" y="148" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part mark d2" x="240" y="170" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part mark d3" x="240" y="192" fill="#2a7d3f" data-on="2 3">✓</text>
+</svg></div><figcaption>Scheme of Track record before landing without review. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://arxiv.org/html/2605.30208">“Risk history heuristics. Each runbook must demonstrate a clean track record over a 60-day lookback window: zero PIs, a low revert rate, a low human rejection rate, and a minimum number of landed diffs to establish statistical confidence.”</blockquote><p class="by">Chris Adams et al. · <a href="https://arxiv.org/html/2605.30208" rel="noopener">Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency</a> · <time datetime="2026-06-12">2026</time></p></li><li><blockquote cite="https://arxiv.org/html/2605.30208">“Specific runbooks that have caused incidents or that target sensitive areas are permanently blocked from RADAR-landing.”</blockquote><p class="by">Chris Adams et al. · <a href="https://arxiv.org/html/2605.30208" rel="noopener">Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency</a> · <time datetime="2026-06-12">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/risk-and-ownership/#track-record-before-unreviewed-landing">Rank it in the Risk and ownership tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

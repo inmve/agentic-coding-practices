@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Known-good oracle · Agentic coding practices</title>
+<meta name="description" content="The output of agent-written code is compared against an existing known-good implementation, which also narrows down which part of the agent&#x27;s code is…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/known-good-oracle/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Known-good oracle">
+<meta property="og:description" content="The output of agent-written code is compared against an existing known-good implementation, which also narrows down which part of the agent&#x27;s code is…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/known-good-oracle/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/known-good-oracle.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Known-good oracle: The output of agent-written code is compared against an existing known-good implementation, which also narrows down which part of the agent&#x27;s code is…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Known-good oracle", "description": "The output of agent-written code is compared against an existing known-good implementation, which also narrows down which part of the agent's code is at fault.", "url": "https://inmve.github.io/agentic-coding-practices/p/known-good-oracle/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Tests and verification", "item": "https://inmve.github.io/agentic-coding-practices/lists/tests-and-verification/"}, {"@type": "ListItem", "position": 3, "name": "Known-good oracle", "item": "https://inmve.github.io/agentic-coding-practices/p/known-good-oracle/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/tests-and-verification/#known-good-oracle" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/tests-and-verification/#known-good-oracle" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/tests-and-verification/">Tests and verification</a></nav>
+<h1>Known-good oracle</h1>
+
+<p class="def">The output of agent-written code is compared against an existing known-good implementation, which also narrows down which part of the agent&#x27;s code is at fault.</p>
+<figure class="scheme"><div class="mfig" data-durations="1500 1800 2200 2500" data-poster="3"><svg viewBox="0 0 300 190">
+  <text x="10" y="16" fill="#999">same source files</text>
+  <rect x="10" y="26" width="130" height="30" fill="#fff" stroke="#111"/><text x="22" y="46">GCC</text>
+  <rect class="box" data-hot="1 2 3" x="10" y="66" width="130" height="30" fill="#fff" stroke="#111"/><text x="22" y="86">new compiler</text>
+  <path class="draw" d="M140 41 H158" fill="none" stroke="#111" data-on="1 2 3"/>
+  <path class="draw" d="M140 81 H158" fill="none" stroke="#111" data-on="1 2 3"/>
+  <text class="part d1" x="164" y="46" fill="#2a7d3f" data-on="1 2 3">works ✓</text>
+  <text class="part d2" x="164" y="86" fill="#c0392b" data-on="1 2 3">fails ✕</text>
+  <text class="part" x="10" y="120" data-on="2 3">mixed: most files by GCC</text>
+  <g class="part d1" data-on="2 3"><rect class="fillbar" x="10" y="128" width="30" height="22" fill="#ddd" stroke="#999"/><rect class="fillbar" x="46" y="128" width="30" height="22" fill="#ddd" stroke="#999"/><rect class="fillbar" x="82" y="128" width="30" height="22" fill="#fff" stroke="#999"/><rect class="fillbar" x="118" y="128" width="30" height="22" fill="#ddd" stroke="#999"/><rect class="fillbar" x="154" y="128" width="30" height="22" fill="#ddd" stroke="#999"/><rect class="fillbar" data-hot="3" x="190" y="128" width="30" height="22" fill="#fff" stroke="#999"/><rect class="fillbar" x="226" y="128" width="30" height="22" fill="#ddd" stroke="#999"/><rect class="fillbar" x="262" y="128" width="30" height="22" fill="#ddd" stroke="#999"/></g>
+  <path class="draw d2" d="M205 152 V166" fill="none" stroke="#c0392b" data-on="3"/>
+  <text class="part d3" x="160" y="182" fill="#c0392b" data-on="3">this file</text>
+</svg></div><figcaption>Scheme of Known-good oracle. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://www.thoughtworks.com/insights/blog/generative-ai/reimagining-api-modernization-with-deterministic-ai-assisted-engineering">“Automated comparison tests validated behavioral parity between legacy endpoints and migrated APIs.”</blockquote><p class="by">Aditya Sharma and Mahesh Kharade · <a href="https://www.thoughtworks.com/insights/blog/generative-ai/reimagining-api-modernization-with-deterministic-ai-assisted-engineering" rel="noopener">Reimagining API modernization with deterministic AI-assisted engineering</a> · <time datetime="2026-03-27">2026</time></p></li><li><blockquote cite="https://www.anthropic.com/engineering/building-c-compiler">“The fix was to use GCC as an online known-good compiler oracle to compare against. I wrote a new test harness that randomly compiled most of the kernel using GCC, and only the remaining files with Claude’s C Compiler.”</blockquote><p class="by">Nicholas Carlini · <a href="https://www.anthropic.com/engineering/building-c-compiler" rel="noopener">Building a C compiler with parallel Claudes</a> · <time datetime="2026-02-05">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/tests-and-verification/#known-good-oracle">Rank it in the Tests and verification tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

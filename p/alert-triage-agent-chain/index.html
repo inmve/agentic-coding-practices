@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent chain for alert triage · Agentic coding practices</title>
+<meta name="description" content="An alert passes through agents: it is investigated, a plan is written, another agent reviews the plan, and if the plan holds up, a scoped fix arrives…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/alert-triage-agent-chain/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Agent chain for alert triage">
+<meta property="og:description" content="An alert passes through agents: it is investigated, a plan is written, another agent reviews the plan, and if the plan holds up, a scoped fix arrives…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/alert-triage-agent-chain/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/alert-triage-agent-chain.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agent chain for alert triage: An alert passes through agents: it is investigated, a plan is written, another agent reviews the plan, and if the plan holds up, a scoped fix arrives…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Agent chain for alert triage", "description": "An alert passes through agents: it is investigated, a plan is written, another agent reviews the plan, and if the plan holds up, a scoped fix arrives as a pull request with the on-call engineer tagged.", "url": "https://inmve.github.io/agentic-coding-practices/p/alert-triage-agent-chain/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Review & release", "item": "https://inmve.github.io/agentic-coding-practices/lists/review-and-release/"}, {"@type": "ListItem", "position": 3, "name": "Agent chain for alert triage", "item": "https://inmve.github.io/agentic-coding-practices/p/alert-triage-agent-chain/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/review-and-release/#alert-triage-agent-chain" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/review-and-release/#alert-triage-agent-chain" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/review-and-release/">Review &amp; release</a></nav>
+<h1>Agent chain for alert triage</h1>
+
+<p class="def">An alert passes through agents: it is investigated, a plan is written, another agent reviews the plan, and if the plan holds up, a scoped fix arrives as a pull request with the on-call engineer tagged.</p>
+<figure class="scheme"><div class="mfig" data-durations="1200 1600 1700 1700 2100" data-poster="4"><svg viewBox="0 0 300 224">
+  <rect class="box" data-hot="0" x="10" y="10" width="90" height="30" fill="#fff" stroke="#111"/><text x="24" y="30" fill="#c0392b">alert</text>
+  <path class="draw" d="M55 40 V54" fill="none" stroke="#111" data-on="1 2 3 4"/>
+  <rect x="10" y="56" width="90" height="30" fill="#fff" stroke="#111"/><text x="20" y="76">agent 1</text>
+  <path class="draw d1" d="M100 71 H158" fill="none" stroke="#111" data-on="1 2 3 4"/>
+  <rect class="part box d2" data-good="2 3 4" x="160" y="56" width="130" height="30" fill="#fff" stroke="#111" data-on="1 2 3 4"/>
+  <text class="part d2" x="172" y="76" data-on="1 2 3 4">plan</text>
+  <text class="part mark d2" x="268" y="76" fill="#2a7d3f" data-on="2 3 4">✓</text>
+  <path class="draw" d="M55 86 V100" fill="none" stroke="#111" data-on="2 3 4"/>
+  <rect x="10" y="102" width="90" height="30" fill="#fff" stroke="#111"/><text x="20" y="122">agent 2</text>
+  <path class="draw d1" d="M100 117 H225 V88" fill="none" stroke="#111" stroke-dasharray="3 3" data-on="2 3 4"/>
+  <text class="part d1" x="116" y="112" data-on="2">reviews</text>
+  <path class="draw" d="M55 132 V146" fill="none" stroke="#111" data-on="3 4"/>
+  <rect x="10" y="148" width="90" height="30" fill="#fff" stroke="#111"/><text x="20" y="168">agent 3</text>
+  <path class="draw d1" d="M100 163 H158" fill="none" stroke="#111" data-on="3 4"/>
+  <rect class="part box d2" x="160" y="148" width="130" height="30" fill="#fff" stroke="#111" data-on="3 4"/>
+  <text class="part d2" x="172" y="168" data-on="3 4">PR, scoped fix</text>
+  <path class="draw" d="M225 178 V192" fill="none" stroke="#111" data-on="4"/>
+  <rect class="part box d1" data-good="4" x="140" y="194" width="150" height="26" fill="#fff" stroke="#111" data-on="4"/>
+  <text class="part d2" x="150" y="212" data-on="4">on-call engineer</text>
+</svg></div><figcaption>Scheme of Agent chain for alert triage. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://launchdarkly.com/blog/building-a-self-driving-ops-triage-loop/">“An alert lands, it gets investigated, a plan gets written, another agent reviews that plan, and if it holds up, a scoped fix shows up as a PR with the on-call already tagged.”</blockquote><p class="by">Ari Salem · <a href="https://launchdarkly.com/blog/building-a-self-driving-ops-triage-loop/" rel="noopener">Stories from the Factory Floor: Building a self-driving ops triage loop</a> · <time datetime="2026-09-03">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/review-and-release/#alert-triage-agent-chain">Rank it in the Review &amp; release tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

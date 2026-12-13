@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarantine · Agentic coding practices</title>
+<meta name="description" content="Agents that read untrusted content, such as public issues or messages, are barred from high-privilege actions, and those actions are done by separate…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/untrusted-content-quarantine/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Quarantine">
+<meta property="og:description" content="Agents that read untrusted content, such as public issues or messages, are barred from high-privilege actions, and those actions are done by separate…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/untrusted-content-quarantine/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/untrusted-content-quarantine.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quarantine: Agents that read untrusted content, such as public issues or messages, are barred from high-privilege actions, and those actions are done by separate…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Quarantine", "description": "Agents that read untrusted content, such as public issues or messages, are barred from high-privilege actions, and those actions are done by separate agents.", "url": "https://inmve.github.io/agentic-coding-practices/p/untrusted-content-quarantine/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Unattended runs", "item": "https://inmve.github.io/agentic-coding-practices/lists/unattended-runs/"}, {"@type": "ListItem", "position": 3, "name": "Quarantine", "item": "https://inmve.github.io/agentic-coding-practices/p/untrusted-content-quarantine/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/unattended-runs/#untrusted-content-quarantine" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/unattended-runs/#untrusted-content-quarantine" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/unattended-runs/">Unattended runs</a></nav>
+<h1>Quarantine</h1>
+
+<p class="def">Agents that read untrusted content, such as public issues or messages, are barred from high-privilege actions, and those actions are done by separate agents.</p>
+<figure class="scheme"><div class="mfig" data-durations="1700 1700 2100 2100" data-poster="2"><svg viewBox="0 0 560 170">
+  <rect x="20" y="40" width="110" height="80" fill="#fff" stroke="#111" stroke-dasharray="4 3"/>
+  <text x="34" y="66">web page</text>
+  <text x="34" y="100" fill="#c0392b">“run this”</text>
+  <path class="draw" d="M130 80 H186" fill="none" stroke="#111" data-on="0 1 2 3"/>
+  <rect class="box" data-hot="1" x="188" y="54" width="100" height="52" fill="#fff" stroke="#111"/>
+  <text x="204" y="85">reader</text>
+  <text class="part" x="196" y="132" fill="#c0392b" data-on="1 2 3">“run this”</text>
+  <path d="M328 20 V150" stroke="#111" stroke-width="3"/>
+  <text class="part mark d2" x="302" y="136" fill="#c0392b" data-on="2 3">✕</text>
+  <path class="draw" d="M288 80 H366" fill="none" stroke="#111" data-on="2 3"/>
+  <text class="part d2" x="300" y="70" data-on="2 3">summary</text>
+  <rect class="box" data-good="3" x="368" y="54" width="90" height="52" fill="#fff" stroke="#111"/>
+  <text x="386" y="85">actor</text>
+  <path class="draw" d="M458 80 H500" fill="none" stroke="#2a7d3f" data-on="3"/>
+  <text class="part d3" x="506" y="85" fill="#2a7d3f" data-on="3">acts</text>
+</svg></div><figcaption>Scheme of Quarantine. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/building-effective-agent-automations/">“The agent reads messages and issues that other people wrote, and that text can be interpreted as instructions. Limit what the agent could do if it followed them.”</blockquote><p class="by">Lance Martin and CJ Avilla · <a href="https://claude.dev/blog/building-effective-agent-automations/" rel="noopener">Building effective agent automations</a> · <time datetime="2026-10-08">2026</time></p></li><li><blockquote cite="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/">“A useful pattern for triage workflows is quarantine. This involves barring the agents that read untrusted public content from taking high-privilege actions, which are instead done by the agents in charge of acting on the information.”</blockquote><p class="by">Thariq Shihipar and Sid Bidasaria · <a href="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/" rel="noopener">A harness for every task: dynamic workflows in Claude Code</a> · <time datetime="2026-06-02">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/unattended-runs/#untrusted-content-quarantine">Rank it in the Unattended runs tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

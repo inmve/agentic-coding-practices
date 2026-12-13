@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent feedback loop · Agentic coding practices</title>
+<meta name="description" content="The agent is given a check it can run (tests, a build, a linter) and repeats the change and the check until the check passes.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/ai-feedback-loops/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Agent feedback loop">
+<meta property="og:description" content="The agent is given a check it can run (tests, a build, a linter) and repeats the change and the check until the check passes.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/ai-feedback-loops/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/ai-feedback-loops.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agent feedback loop: The agent is given a check it can run (tests, a build, a linter) and repeats the change and the check until the check passes.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Agent feedback loop", "description": "The agent is given a check it can run (tests, a build, a linter) and repeats the change and the check until the check passes.", "url": "https://inmve.github.io/agentic-coding-practices/p/ai-feedback-loops/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Coding & debugging", "item": "https://inmve.github.io/agentic-coding-practices/lists/coding-and-debugging/"}, {"@type": "ListItem", "position": 3, "name": "Agent feedback loop", "item": "https://inmve.github.io/agentic-coding-practices/p/ai-feedback-loops/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/coding-and-debugging/#ai-feedback-loops" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/coding-and-debugging/#ai-feedback-loops" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/coding-and-debugging/">Coding &amp; debugging</a></nav>
+<h1>Agent feedback loop</h1>
+
+<p class="def">The agent is given a check it can run (tests, a build, a linter) and repeats the change and the check until the check passes.</p>
+<figure class="scheme"><div class="mfig" data-durations="1500 2100 1900 1400 2400" data-poster="2"><svg viewBox="0 0 560 190">
+  <rect class="box" data-hot="2" x="20" y="62" width="110" height="46" fill="#fff" stroke="#111"/>
+  <text class="part" x="34" y="90" data-on="0 1 2">change</text>
+  <text class="part" x="34" y="90" data-on="3 4">change 2</text>
+  <path class="draw" d="M130 85 H212" fill="none" stroke="#111" data-on="0 1 4"/>
+  <path class="part d2" d="M206 80 L214 85 L206 90" fill="none" stroke="#111" data-on="0 1 4"/>
+  <rect class="box" data-hot="1 2" data-good="4" x="220" y="26" width="170" height="120" fill="#fff" stroke="#111"/>
+  <text x="236" y="56">build</text><text x="236" y="90">lint</text><text x="236" y="124">tests</text>
+  <text class="part mark d1" x="356" y="56" fill="#2a7d3f" data-on="1 2">✓</text>
+  <text class="part mark d2" x="356" y="90" fill="#2a7d3f" data-on="1 2">✓</text>
+  <text class="part mark d3" x="356" y="124" fill="#c0392b" data-on="1 2">✕</text>
+  <text class="part d4" x="408" y="124" fill="#c0392b" data-on="1 2">1 failing</text>
+  <text class="part mark d2" x="356" y="56" fill="#2a7d3f" data-on="4">✓</text>
+  <text class="part mark d3" x="356" y="90" fill="#2a7d3f" data-on="4">✓</text>
+  <text class="part mark d4" x="356" y="124" fill="#2a7d3f" data-on="4">✓</text>
+  <text class="part d4" x="408" y="90" fill="#2a7d3f" data-on="4">done</text>
+  <path class="draw" d="M305 146 V172 H75 V114" fill="none" stroke="#c0392b" data-on="2"/>
+  <path class="part d3" d="M70 120 L75 112 L80 120" fill="none" stroke="#c0392b" data-on="2"/>
+  <text class="part d2" x="150" y="186" fill="#c0392b" data-on="2">output of the failing test</text>
+</svg></div><figcaption>Scheme of Agent feedback loop. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/solving-code-review-at-anthropic/">“We give Claude something it can run—like tests, a build or a screenshot to compare against the design—and ask it to show the output instead of saying it&#x27;s done. Then a subagent reviews the diff with fresh context.”</blockquote><p class="by">Addy Osmani, Morgan Westlee Lunt, and Qing Wang · <a href="https://claude.dev/blog/solving-code-review-at-anthropic/" rel="noopener">How the Claude Code team does code review</a> · <time datetime="2026-10-15">2026</time></p></li><li><blockquote cite="https://www.thoughtworks.com/insights/blog/generative-ai/harness-engineering-agent-feedback-exploring-ai-coding-sensors">“Sensors (feedback): These are tools that observe what the agent actually produced. They provide a loop for the agent to self-correct before a human even looks at the code.”</blockquote><p class="by">Birgitta Böckeler, Chris Ford · <a href="https://www.thoughtworks.com/insights/blog/generative-ai/harness-engineering-agent-feedback-exploring-ai-coding-sensors" rel="noopener">Harness engineering and agent feedback: Exploring AI coding sensors</a> · <time datetime="2026-05-13">2026</time></p></li><li><blockquote cite="https://www.indragie.com/blog/i-shipped-a-macos-app-built-entirely-by-claude-code#:~:text=Claude%20is%20most%20useful%20when">“Claude is most useful when it&#x27;s capable of independently driving feedback loops that allow it to make a change, test the change, and gather context on what failed to try another iteration.”</blockquote><p class="by">Indragie Karunaratne · <a href="https://www.indragie.com/blog/i-shipped-a-macos-app-built-entirely-by-claude-code#:~:text=Claude%20is%20most%20useful%20when" rel="noopener">I Shipped a macOS App Built Entirely by Claude Code</a> · <time datetime="2025-07-01">2025</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/coding-and-debugging/#ai-feedback-loops">Rank it in the Coding &amp; debugging tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

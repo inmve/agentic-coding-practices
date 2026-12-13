@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lookups on smaller subagents · Agentic coding practices</title>
+<meta name="description" content="Verbose reading such as file search, logs and test output goes to subagents on a smaller model, while code edits and decisions stay on the main model.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/lookups-on-smaller-subagents/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Lookups on smaller subagents">
+<meta property="og:description" content="Verbose reading such as file search, logs and test output goes to subagents on a smaller model, while code edits and decisions stay on the main model.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/lookups-on-smaller-subagents/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/lookups-on-smaller-subagents.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lookups on smaller subagents: Verbose reading such as file search, logs and test output goes to subagents on a smaller model, while code edits and decisions stay on the main model.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Lookups on smaller subagents", "description": "Verbose reading such as file search, logs and test output goes to subagents on a smaller model, while code edits and decisions stay on the main model.", "url": "https://inmve.github.io/agentic-coding-practices/p/lookups-on-smaller-subagents/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Prompts and models", "item": "https://inmve.github.io/agentic-coding-practices/lists/prompts-and-models/"}, {"@type": "ListItem", "position": 3, "name": "Lookups on smaller subagents", "item": "https://inmve.github.io/agentic-coding-practices/p/lookups-on-smaller-subagents/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/prompts-and-models/#lookups-on-smaller-subagents" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/prompts-and-models/#lookups-on-smaller-subagents" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/prompts-and-models/">Prompts and models</a></nav>
+<h1>Lookups on smaller subagents</h1>
+
+<p class="def">Verbose reading such as file search, logs and test output goes to subagents on a smaller model, while code edits and decisions stay on the main model.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 2200 2000 2200" data-poster="3"><svg viewBox="0 0 300 170">
+  <rect class="box" data-good="3" x="10" y="12" width="124" height="34" fill="#fff" stroke="#111"/><text x="22" y="34">main model</text>
+  <rect x="166" y="12" width="124" height="34" fill="#fff" stroke="#111"/><text x="178" y="34">subagent</text>
+  <text x="166" y="64" fill="#999">smaller model</text>
+  <path class="draw" d="M134 24 H164" fill="none" stroke="#111" data-on="1 2 3"/>
+  <rect class="part box" x="166" y="76" width="124" height="70" fill="#fff" stroke="#999" data-on="1 2 3"/>
+  <path class="draw d1" d="M176 92 H280" fill="none" stroke="#999" data-on="1 2 3"/>
+  <path class="draw d2" d="M176 106 H262" fill="none" stroke="#999" data-on="1 2 3"/>
+  <path class="draw d3" d="M176 120 H276" fill="none" stroke="#999" data-on="1 2 3"/>
+  <text class="part d4" x="176" y="139" fill="#999" data-on="1 2 3">12k log lines</text>
+  <path class="draw" d="M164 36 H136" fill="none" stroke="#111" data-on="2 3"/>
+  <rect class="part box d1" x="10" y="76" width="124" height="34" fill="#fff" stroke="#111" data-on="2 3"/>
+  <text class="part d1" x="22" y="98" data-on="2 3">3-line summary</text>
+  <text class="part d1" x="10" y="134" data-on="3">edit the code</text><text class="part mark d2" x="118" y="134" fill="#2a7d3f" data-on="3">✓</text>
+  <text class="part d3" x="10" y="160" fill="#999" data-on="3">context stays small</text>
+</svg></div><figcaption>Scheme of Lookups on smaller subagents. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/which-claude-model-should-you-build-with/">“Keep small models on work where a mistake is cheap to spot, like finding files, running tests and reading logs. Keep code edits and judgment calls on the main model.”</blockquote><p class="by">Addy Osmani · <a href="https://claude.dev/blog/which-claude-model-should-you-build-with/" rel="noopener">Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku</a> · <time datetime="2026-11-09">2026</time></p></li><li><blockquote cite="https://claude.dev/blog/which-claude-model-should-you-build-with/">“Keep the expensive model&#x27;s context for the decisions, and let cheaper subagents do the verbose reading.”</blockquote><p class="by">Addy Osmani · <a href="https://claude.dev/blog/which-claude-model-should-you-build-with/" rel="noopener">Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku</a> · <time datetime="2026-11-09">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/prompts-and-models/#lookups-on-smaller-subagents">Rank it in the Prompts and models tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

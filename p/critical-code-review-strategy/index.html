@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading agent-written code · Agentic coding practices</title>
+<meta name="description" content="The developer reads the code an agent wrote before accepting it.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/critical-code-review-strategy/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Reading agent-written code">
+<meta property="og:description" content="The developer reads the code an agent wrote before accepting it.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/critical-code-review-strategy/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/critical-code-review-strategy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reading agent-written code: The developer reads the code an agent wrote before accepting it.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Reading agent-written code", "description": "The developer reads the code an agent wrote before accepting it.", "url": "https://inmve.github.io/agentic-coding-practices/p/critical-code-review-strategy/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}, "alternateName": ["Full diff review"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Review & release", "item": "https://inmve.github.io/agentic-coding-practices/lists/review-and-release/"}, {"@type": "ListItem", "position": 3, "name": "Reading agent-written code", "item": "https://inmve.github.io/agentic-coding-practices/p/critical-code-review-strategy/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/review-and-release/#critical-code-review-strategy" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/review-and-release/#critical-code-review-strategy" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/review-and-release/">Review &amp; release</a></nav>
+<h1>Reading agent-written code</h1>
+<p class="aka">Also called: Full diff review</p>
+<p class="def">The developer reads the code an agent wrote before accepting it.</p>
+<figure class="scheme"><div class="mfig" data-durations="1600 2000 2000 2200" data-poster="2"><svg viewBox="0 0 300 156">
+  <rect class="box" data-good="3" x="10" y="12" width="236" height="104" fill="#fff" stroke="#111"/>
+  <rect class="move part" x="12" y="20" width="232" height="20" fill="#eee" data-on="1 2" data-t="0:translate(0px,0px);1:translate(0px,22px);2:translate(0px,66px)"/>
+  <text x="18" y="34">+ def refund(order):</text>
+  <text x="18" y="56">+   if order.paid:</text>
+  <text x="18" y="78" fill="#c0392b">-   return None</text>
+  <text x="18" y="100" fill="#2a7d3f">+   raise Error</text>
+  <text class="part mark d1" x="258" y="34" fill="#2a7d3f" data-on="1 2 3">✓</text>
+  <text class="part mark d2" x="258" y="56" fill="#2a7d3f" data-on="1 2 3">✓</text>
+  <text class="part mark d1" x="258" y="78" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part mark d2" x="258" y="100" fill="#2a7d3f" data-on="2 3">✓</text>
+  <text class="part d1" x="10" y="144" fill="#2a7d3f" data-on="3">accept</text>
+</svg></div><figcaption>Scheme of Reading agent-written code. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://www.jpaul.me/2026/07/the-workflow-reviewing-ai-code/">“reviewing a diff you didn’t write is one of the most important and least-taught skills in this whole space.”</blockquote><p class="by">Justin Paul · <a href="https://www.jpaul.me/2026/07/the-workflow-reviewing-ai-code/" rel="noopener">The AI’s Code Looks Right. That’s the Problem.</a> · <time datetime="2026-07-30">2026</time></p></li><li><blockquote cite="https://mitchellh.com/writing/non-trivial-vibing#:~:text=I&#x27;m%20not%20shipping%20code">“I&#x27;m not shipping code I don&#x27;t understand.”</blockquote><p class="by">Mitchell Hashimoto · <a href="https://mitchellh.com/writing/non-trivial-vibing#:~:text=I&#x27;m%20not%20shipping%20code" rel="noopener">Vibing a Non-Trivial Ghostty Feature</a> · <time datetime="2025-10-11">2025</time></p></li><li><blockquote cite="https://mitchellh.com/writing/non-trivial-vibing#:~:text=Please%20don&#x27;t%20ever%20ship">“Please don&#x27;t ever ship AI-written code without a thorough manual review.”</blockquote><p class="by">Mitchell Hashimoto · <a href="https://mitchellh.com/writing/non-trivial-vibing#:~:text=Please%20don&#x27;t%20ever%20ship" rel="noopener">Vibing a Non-Trivial Ghostty Feature</a> · <time datetime="2025-10-11">2025</time></p></li><li><blockquote cite="https://www.dzombak.com/blog/2025/08/getting-good-results-from-claude-code/#:~:text=It%E2%80%99s%20important%20for%20me%20to%20call">“It’s important for me to call out that I believe I’m ultimately responsible for the code that goes into a PR with my name on it, regardless of how it was produced. Therefore, especially in any professional context, I manually review all AI-written code and test cases.”</blockquote><p class="by">Chris Dzombak · <a href="https://www.dzombak.com/blog/2025/08/getting-good-results-from-claude-code/#:~:text=It%E2%80%99s%20important%20for%20me%20to%20call" rel="noopener">Getting Good Results from Claude Code</a> · <time datetime="2025-08">2025</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/review-and-release/#critical-code-review-strategy">Rank it in the Review &amp; release tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

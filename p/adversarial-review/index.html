@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adversarial review · Agentic coding practices</title>
+<meta name="description" content="One agent does the work and a second agent, often on a different model, reviews it with the task of finding problems.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/adversarial-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Adversarial review">
+<meta property="og:description" content="One agent does the work and a second agent, often on a different model, reviews it with the task of finding problems.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/adversarial-review/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/adversarial-review.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Adversarial review: One agent does the work and a second agent, often on a different model, reviews it with the task of finding problems.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Adversarial review", "description": "One agent does the work and a second agent, often on a different model, reviews it with the task of finding problems.", "url": "https://inmve.github.io/agentic-coding-practices/p/adversarial-review/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}, "alternateName": ["Writer/Reviewer pattern"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Review & release", "item": "https://inmve.github.io/agentic-coding-practices/lists/review-and-release/"}, {"@type": "ListItem", "position": 3, "name": "Adversarial review", "item": "https://inmve.github.io/agentic-coding-practices/p/adversarial-review/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/review-and-release/#adversarial-review" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/review-and-release/#adversarial-review" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/review-and-release/">Review &amp; release</a></nav>
+<h1>Adversarial review</h1>
+<p class="aka">Also called: Writer/Reviewer pattern</p>
+<p class="def">One agent does the work and a second agent, often on a different model, reviews it with the task of finding problems.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 1800 1800 2400" data-poster="3"><svg viewBox="0 0 300 190">
+  <rect x="10" y="12" width="100" height="34" fill="#fff" stroke="#111"/><text x="24" y="34">model A</text>
+  <path class="draw" d="M60 46 V90" fill="none" stroke="#111" data-on="1 2 3"/>
+  <text class="part d1" x="68" y="72" data-on="1 2 3">writes</text>
+  <rect class="part box" data-hot="3" x="10" y="92" width="160" height="88" fill="#fff" stroke="#111" data-on="1 2 3"/>
+  <path class="draw d1" d="M22 110 H150" fill="none" stroke="#999" data-on="1 2 3"/>
+  <path class="draw d1" d="M22 128 H120" fill="none" stroke="#999" data-on="1 2 3"/>
+  <path class="draw d2" d="M22 146 H146" fill="none" stroke="#999" data-on="1 2 3"/>
+  <path class="draw d2" d="M22 164 H110" fill="none" stroke="#999" data-on="1 2 3"/>
+  <rect class="part box" x="190" y="12" width="100" height="34" fill="#fff" stroke="#111" data-on="2 3"/>
+  <text class="part" x="204" y="34" data-on="2 3">model B</text>
+  <path class="draw d1" d="M240 46 V136 H172" fill="none" stroke="#111" data-on="2 3"/>
+  <text class="part d2" x="200" y="128" data-on="2 3">reviews</text>
+  <text class="part mark d1" x="156" y="114" fill="#c0392b" font-size="11" data-on="3">✕</text>
+  <text class="part mark d2" x="156" y="150" fill="#c0392b" font-size="11" data-on="3">✕</text>
+  <text class="part mark d3" x="156" y="168" fill="#c0392b" font-size="11" data-on="3">✕</text>
+  <text class="part d4" x="190" y="170" fill="#c0392b" data-on="3">3 problems</text>
+</svg></div><figcaption>Scheme of Adversarial review. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://agent-sciences.org/blog/ams/">“Agents built on the same or similar models tend to make the same mistakes, so a team of them has less independent judgment than a team of people”</blockquote><p class="by">Barrett Lattimer, Derek Chong, Ananjan Nandi et al. · <a href="https://agent-sciences.org/blog/ams/" rel="noopener">Agent Management Science: The New Science of Managing Agents</a> · <time datetime="2026-12-01">2026</time></p></li><li><blockquote cite="https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model">“Uses a different model than the Hunting agent. Adversarial review reduces noise and prevents blind spots.”</blockquote><p class="by">Zack Deveau · <a href="https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model" rel="noopener">Building an agentic harness that outlasts the model</a> · <time datetime="2026-07-29">2026</time></p></li><li><blockquote cite="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/">“For each spawned agent, run a separate spawned agent to adversarially verify its output against a rubric or criteria.”</blockquote><p class="by">Thariq Shihipar and Sid Bidasaria · <a href="https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/" rel="noopener">A harness for every task: dynamic workflows in Claude Code</a> · <time datetime="2026-06-02">2026</time></p></li><li><blockquote cite="https://arps18.github.io/posts/claude-code-mastery/">“Writer/Reviewer pattern. Session A implements the change. Session B reviews it in a completely fresh context, no prior conversation baggage.”</blockquote><p class="by">Arpan Patel · <a href="https://arps18.github.io/posts/claude-code-mastery/" rel="noopener">Beyond the Prompt: Claude Code</a> · <time datetime="2026-05-26">2026</time></p></li><li><blockquote cite="https://blog.fsck.com/2025/10/05/how-im-using-coding-agents-in-september-2025/#:~:text=I%20typically%20double">“I typically double-ESC to reset the architect to a previous checkpoint and tell it to review up to the now-current checkpoint.”</blockquote><p class="by">Jesse Vincent · <a href="https://blog.fsck.com/2025/10/05/how-im-using-coding-agents-in-september-2025/#:~:text=I%20typically%20double" rel="noopener">How I&#x27;m using coding agents in September, 2025</a> · <time datetime="2025-10-05">2025</time></p></li><li><blockquote cite="https://www.anthropic.com/engineering/claude-code-best-practices#:~:text=By%20someone%20who%20didn%E2%80%99t%20write%20the">“By someone who didn’t write the code: in the terminal, /code-review reviews the diff in a fresh subagent that never saw your conversation. It isn’t swayed by the reasoning that produced the code.”</blockquote><p class="by">Anthropic · <a href="https://www.anthropic.com/engineering/claude-code-best-practices#:~:text=By%20someone%20who%20didn%E2%80%99t%20write%20the" rel="noopener">Best practices for Claude Code</a></p></li></ul></section>
+
+<p class="rel"><b>See also:</b> <a href="../agent-self-review/">Agent self-review</a></p>
+<p class="back">Where would you put it? <a href="../../lists/review-and-release/#adversarial-review">Rank it in the Review &amp; release tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+/* page of one practice: a window over a decorative tier list (no text in the background) */
+:root { --ink: #1d1d1b; --sans: system-ui, -apple-system, "Segoe UI", sans-serif; --serif: Georgia, "Times New Roman", serif; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.55 var(--sans); color: var(--ink); background: #f6f3ea; }
+.backdrop { position: fixed; inset: -24px; filter: blur(6px); opacity: .7;
+  background:
+    linear-gradient(90deg, #f28b82 0 110px, transparent 110px) 0 0 / 100% 230px repeat-y,
+    repeating-linear-gradient(90deg, transparent 0 140px, #fff 140px 380px, transparent 380px 400px) 0 20px / 100% 190px no-repeat,
+    linear-gradient(90deg, #f6c38f 0 110px, transparent 110px) 0 230px / 100% 230px no-repeat,
+    linear-gradient(90deg, #f7dc85 0 110px, transparent 110px) 0 460px / 100% 230px no-repeat,
+    linear-gradient(90deg, #8ec0f7 0 110px, transparent 110px) 0 690px / 100% 230px no-repeat,
+    repeating-linear-gradient(180deg, transparent 0 20px, #fff 20px 210px, transparent 210px 230px) 140px 0 / 520px 920px no-repeat,
+    #f6f3ea; }
+.outside { position: fixed; inset: 0; background: rgba(246, 243, 234, .35); }
+main { position: relative; min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 40px 16px 64px; pointer-events: none; }
+article { position: relative; pointer-events: auto; width: 100%; max-width: 680px; background: #fff; border: 1px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); padding: 22px 28px 26px; }
+.close { position: absolute; top: 8px; right: 14px; font-size: 26px; line-height: 1; color: var(--ink); text-decoration: none; }
+.crumbs { font-size: 13px; color: #666; margin-bottom: 6px; padding-right: 26px; } .crumbs a { color: #666; }
+h1 { font-size: 30px; line-height: 1.15; margin: 0 0 6px; }
+.aka { font-size: 14px; color: #666; margin: 0 0 8px; }
+.def { font-size: 18px; margin: 10px 0 16px; }
+.scheme { margin: 0 0 18px; } .scheme figcaption { font-size: 12px; color: #888; margin-top: 4px; }
+.scheme .still { border: 1px solid #ddd; padding: 8px; } .scheme .still svg { width: 100%; height: auto; display: block; }
+h2 { font-size: 17px; margin: 22px 0 8px; }
+.quotes ul { list-style: none; margin: 0; padding: 0; } .quotes li { margin: 0 0 14px; }
+.quotes blockquote { margin: 0; padding: 10px 14px; background: #efe8f5; font: 17px/1.5 var(--serif); }
+.quotes .by { margin: 4px 0 0; font-size: 13px; color: #555; }
+.rel { font-size: 15px; margin: 10px 0 0; }
+.back { margin: 20px 0 0; font-size: 15px; }
+a { color: #2d4f7c; }
+@media (max-width: 600px) { article { padding: 18px 16px 20px; } h1 { font-size: 25px; } main { padding-top: 16px; } }
+.mfig { position: relative; display: block; margin: 6px 0 2px; border: 1px solid #ddd; border-radius: 6px; padding: 8px 8px 4px; background: #fff; user-select: none; -webkit-user-select: none; cursor: pointer; }
+.mfig svg { display: block; width: 100%; height: auto; font: 13px ui-monospace, Menlo, monospace; }
+.mfig .part { opacity: 0; transform: translateY(5px); transition: opacity .5s ease, transform .5s cubic-bezier(.2,.7,.2,1); transform-box: fill-box; transform-origin: center; }
+.mfig .part.on { opacity: 1; transform: none; }
+.mfig .mark { transform: scale(.4); }
+.mfig .mark.on { transform: scale(1); transition: opacity .35s ease, transform .45s cubic-bezier(.3,1.6,.5,1); }
+.mfig .part.box { transition: opacity .5s ease, transform .5s cubic-bezier(.2,.7,.2,1), stroke .4s ease, stroke-width .4s ease; }
+.mfig .fillbar { transition: fill .4s ease; }
+.mfig .on.d1 { transition-delay: .15s; } .mfig .on.d2 { transition-delay: .45s; } .mfig .on.d3 { transition-delay: .75s; } .mfig .on.d4 { transition-delay: 1.05s; }
+.mfig .draw { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); opacity: 0; transition: opacity .3s ease, stroke-dashoffset 0s .3s; }
+.mfig .draw.on { stroke-dashoffset: 0; opacity: 1; transition: stroke-dashoffset .9s cubic-bezier(.4,0,.2,1), opacity .3s ease; }
+.mfig .draw.on.d1 { transition-delay: .15s; } .mfig .draw.on.d2 { transition-delay: .45s; } .mfig .draw.on.d3 { transition-delay: .75s; } .mfig .draw.on.d4 { transition-delay: 1.05s; }
+.mfig .move { transition: transform .9s cubic-bezier(.4,0,.2,1), fill .4s ease; transform-box: fill-box; transform-origin: left center; }
+.mfig .box { transition: stroke .4s ease, stroke-width .4s ease, fill .4s ease; }
+.mfig .box.hot { stroke: #c0392b; stroke-width: 1.6; } .mfig .box.good { stroke: #2a7d3f; stroke-width: 1.6; }
+.mfig .fillbar.hot { fill: #c0392b; }
+.mfig .progress { display: flex; gap: 4px; margin-top: 4px; opacity: 0; transition: opacity .25s ease; }
+.mfig.playing .progress { opacity: 1; }
+.mfig .progress span { flex: 1; padding: 5px 0; cursor: pointer; }
+.mfig .progress b { display: block; height: 2px; background: #efefef; overflow: hidden; border-radius: 1px; }
+.mfig .progress i { display: block; height: 100%; width: 100%; background: #a8a8a8; transform-origin: left; transform: scaleX(0); }
+.mfig .badge { position: absolute; bottom: 6px; left: 6px; display: flex; align-items: center; gap: 5px; font: 11px var(--sans); color: #444; background: #fff; border: 1px solid #999; border-radius: 4px; padding: 1px 6px 1px 5px; transition: opacity .25s ease; }
+.mfig .badge::before { content: ''; border-left: 7px solid #444; border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; }
+.mfig { transition: border-color .25s ease; }
+.mfig.playing { border-color: transparent; }
+.mfig.playing .badge { opacity: 0; pointer-events: none; }
+.mfig.still .part, .mfig.still .draw, .mfig.still .move, .mfig.still .box { transition: none !important; }
+.mfig { margin: 0; border-radius: 0; cursor: default; } .mfig .badge { cursor: pointer; font: 12px var(--sans); padding: 2px 8px 2px 7px; }

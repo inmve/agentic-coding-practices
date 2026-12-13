@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document &amp; Clear · Agentic coding practices</title>
+<meta name="description" content="For a large task, the agent writes its plan and progress to a file, the context is cleared, and a new session reads the file and continues the work.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/plan-and-progress-file/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Document &amp; Clear">
+<meta property="og:description" content="For a large task, the agent writes its plan and progress to a file, the context is cleared, and a new session reads the file and continues the work.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/plan-and-progress-file/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/plan-and-progress-file.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Document &amp; Clear: For a large task, the agent writes its plan and progress to a file, the context is cleared, and a new session reads the file and continues the work.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Document & Clear", "description": "For a large task, the agent writes its plan and progress to a file, the context is cleared, and a new session reads the file and continues the work.", "url": "https://inmve.github.io/agentic-coding-practices/p/plan-and-progress-file/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Context and memory", "item": "https://inmve.github.io/agentic-coding-practices/lists/context-and-memory/"}, {"@type": "ListItem", "position": 3, "name": "Document & Clear", "item": "https://inmve.github.io/agentic-coding-practices/p/plan-and-progress-file/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/context-and-memory/#plan-and-progress-file" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/context-and-memory/#plan-and-progress-file" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/context-and-memory/">Context and memory</a></nav>
+<h1>Document &amp; Clear</h1>
+
+<p class="def">For a large task, the agent writes its plan and progress to a file, the context is cleared, and a new session reads the file and continues the work.</p>
+<figure class="scheme"><div class="mfig" data-durations="1500 2000 1700 1900 2200" data-poster="3"><svg viewBox="0 0 560 190">
+  <text x="20" y="22">session 1</text>
+  <rect x="20" y="30" width="220" height="22" fill="#fff" stroke="#111"/>
+  <rect class="move fillbar" data-hot="1" x="20" y="30" width="220" height="22" fill="#111" data-t="0:scaleX(.85);2:scaleX(0)"/>
+  <text class="part d2" x="20" y="72" fill="#c0392b" data-on="2">/clear</text>
+  <path class="draw" d="M130 52 V132 H198" fill="none" stroke="#111" data-on="1"/>
+  <rect class="box" data-good="4" x="200" y="92" width="160" height="88" fill="#fff" stroke="#111"/>
+  <text class="part" x="214" y="114" data-on="1 2 3 4">PLAN.md</text>
+  <text class="part d1" x="214" y="134" data-on="1 2 3 4">[x] parse</text>
+  <text class="part d2" x="214" y="152" data-on="1 2 3 4">[x] store</text>
+  <text class="part d3" x="214" y="170" data-on="1 2 3">[ ] export</text>
+  <text class="part d2" x="214" y="170" fill="#2a7d3f" data-on="4">[x] export</text>
+  <text class="part" x="320" y="22" data-on="3 4">session 2</text>
+  <rect class="part" x="320" y="30" width="220" height="22" fill="#fff" stroke="#111" data-on="3 4"/>
+  <rect class="move" x="320" y="30" width="220" height="22" fill="#111" data-t="0:scaleX(0);3:scaleX(.1);4:scaleX(.36)"/>
+  <path class="draw" d="M360 132 H430 V54" fill="none" stroke="#111" data-on="3"/>
+</svg></div><figcaption>Scheme of Document &amp; Clear. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://www.anthropic.com/engineering/building-c-compiler">“Before we even reach the tests, to help Claude help itself, I included instructions to maintain extensive READMEs and progress files that should be updated frequently with the current status.”</blockquote><p class="by">Nicholas Carlini · <a href="https://www.anthropic.com/engineering/building-c-compiler" rel="noopener">Building a C compiler with parallel Claudes</a> · <time datetime="2026-02-05">2026</time></p></li><li><blockquote cite="https://blog.sshh.io/p/how-i-use-every-claude-code-feature">“For large tasks. I have Claude dump its plan and progress into a .md, /clear the state, then start a new session by telling it to read the .md and continue.”</blockquote><p class="by">Shrivu Shankar · <a href="https://blog.sshh.io/p/how-i-use-every-claude-code-feature" rel="noopener">How I Use Every Claude Code Feature</a> · <time datetime="2025-11-02">2025</time></p></li><li><blockquote cite="https://github.com/rberg27/doom-coding">“End sessions by asking Claude to update CLAUDE.md with where you left off.”</blockquote><p class="by">rberg27 · <a href="https://github.com/rberg27/doom-coding" rel="noopener">rberg27/doom-coding</a></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/context-and-memory/#plan-and-progress-file">Rank it in the Context and memory tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

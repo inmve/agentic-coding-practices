@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tests-as-data · Agentic coding practices</title>
+<meta name="description" content="Tests are kept as data files with the input, the expected output and the setup, read by a small test runner, so that agent changes to the tests are…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/tests-as-data-files/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Tests-as-data">
+<meta property="og:description" content="Tests are kept as data files with the input, the expected output and the setup, read by a small test runner, so that agent changes to the tests are…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/tests-as-data-files/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/tests-as-data-files.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tests-as-data: Tests are kept as data files with the input, the expected output and the setup, read by a small test runner, so that agent changes to the tests are…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Tests-as-data", "description": "Tests are kept as data files with the input, the expected output and the setup, read by a small test runner, so that agent changes to the tests are visible and can be blocked.", "url": "https://inmve.github.io/agentic-coding-practices/p/tests-as-data-files/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Tests and verification", "item": "https://inmve.github.io/agentic-coding-practices/lists/tests-and-verification/"}, {"@type": "ListItem", "position": 3, "name": "Tests-as-data", "item": "https://inmve.github.io/agentic-coding-practices/p/tests-as-data-files/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/tests-and-verification/#tests-as-data-files" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/tests-and-verification/#tests-as-data-files" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/tests-and-verification/">Tests and verification</a></nav>
+<h1>Tests-as-data</h1>
+
+<p class="def">Tests are kept as data files with the input, the expected output and the setup, read by a small test runner, so that agent changes to the tests are visible and can be blocked.</p>
+<figure class="scheme"><div class="still"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 130" role="img" aria-label="Tests are data files read by a small runner, so a change to an expected value is visible in the diff"><defs>
+<pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2e2a33" stroke-width="0.7"/></pattern>
+<marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#2e2a33" stroke-width="1"/></marker>
+</defs>
+<style>text{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:10.5px;fill:#2e2a33} .m{fill:#8a8490} .r{fill:#d2544a} .g{fill:#3f9a5a}</style><path d="M10 10 h140 l10 10 v90 h-150 z M150 10 v10 h10" fill="#fff" stroke="#2e2a33"/><text x="18" y="26" style="paint-order:stroke;stroke:#fff;stroke-width:3px">cases/vat.yaml</text><text x="18" y="42" style="paint-order:stroke;stroke:#fff;stroke-width:3px">input: 100</text><rect x="14" y="50" width="136" height="16" fill="url(#h)" stroke="#2e2a33"/><text x="18" y="62" class="r" style="paint-order:stroke;stroke:#fff;stroke-width:3px">expect: 120 → 119</text><text x="18" y="90" class="m" style="paint-order:stroke;stroke:#fff;stroke-width:3px">+ 40 more cases</text><line x1="160" y1="60" x2="220" y2="60" stroke="#2e2a33" marker-end="url(#a)"/><rect x="222" y="40" width="90" height="40" fill="none" stroke="#2e2a33"/><text x="230" y="64.0" style="paint-order:stroke;stroke:#fff;stroke-width:3px">runner</text><line x1="312" y1="60" x2="360" y2="60" stroke="#2e2a33" marker-end="url(#a)"/><text x="364" y="64" class="r" style="paint-order:stroke;stroke:#fff;stroke-width:3px">diff ⚑</text></svg>
+</div><figcaption>Scheme of Tests-as-data.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://martinfowler.com/articles/tests-as-data.html">“The tests are a contract that establishes what the code should do for us, and moving tests to data files, interpreted by a relatively smaller test runner, makes them easier to protect from unexpected manipulation by AI.”</blockquote><p class="by">Matteo Vaccari · <a href="https://martinfowler.com/articles/tests-as-data.html" rel="noopener">Tests as data</a> · <time datetime="2026-11-11">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/tests-and-verification/#tests-as-data-files">Rank it in the Tests and verification tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

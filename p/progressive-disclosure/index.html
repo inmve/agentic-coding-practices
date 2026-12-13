@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progressive disclosure · Agentic coding practices</title>
+<meta name="description" content="Agent context is split into a tree of files, and the agent is told which files exist so that it reads each one only when it becomes relevant.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/progressive-disclosure/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Progressive disclosure">
+<meta property="og:description" content="Agent context is split into a tree of files, and the agent is told which files exist so that it reads each one only when it becomes relevant.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/progressive-disclosure/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/progressive-disclosure.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Progressive disclosure: Agent context is split into a tree of files, and the agent is told which files exist so that it reads each one only when it becomes relevant.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Progressive disclosure", "description": "Agent context is split into a tree of files, and the agent is told which files exist so that it reads each one only when it becomes relevant.", "url": "https://inmve.github.io/agentic-coding-practices/p/progressive-disclosure/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Agent instructions", "item": "https://inmve.github.io/agentic-coding-practices/lists/agent-instructions/"}, {"@type": "ListItem", "position": 3, "name": "Progressive disclosure", "item": "https://inmve.github.io/agentic-coding-practices/p/progressive-disclosure/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/agent-instructions/#progressive-disclosure" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/agent-instructions/#progressive-disclosure" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/agent-instructions/">Agent instructions</a></nav>
+<h1>Progressive disclosure</h1>
+
+<p class="def">Agent context is split into a tree of files, and the agent is told which files exist so that it reads each one only when it becomes relevant.</p>
+<figure class="scheme"><div class="mfig" data-durations="2200 2400 2800" data-poster="2"><svg viewBox="0 0 560 190">
+  <rect x="20" y="16" width="170" height="120" fill="#fff" stroke="#111"/>
+  <text x="34" y="40">SKILL.md</text>
+  <text class="part d1" x="46" y="70" fill="#999" data-on="0 1 2">api.md</text>
+  <text class="part d2" x="46" y="94" fill="#999" data-on="0">db.md</text>
+  <text class="part" x="46" y="94" data-on="1 2">db.md</text>
+  <text class="part d3" x="46" y="118" fill="#999" data-on="0 1">deploy.md</text>
+  <text class="part" x="46" y="118" data-on="2">deploy.md</text>
+  <path class="draw" d="M96 90 H230 V46 H258" fill="none" stroke="#111" data-on="1 2"/>
+  <rect class="part d2" x="260" y="16" width="160" height="60" fill="#fff" stroke="#111" data-on="1 2"/>
+  <text class="part d2" x="274" y="38" data-on="1 2">db.md</text>
+  <path class="draw d3" d="M274 54 H400" fill="none" stroke="#999" data-on="1 2"/>
+  <path class="draw d3" d="M274 64 H370" fill="none" stroke="#999" data-on="1 2"/>
+  <path class="draw" d="M124 114 H258" fill="none" stroke="#111" data-on="2"/>
+  <rect class="part d2" x="260" y="86" width="160" height="60" fill="#fff" stroke="#111" data-on="2"/>
+  <text class="part d2" x="274" y="108" data-on="2">deploy.md</text>
+  <path class="draw d3" d="M274 124 H390" fill="none" stroke="#999" data-on="2"/>
+  <path class="draw d3" d="M274 134 H350" fill="none" stroke="#999" data-on="2"/>
+  <text x="20" y="178">context</text>
+  <rect x="100" y="166" width="440" height="16" fill="#fff" stroke="#111"/>
+  <rect class="move" x="100" y="166" width="440" height="16" fill="#111" data-t="0:scaleX(.08);1:scaleX(.2);2:scaleX(.32)"/>
+</svg></div><figcaption>Scheme of Progressive disclosure. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/">“Instead, consider having a tree of files that can be loaded at the right time.”</blockquote><p class="by">Thariq Shihipar · <a href="https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/" rel="noopener">The new rules of context engineering for Claude 5 generation models</a> · <time datetime="2026-07-24">2026</time></p></li><li><blockquote cite="https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/">“Tell Claude what files are in your skill, and it will read them at appropriate times.”</blockquote><p class="by">Thariq Shihipar · <a href="https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/" rel="noopener">Lessons from building Claude Code: How we use skills</a> · <time datetime="2026-06-03">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/agent-instructions/#progressive-disclosure">Rank it in the Agent instructions tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

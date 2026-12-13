@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protected test expectations · Agentic coding practices</title>
+<meta name="description" content="Test files and expected results that a task should not change are protected from the agent: made read-only, checked in CI for changes, or named in the…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/tests-protected-from-agent-edits/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Protected test expectations">
+<meta property="og:description" content="Test files and expected results that a task should not change are protected from the agent: made read-only, checked in CI for changes, or named in the…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/tests-protected-from-agent-edits/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/tests-protected-from-agent-edits.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Protected test expectations: Test files and expected results that a task should not change are protected from the agent: made read-only, checked in CI for changes, or named in the…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Protected test expectations", "description": "Test files and expected results that a task should not change are protected from the agent: made read-only, checked in CI for changes, or named in the agent's instructions as inputs to keep.", "url": "https://inmve.github.io/agentic-coding-practices/p/tests-protected-from-agent-edits/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Tests and verification", "item": "https://inmve.github.io/agentic-coding-practices/lists/tests-and-verification/"}, {"@type": "ListItem", "position": 3, "name": "Protected test expectations", "item": "https://inmve.github.io/agentic-coding-practices/p/tests-protected-from-agent-edits/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/tests-and-verification/#tests-protected-from-agent-edits" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/tests-and-verification/#tests-protected-from-agent-edits" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/tests-and-verification/">Tests and verification</a></nav>
+<h1>Protected test expectations</h1>
+
+<p class="def">Test files and expected results that a task should not change are protected from the agent: made read-only, checked in CI for changes, or named in the agent&#x27;s instructions as inputs to keep.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 1900 1900 2300" data-poster="1"><svg viewBox="0 0 560 176">
+  <rect x="20" y="66" width="100" height="44" fill="#fff" stroke="#111"/>
+  <text x="40" y="93">agent</text>
+  <rect class="box" data-hot="1" data-good="3" x="300" y="16" width="160" height="50" fill="#fff" stroke="#111"/>
+  <text x="316" y="46">tests/</text>
+  <g><rect x="430" y="34" width="14" height="11" fill="#111"/><path d="M433 34 V30 a4 4 0 0 1 8 0 V34" fill="none" stroke="#111" stroke-width="1.6"/></g>
+  <rect class="box" x="300" y="110" width="160" height="50" fill="#fff" stroke="#111"/>
+  <text x="316" y="140">src/</text>
+  <path class="draw" d="M120 80 H200 V41 H292" fill="none" stroke="#c0392b" data-on="1"/>
+  <text class="part mark d3" x="270" y="34" fill="#c0392b" data-on="1">✕</text>
+  <path class="draw" d="M120 96 H200 V135 H292" fill="none" stroke="#111" data-on="2 3"/>
+  <path class="part d1" d="M284 130 L292 135 L284 140" fill="none" stroke="#111" data-on="2 3"/>
+  <path class="draw d2" d="M362 128 H440" fill="none" stroke="#111" data-on="2 3"/>
+  <path class="draw d3" d="M362 144 H420" fill="none" stroke="#111" data-on="2 3"/>
+  <text class="part mark d2" x="380" y="46" fill="#2a7d3f" data-on="3">✓</text>
+</svg></div><figcaption>Scheme of Protected test expectations. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://martinfowler.com/articles/tests-as-data.html">“Depending on the type of task, it’s possible to protect the files that we’re not expecting the AI to change, by making them read-only in a way that the agent cannot bypass, or by running a check in CI that verifies what files were changed depending on the type of task.”</blockquote><p class="by">Matteo Vaccari · <a href="https://martinfowler.com/articles/tests-as-data.html" rel="noopener">Tests as data</a> · <time datetime="2026-11-11">2026</time></p></li><li><blockquote cite="https://martinfowler.com/articles/tests-as-data.html">“when AI agents write both production and test code, developers risk losing the assurance that automated tests protect against functional errors.”</blockquote><p class="by">Matteo Vaccari · <a href="https://martinfowler.com/articles/tests-as-data.html" rel="noopener">Tests as data</a> · <time datetime="2026-11-11">2026</time></p></li><li><blockquote cite="https://martinfowler.com/articles/are-harnesses-worth-the-cost.html">“The agent was instructed to preserve those inputs and the skill’s verification helpers, investigate failures, and correct the implementation or execution setup rather than weaken the expectations.”</blockquote><p class="by">Naresh Jain · <a href="https://martinfowler.com/articles/are-harnesses-worth-the-cost.html" rel="noopener">Are Harnesses Worth the Cost?</a> · <time datetime="2026-10-13">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/tests-and-verification/#tests-protected-from-agent-edits">Rank it in the Tests and verification tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

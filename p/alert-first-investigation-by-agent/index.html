@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First investigation of an alert by an agent · Agentic coding practices</title>
+<meta name="description" content="An agent does the first investigation of a production alert: reads the logs, metrics and code, reports a root cause with its evidence, and leaves any…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/alert-first-investigation-by-agent/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="First investigation of an alert by an agent">
+<meta property="og:description" content="An agent does the first investigation of a production alert: reads the logs, metrics and code, reports a root cause with its evidence, and leaves any…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/alert-first-investigation-by-agent/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/alert-first-investigation-by-agent.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="First investigation of an alert by an agent: An agent does the first investigation of a production alert: reads the logs, metrics and code, reports a root cause with its evidence, and leaves any…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "First investigation of an alert by an agent", "description": "An agent does the first investigation of a production alert: reads the logs, metrics and code, reports a root cause with its evidence, and leaves any change to production to a person's approval.", "url": "https://inmve.github.io/agentic-coding-practices/p/alert-first-investigation-by-agent/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Review & release", "item": "https://inmve.github.io/agentic-coding-practices/lists/review-and-release/"}, {"@type": "ListItem", "position": 3, "name": "First investigation of an alert by an agent", "item": "https://inmve.github.io/agentic-coding-practices/p/alert-first-investigation-by-agent/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/review-and-release/#alert-first-investigation-by-agent" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/review-and-release/#alert-first-investigation-by-agent" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/review-and-release/">Review &amp; release</a></nav>
+<h1>First investigation of an alert by an agent</h1>
+
+<p class="def">An agent does the first investigation of a production alert: reads the logs, metrics and code, reports a root cause with its evidence, and leaves any change to production to a person&#x27;s approval.</p>
+<figure class="scheme"><div class="mfig" data-durations="1300 2000 2000 2500" data-poster="3"><svg viewBox="0 0 560 210">
+  <rect class="box" data-hot="0 1 2" x="20" y="44" width="80" height="40" fill="#fff" stroke="#111"/>
+  <text x="36" y="69" fill="#c0392b">alert</text>
+  <path class="draw" d="M100 64 H148" fill="none" stroke="#111" data-on="0 1 2 3"/>
+  <rect x="150" y="44" width="90" height="40" fill="#fff" stroke="#111"/>
+  <text x="166" y="69">agent</text>
+  <path class="draw d1" d="M240 56 H260 V28 H288" fill="none" stroke="#111" data-on="1 2 3"/>
+  <path class="draw d2" d="M240 64 H288" fill="none" stroke="#111" data-on="1 2 3"/>
+  <path class="draw d3" d="M240 72 H260 V100 H288" fill="none" stroke="#111" data-on="1 2 3"/>
+  <text class="part d1" x="296" y="32" data-on="1 2 3">logs</text>
+  <text class="part d2" x="296" y="68" data-on="1 2 3">metrics</text>
+  <text class="part d3" x="296" y="104" data-on="1 2 3">code</text>
+  <path class="draw" d="M195 84 V138" fill="none" stroke="#111" data-on="2 3"/>
+  <rect class="part d1" x="150" y="140" width="210" height="56" fill="#fff" stroke="#111" data-on="2 3"/>
+  <text class="part d1" x="164" y="162" data-on="2 3">root cause</text>
+  <path class="draw d2" d="M164 176 H330" fill="none" stroke="#999" data-on="2 3"/>
+  <path class="draw d3" d="M164 186 H290" fill="none" stroke="#999" data-on="2 3"/>
+  <path class="draw" d="M360 168 H418" fill="none" stroke="#111" data-on="3"/>
+  <rect class="part box" data-good="3" x="420" y="146" width="110" height="44" fill="#fff" stroke="#111" data-on="3"/>
+  <text class="part d1" x="436" y="173" data-on="3">person</text>
+  <text class="part mark d2" x="504" y="173" fill="#2a7d3f" data-on="3">✓</text>
+  <path class="draw d3" d="M475 146 V86" fill="none" stroke="#2a7d3f" data-on="3"/>
+  <text class="part d4" x="436" y="78" fill="#2a7d3f" data-on="3">production</text>
+</svg></div><figcaption>Scheme of First investigation of an alert by an agent. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://getstream.io/blog/ai-agent-production-investigation/">“The agent does the first investigation for our backend team. It reads the same logs, databases, metrics and code an engineer would, posts a root cause with its evidence in Slack, and waits for a person to approve anything that would change production.”</blockquote><p class="by">Aditya Nugraha · <a href="https://getstream.io/blog/ai-agent-production-investigation/" rel="noopener">How We Built an AI Agent to Investigate Production Issues</a> · <time datetime="2026-10-22">2026</time></p></li><li><blockquote cite="https://claude.com/resources/articles/ai-ci-cd-on-call">“Claude Tag kicks off a dynamic workflow with an orchestration agent that spins up executor subagents to investigate each dependency and source of truth.”</blockquote><p class="by">Sachin Malhotra · <a href="https://claude.com/resources/articles/ai-ci-cd-on-call" rel="noopener">How Claude Tag serves as Anthropic’s first responder for CI/CD failures</a> · <time datetime="2026-08-18">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/review-and-release/#alert-first-investigation-by-agent">Rank it in the Review &amp; release tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

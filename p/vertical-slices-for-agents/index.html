@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertical slices in agent work plans · Agentic coding practices</title>
+<meta name="description" content="The agent&#x27;s work plan for a feature is cut into vertical slices that cross backend and frontend, so that integration is exercised before the end of the…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/vertical-slices-for-agents/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Vertical slices in agent work plans">
+<meta property="og:description" content="The agent&#x27;s work plan for a feature is cut into vertical slices that cross backend and frontend, so that integration is exercised before the end of the…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/vertical-slices-for-agents/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/vertical-slices-for-agents.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vertical slices in agent work plans: The agent&#x27;s work plan for a feature is cut into vertical slices that cross backend and frontend, so that integration is exercised before the end of the…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Vertical slices in agent work plans", "description": "The agent's work plan for a feature is cut into vertical slices that cross backend and frontend, so that integration is exercised before the end of the work.", "url": "https://inmve.github.io/agentic-coding-practices/p/vertical-slices-for-agents/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Planning & prototyping", "item": "https://inmve.github.io/agentic-coding-practices/lists/planning-and-prototyping/"}, {"@type": "ListItem", "position": 3, "name": "Vertical slices in agent work plans", "item": "https://inmve.github.io/agentic-coding-practices/p/vertical-slices-for-agents/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/planning-and-prototyping/#vertical-slices-for-agents" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/planning-and-prototyping/#vertical-slices-for-agents" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/planning-and-prototyping/">Planning &amp; prototyping</a></nav>
+<h1>Vertical slices in agent work plans</h1>
+
+<p class="def">The agent&#x27;s work plan for a feature is cut into vertical slices that cross backend and frontend, so that integration is exercised before the end of the work.</p>
+<figure class="scheme"><div class="still"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 130" role="img" aria-label="A grid of layers and features; the first slice crosses all layers before the next one starts"><defs>
+<pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2e2a33" stroke-width="0.7"/></pattern>
+<marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#2e2a33" stroke-width="1"/></marker>
+</defs>
+<style>text{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:10.5px;fill:#2e2a33} .m{fill:#8a8490} .r{fill:#d2544a} .g{fill:#3f9a5a}</style>
+<text x="2" y="34" class="m">UI</text><text x="2" y="70" class="m">API</text><text x="2" y="106" class="m">DB</text>
+<g fill="none" stroke="#2e2a33">
+<rect x="40" y="16" width="90" height="28"/><rect x="140" y="16" width="90" height="28"/><rect x="240" y="16" width="90" height="28"/><rect x="340" y="16" width="90" height="28"/>
+<rect x="40" y="52" width="90" height="28"/><rect x="140" y="52" width="90" height="28"/><rect x="240" y="52" width="90" height="28"/><rect x="340" y="52" width="90" height="28"/>
+<rect x="40" y="88" width="90" height="28"/><rect x="140" y="88" width="90" height="28"/><rect x="240" y="88" width="90" height="28"/><rect x="340" y="88" width="90" height="28"/></g>
+<rect x="40" y="16" width="90" height="100" fill="url(#h)" stroke="#2e2a33" stroke-width="1.6"/>
+<rect x="36" y="12" width="98" height="108" fill="none" stroke="#2f5f8f" stroke-width="1.5"/></svg>
+</div><figcaption>Scheme of Vertical slices in agent work plans.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://github.com/shinpr/claude-code-workflows">“Backend and frontend design stay separate, a consistency check covers the boundary between them, and the work plan uses vertical slices so integration is exercised before the end.”</blockquote><p class="by">shinpr · <a href="https://github.com/shinpr/claude-code-workflows" rel="noopener">shinpr/claude-code-workflows</a></p></li><li><blockquote cite="https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md">“And in most cases, I&#x27;ll send off a model to do 1-3 slices at a time, and review the code as I go. It&#x27;s a lot easier to resteer early on, whether it&#x27;s the internals or the actual functionality, than to end up on the other side of 2k+ lines of code with no idea what&#x27;s broken.”</blockquote><p class="by">Dex · <a href="https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md" rel="noopener">humanlayer/advanced-context-engineering-for-coding-agents, wsff.md</a></p></li></ul></section>
+<p class="rel"><b>Grew from:</b> <a href="../tracer-bullets/">Tracer bullets</a></p>
+
+<p class="back">Where would you put it? <a href="../../lists/planning-and-prototyping/#vertical-slices-for-agents">Rank it in the Planning &amp; prototyping tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

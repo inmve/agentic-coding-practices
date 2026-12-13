@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutation testing of agent-written tests · Agentic coding practices</title>
+<meta name="description" content="Faults are injected into the code under test to check that tests written by an agent break with a clear error message.">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/mutation-testing-of-agent-written-tests/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Mutation testing of agent-written tests">
+<meta property="og:description" content="Faults are injected into the code under test to check that tests written by an agent break with a clear error message.">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/mutation-testing-of-agent-written-tests/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/mutation-testing-of-agent-written-tests.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mutation testing of agent-written tests: Faults are injected into the code under test to check that tests written by an agent break with a clear error message.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Mutation testing of agent-written tests", "description": "Faults are injected into the code under test to check that tests written by an agent break with a clear error message.", "url": "https://inmve.github.io/agentic-coding-practices/p/mutation-testing-of-agent-written-tests/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Tests and verification", "item": "https://inmve.github.io/agentic-coding-practices/lists/tests-and-verification/"}, {"@type": "ListItem", "position": 3, "name": "Mutation testing of agent-written tests", "item": "https://inmve.github.io/agentic-coding-practices/p/mutation-testing-of-agent-written-tests/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/tests-and-verification/#mutation-testing-of-agent-written-tests" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/tests-and-verification/#mutation-testing-of-agent-written-tests" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/tests-and-verification/">Tests and verification</a></nav>
+<h1>Mutation testing of agent-written tests</h1>
+
+<p class="def">Faults are injected into the code under test to check that tests written by an agent break with a clear error message.</p>
+<figure class="scheme"><div class="mfig" data-durations="1400 1600 1800 2000 2400" data-poster="3"><svg viewBox="0 0 300 150">
+  <rect class="box" data-hot="1 2 3 4" x="10" y="20" width="120" height="40" fill="#fff" stroke="#111"/>
+  <text class="part" x="30" y="45" data-on="0">a + b</text>
+  <text class="part" x="30" y="45" fill="#c0392b" data-on="1 2 3 4">a - b</text>
+  <text class="part d2" x="10" y="80" fill="#c0392b" data-on="1 2 3 4">mutant</text>
+  <path class="draw" d="M130 40 H148" fill="none" stroke="#111" data-on="2 3 4"/>
+  <text x="152" y="34">test_sum</text>
+  <text class="part d1" x="152" y="54" data-on="2 3 4">fails <tspan fill="#2a7d3f">✓</tspan></text>
+  <text x="152" y="88">test_total</text>
+  <text class="part d1" x="152" y="108" data-on="3">passes <tspan fill="#c0392b">✕ weak</tspan></text>
+  <text class="part d1" x="152" y="108" data-on="4">rewritten</text>
+  <text class="part d3" x="152" y="128" data-on="4">fails <tspan fill="#2a7d3f">✓</tspan></text>
+</svg></div><figcaption>Scheme of Mutation testing of agent-written tests. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://martinfowler.com/articles/tests-as-data.html">“The first thing we can do is mutation testing: we inject intentional faults in production code, and see if any test breaks, and if it breaks, check that the error message is correct and informative.”</blockquote><p class="by">Matteo Vaccari · <a href="https://martinfowler.com/articles/tests-as-data.html" rel="noopener">Tests as data</a> · <time datetime="2026-11-11">2026</time></p></li><li><blockquote cite="https://blog.senko.net/improving-ai-generated-tests-using-mutation-testing">“I asked AI (in a clean new session — all of these steps were done in separate conversations to avoid context pollution) to review the code without looking at the tests, and to identify possible places where we can intentionally introduce a bug.”</blockquote><p class="by">Senko Rašić · <a href="https://blog.senko.net/improving-ai-generated-tests-using-mutation-testing" rel="noopener">Improving AI-generated tests using mutation testing</a> · <time datetime="2026-03-22">2026</time></p></li></ul></section>
+<p class="rel"><b>Grew from:</b> <a href="../mutation-testing/">Mutation testing</a></p>
+
+<p class="back">Where would you put it? <a href="../../lists/tests-and-verification/#mutation-testing-of-agent-written-tests">Rank it in the Tests and verification tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>

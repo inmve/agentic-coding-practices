@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voted review findings · Agentic coding practices</title>
+<meta name="description" content="Several agents look for bugs in a change at the same time, a separate group of agents votes on each finding, and only findings with enough votes are…">
+<link rel="canonical" href="https://inmve.github.io/agentic-coding-practices/p/voted-review-findings/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic coding practices">
+<meta property="og:title" content="Voted review findings">
+<meta property="og:description" content="Several agents look for bugs in a change at the same time, a separate group of agents votes on each finding, and only findings with enough votes are…">
+<meta property="og:url" content="https://inmve.github.io/agentic-coding-practices/p/voted-review-findings/">
+<meta property="og:image" content="https://inmve.github.io/agentic-coding-practices/og/voted-review-findings.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Voted review findings: Several agents look for bugs in a change at the same time, a separate group of agents votes on each finding, and only findings with enough votes are…">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../practice.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Voted review findings", "description": "Several agents look for bugs in a change at the same time, a separate group of agents votes on each finding, and only findings with enough votes are posted.", "url": "https://inmve.github.io/agentic-coding-practices/p/voted-review-findings/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Agentic coding practices", "url": "https://inmve.github.io/agentic-coding-practices/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Agentic coding practices", "item": "https://inmve.github.io/agentic-coding-practices/"}, {"@type": "ListItem", "position": 2, "name": "Review & release", "item": "https://inmve.github.io/agentic-coding-practices/lists/review-and-release/"}, {"@type": "ListItem", "position": 3, "name": "Voted review findings", "item": "https://inmve.github.io/agentic-coding-practices/p/voted-review-findings/"}]}</script>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="outside" href="../../lists/review-and-release/#voted-review-findings" aria-label="Back to the tier list"></a>
+<main>
+<article>
+<a class="close" href="../../lists/review-and-release/#voted-review-findings" aria-label="Back to the tier list">×</a>
+<nav class="crumbs"><a href="../../">Agentic coding practices</a> › <a href="../../lists/review-and-release/">Review &amp; release</a></nav>
+<h1>Voted review findings</h1>
+
+<p class="def">Several agents look for bugs in a change at the same time, a separate group of agents votes on each finding, and only findings with enough votes are posted.</p>
+<figure class="scheme"><div class="mfig" data-durations="1300 1600 1700 2100 2200" data-poster="3"><svg viewBox="0 0 300 186">
+  <rect x="10" y="8" width="60" height="26" fill="#fff" stroke="#111"/><text x="24" y="26">diff</text>
+  <path class="draw" d="M40 34 V44 H245 V54 M150 44 V54 M40 44 V54" fill="none" stroke="#111" data-on="1 2 3 4"/>
+  <rect class="part d1" x="10" y="56" width="80" height="26" fill="#fff" stroke="#111" data-on="1 2 3 4"/><text class="part d1" x="22" y="74" data-on="1 2 3 4">finder</text>
+  <rect class="part d2" x="110" y="56" width="80" height="26" fill="#fff" stroke="#111" data-on="1 2 3 4"/><text class="part d2" x="122" y="74" data-on="1 2 3 4">finder</text>
+  <rect class="part d3" x="210" y="56" width="80" height="26" fill="#fff" stroke="#111" data-on="1 2 3 4"/><text class="part d3" x="222" y="74" data-on="1 2 3 4">finder</text>
+  <text class="part d1" x="20" y="104" data-on="2 3 4">null check</text>
+  <text class="part d3" x="220" y="104" data-on="2 3 4">naming</text>
+  <rect class="part" x="10" y="114" width="280" height="30" fill="#fff" stroke="#111" stroke-dasharray="4 3" data-on="3 4"/>
+  <text class="part" x="122" y="134" fill="#999" data-on="3 4">voters</text>
+  <text class="part mark d1" x="22" y="134" fill="#2a7d3f" data-on="3 4">✓</text>
+  <text class="part mark d2" x="40" y="134" fill="#2a7d3f" data-on="3 4">✓</text>
+  <text class="part mark d3" x="58" y="134" fill="#2a7d3f" data-on="3 4">✓</text>
+  <text class="part mark d1" x="222" y="134" fill="#2a7d3f" data-on="3 4">✓</text>
+  <text class="part mark d2" x="240" y="134" fill="#c0392b" data-on="3 4">✕</text>
+  <text class="part mark d3" x="258" y="134" fill="#c0392b" data-on="3 4">✕</text>
+  <text class="part d1" x="20" y="170" fill="#2a7d3f" data-on="4">posted</text>
+  <text class="part d2" x="220" y="170" fill="#999" data-on="4">dropped</text>
+</svg></div><figcaption>Scheme of Voted review findings. Press ▶ to play.</figcaption></figure>
+<section class="quotes"><h2>How practitioners describe it</h2><ul><li><blockquote cite="https://claude.dev/blog/solving-code-review-at-anthropic/">“Several agents look for bugs at the same time. Then a separate group votes on each finding, and it only gets posted if enough of them agree it&#x27;s real.”</blockquote><p class="by">Addy Osmani, Morgan Westlee Lunt, and Qing Wang · <a href="https://claude.dev/blog/solving-code-review-at-anthropic/" rel="noopener">How the Claude Code team does code review</a> · <time datetime="2026-10-15">2026</time></p></li><li><blockquote cite="https://cursor.com/blog/building-bugbot">“One of the most effective quality improvements we found early on was running multiple bug-finding passes in parallel and combining their results with majority voting. Each pass received a different ordering of the diff, which nudged the model toward different lines of reasoning.”</blockquote><p class="by">Jon Kaplan · <a href="https://cursor.com/blog/building-bugbot" rel="noopener">Building a better Bugbot</a> · <time datetime="2026-01-15">2026</time></p></li></ul></section>
+
+
+<p class="back">Where would you put it? <a href="../../lists/review-and-release/#voted-review-findings">Rank it in the Review &amp; release tier list →</a></p>
+</article>
+</main>
+<script src="../practice.js" defer></script>
+</body>
+</html>
