@@ -24,6 +24,60 @@
         "title": {
           "en": "Planning & prototyping",
           "ru": "Планирование и прототипы"
+        },
+        "question": {
+          "en": "How do you plan work with an agent?",
+          "ru": "Как вы планируете работу с агентом?",
+          "zh": "你怎么和 agent 一起规划工作？",
+          "es": "¿Cómo planificas el trabajo con un agente?",
+          "pt": "Como você planeja o trabalho com um agente?",
+          "ja": "エージェントとの作業をどう計画しますか？"
+        },
+        "short": {
+          "en": "Planning",
+          "ru": "Планирование",
+          "zh": "规划",
+          "es": "Planificación",
+          "pt": "Planejamento",
+          "ja": "計画"
+        },
+        "tierLabels": {
+          "en": [
+            "Won't start without",
+            "For big tasks",
+            "Tried, dropped",
+            "Overkill"
+          ],
+          "ru": [
+            "Без этого не начну",
+            "Для больших задач",
+            "Пробовал, бросил",
+            "Оверкилл"
+          ],
+          "zh": [
+            "不做就不开工",
+            "大任务才用",
+            "试过，放弃了",
+            "杀鸡用牛刀"
+          ],
+          "es": [
+            "Sin esto no empiezo",
+            "Para tareas grandes",
+            "Probé y lo dejé",
+            "Exagerado"
+          ],
+          "pt": [
+            "Não começo sem",
+            "Para tarefas grandes",
+            "Testei e larguei",
+            "Exagero"
+          ],
+          "ja": [
+            "これなしでは始めない",
+            "大きなタスクだけ",
+            "試して、やめた",
+            "やりすぎ"
+          ]
         }
       },
       {
@@ -31,6 +85,60 @@
         "title": {
           "en": "Coding & debugging",
           "ru": "Код и отладка"
+        },
+        "question": {
+          "en": "What helps an agent write good code?",
+          "ru": "Что помогает агенту писать хороший код?",
+          "zh": "什么能帮 agent 写出好代码？",
+          "es": "¿Qué ayuda a un agente a escribir buen código?",
+          "pt": "O que ajuda um agente a escrever um bom código?",
+          "ja": "エージェントが良いコードを書くのに何が役立ちますか？"
+        },
+        "short": {
+          "en": "Coding",
+          "ru": "Код",
+          "zh": "编码",
+          "es": "Programación",
+          "pt": "Código",
+          "ja": "コーディング"
+        },
+        "tierLabels": {
+          "en": [
+            "Game changer",
+            "Helps",
+            "No difference",
+            "Gets in the way"
+          ],
+          "ru": [
+            "Решает",
+            "Помогает",
+            "Разницы не заметил",
+            "Мешает"
+          ],
+          "zh": [
+            "决定性的",
+            "有帮助",
+            "没看出区别",
+            "帮倒忙"
+          ],
+          "es": [
+            "Lo cambia todo",
+            "Ayuda",
+            "No noté diferencia",
+            "Estorba"
+          ],
+          "pt": [
+            "Muda tudo",
+            "Ajuda",
+            "Não vi diferença",
+            "Atrapalha"
+          ],
+          "ja": [
+            "これで決まる",
+            "役に立つ",
+            "違いがわからない",
+            "邪魔になる"
+          ]
         }
       },
       {
@@ -38,6 +146,60 @@
         "title": {
           "en": "Tests and verification",
           "ru": "Тесты и проверка"
+        },
+        "question": {
+          "en": "How do you check what the agent wrote?",
+          "ru": "Как вы проверяете, что написал агент?",
+          "zh": "你怎么检查 agent 写的东西？",
+          "es": "¿Cómo compruebas lo que escribió el agente?",
+          "pt": "Como você verifica o que o agente escreveu?",
+          "ja": "エージェントが書いたものをどう確かめますか？"
+        },
+        "short": {
+          "en": "Testing",
+          "ru": "Тесты",
+          "zh": "测试",
+          "es": "Tests",
+          "pt": "Testes",
+          "ja": "テスト"
+        },
+        "tierLabels": {
+          "en": [
+            "Every change",
+            "Before merge",
+            "When it's scary",
+            "I trust the agent"
+          ],
+          "ru": [
+            "Каждый раз",
+            "Перед мёржем",
+            "Когда страшно",
+            "Агенту верю"
+          ],
+          "zh": [
+            "每次都做",
+            "合并之前",
+            "心里没底时",
+            "我信任代理"
+          ],
+          "es": [
+            "En cada cambio",
+            "Antes del merge",
+            "Cuando da miedo",
+            "Confío en el agente"
+          ],
+          "pt": [
+            "A cada mudança",
+            "Antes do merge",
+            "Quando dá medo",
+            "Confio no agente"
+          ],
+          "ja": [
+            "毎回",
+            "マージ前",
+            "不安なとき",
+            "エージェントを信じる"
+          ]
         }
       },
       {
@@ -45,6 +207,60 @@
         "title": {
           "en": "Review & release",
           "ru": "Ревью и релиз"
+        },
+        "question": {
+          "en": "How does agent code get reviewed and shipped?",
+          "ru": "Как код агента проходит ревью и уходит в релиз?",
+          "zh": "agent 写的代码怎么评审、怎么发布？",
+          "es": "¿Cómo se revisa y se publica el código del agente?",
+          "pt": "Como o código do agente é revisado e vai para release?",
+          "ja": "エージェントのコードはどうレビューされ、リリースされますか？"
+        },
+        "short": {
+          "en": "Review",
+          "ru": "Ревью",
+          "zh": "评审",
+          "es": "Revisión",
+          "pt": "Revisão",
+          "ja": "レビュー"
+        },
+        "tierLabels": {
+          "en": [
+            "Mandatory",
+            "For what matters",
+            "Box-ticking",
+            "Unnecessary"
+          ],
+          "ru": [
+            "Обязательно",
+            "Для важного",
+            "Для галочки",
+            "Лишнее"
+          ],
+          "zh": [
+            "必须的",
+            "重要的才做",
+            "走过场",
+            "多余"
+          ],
+          "es": [
+            "Obligatorio",
+            "Para lo importante",
+            "Por cumplir",
+            "Innecesario"
+          ],
+          "pt": [
+            "Obrigatório",
+            "Para o importante",
+            "Só para constar",
+            "Desnecessário"
+          ],
+          "ja": [
+            "必須",
+            "重要なものだけ",
+            "形だけ",
+            "不要"
+          ]
         }
       },
       {
@@ -69,6 +285,60 @@
         "title": {
           "en": "Prompts and models",
           "ru": "Промпты и модели"
+        },
+        "question": {
+          "en": "How do you prompt and pick models?",
+          "ru": "Как вы пишете промпты и выбираете модели?",
+          "zh": "你怎么写提示词、怎么选模型？",
+          "es": "¿Cómo escribes prompts y eliges modelos?",
+          "pt": "Como você escreve prompts e escolhe modelos?",
+          "ja": "プロンプトをどう書き、モデルをどう選びますか？"
+        },
+        "short": {
+          "en": "Prompts & models",
+          "ru": "Промпты и модели",
+          "zh": "提示词与模型",
+          "es": "Prompts y modelos",
+          "pt": "Prompts e modelos",
+          "ja": "プロンプトとモデル"
+        },
+        "tierLabels": {
+          "en": [
+            "Every prompt",
+            "When stuck",
+            "Placebo",
+            "Superstition"
+          ],
+          "ru": [
+            "Каждый промпт",
+            "Когда застрял",
+            "Плацебо",
+            "Суеверие"
+          ],
+          "zh": [
+            "每个提示词",
+            "卡住时",
+            "安慰剂",
+            "迷信"
+          ],
+          "es": [
+            "En cada prompt",
+            "Cuando me atasco",
+            "Placebo",
+            "Superstición"
+          ],
+          "pt": [
+            "Em todo prompt",
+            "Quando travo",
+            "Placebo",
+            "Superstição"
+          ],
+          "ja": [
+            "毎回のプロンプトで",
+            "行き詰まったとき",
+            "プラセボ",
+            "迷信"
+          ]
         }
       },
       {
@@ -77,6 +347,60 @@
         "title": {
           "en": "Agent instructions",
           "ru": "Инструкции для агента"
+        },
+        "question": {
+          "en": "What do you tell the agent up front?",
+          "ru": "Что вы говорите агенту заранее?",
+          "zh": "你事先会告诉 agent 什么？",
+          "es": "¿Qué le dices al agente de antemano?",
+          "pt": "O que você diz ao agente de antemão?",
+          "ja": "エージェントに前もって何を伝えますか？"
+        },
+        "short": {
+          "en": "Instructions",
+          "ru": "Инструкции",
+          "zh": "指令",
+          "es": "Instrucciones",
+          "pt": "Instruções",
+          "ja": "指示"
+        },
+        "tierLabels": {
+          "en": [
+            "In every repo",
+            "In big projects",
+            "Agent ignores it anyway",
+            "Wasted tokens"
+          ],
+          "ru": [
+            "В каждом репо",
+            "В больших проектах",
+            "Агент всё равно игнорирует",
+            "Пустая трата токенов"
+          ],
+          "zh": [
+            "每个仓库都有",
+            "大项目才用",
+            "反正代理会忽略",
+            "浪费 token"
+          ],
+          "es": [
+            "En cada repo",
+            "En proyectos grandes",
+            "El agente lo ignora",
+            "Tokens tirados"
+          ],
+          "pt": [
+            "Em todo repo",
+            "Em projetos grandes",
+            "O agente ignora",
+            "Tokens jogados fora"
+          ],
+          "ja": [
+            "どのリポジトリにも",
+            "大きなプロジェクトだけ",
+            "どうせ無視される",
+            "トークンの無駄"
+          ]
         }
       },
       {
@@ -85,6 +409,60 @@
         "title": {
           "en": "Maintaining the agent setup",
           "ru": "Поддержка настройки агента"
+        },
+        "question": {
+          "en": "How do you keep your agent setup in shape?",
+          "ru": "Как вы держите настройку агента в порядке?",
+          "zh": "你怎么让 agent 配置保持良好状态？",
+          "es": "¿Cómo mantienes en forma la configuración de tu agente?",
+          "pt": "Como você mantém a configuração do agente em ordem?",
+          "ja": "エージェント環境をどう整えた状態に保ちますか？"
+        },
+        "short": {
+          "en": "Setup upkeep",
+          "ru": "Уход за сетапом",
+          "zh": "配置维护",
+          "es": "Mantenimiento",
+          "pt": "Manutenção",
+          "ja": "環境の保守"
+        },
+        "tierLabels": {
+          "en": [
+            "Every week",
+            "When it breaks",
+            "Someday",
+            "Yak shaving"
+          ],
+          "ru": [
+            "Каждую неделю",
+            "Когда сломалось",
+            "Когда-нибудь",
+            "Настройка ради настройки"
+          ],
+          "zh": [
+            "每周",
+            "坏了再说",
+            "总有一天",
+            "为折腾而折腾"
+          ],
+          "es": [
+            "Cada semana",
+            "Cuando se rompe",
+            "Algún día",
+            "Afinar por afinar"
+          ],
+          "pt": [
+            "Toda semana",
+            "Quando quebra",
+            "Algum dia",
+            "Ajuste por ajuste"
+          ],
+          "ja": [
+            "毎週",
+            "壊れたら",
+            "いつか",
+            "設定のための設定"
+          ]
         }
       },
       {
@@ -93,6 +471,60 @@
         "title": {
           "ru": "Контекст и память",
           "en": "Context and memory"
+        },
+        "question": {
+          "en": "How do you give the agent context?",
+          "ru": "Как вы даёте агенту контекст?",
+          "zh": "你怎么给 agent 提供上下文？",
+          "es": "¿Cómo le das contexto al agente?",
+          "pt": "Como você dá contexto ao agente?",
+          "ja": "エージェントにコンテキストをどう渡しますか？"
+        },
+        "short": {
+          "en": "Context",
+          "ru": "Контекст",
+          "zh": "上下文",
+          "es": "Contexto",
+          "pt": "Contexto",
+          "ja": "コンテキスト"
+        },
+        "tierLabels": {
+          "en": [
+            "Always",
+            "Per task",
+            "Agent finds it itself",
+            "Clutters context"
+          ],
+          "ru": [
+            "Всегда",
+            "Под задачу",
+            "Агент сам найдёт",
+            "Засоряет контекст"
+          ],
+          "zh": [
+            "总是",
+            "按任务",
+            "代理自己会找",
+            "污染上下文"
+          ],
+          "es": [
+            "Siempre",
+            "Según la tarea",
+            "El agente lo encuentra",
+            "Ensucia el contexto"
+          ],
+          "pt": [
+            "Sempre",
+            "Conforme a tarefa",
+            "O agente acha sozinho",
+            "Polui o contexto"
+          ],
+          "ja": [
+            "いつも",
+            "タスクごとに",
+            "エージェントが自分で探す",
+            "コンテキストを汚す"
+          ]
         }
       },
       {
@@ -101,6 +533,60 @@
         "title": {
           "en": "Parallel work",
           "ru": "Параллельная работа"
+        },
+        "question": {
+          "en": "How many agents do you run at once?",
+          "ru": "Сколько агентов вы запускаете одновременно?",
+          "zh": "你同时运行几个 agent？",
+          "es": "¿Cuántos agentes ejecutas a la vez?",
+          "pt": "Quantos agentes você roda ao mesmo tempo?",
+          "ja": "エージェントを同時にいくつ動かしますか？"
+        },
+        "short": {
+          "en": "Parallel work",
+          "ru": "Параллельная работа",
+          "zh": "并行工作",
+          "es": "Trabajo en paralelo",
+          "pt": "Trabalho em paralelo",
+          "ja": "並列作業"
+        },
+        "tierLabels": {
+          "en": [
+            "My default",
+            "When rushing",
+            "Tried, got lost",
+            "One agent, one me"
+          ],
+          "ru": [
+            "Мой режим",
+            "Когда горит",
+            "Пробовал, запутался",
+            "Один агент, один я"
+          ],
+          "zh": [
+            "我的常态",
+            "赶工时",
+            "试过，乱了",
+            "一个代理一个我"
+          ],
+          "es": [
+            "Mi modo normal",
+            "Cuando hay prisa",
+            "Probé y me perdí",
+            "Un agente, un yo"
+          ],
+          "pt": [
+            "Meu padrão",
+            "Quando aperta",
+            "Testei, me perdi",
+            "Um agente, um eu"
+          ],
+          "ja": [
+            "いつものやり方",
+            "急ぎのとき",
+            "試して混乱した",
+            "エージェント1つに自分1人"
+          ]
         }
       },
       {
@@ -109,6 +595,60 @@
         "title": {
           "en": "Unattended runs",
           "ru": "Запуски без присмотра"
+        },
+        "question": {
+          "en": "What do agents do while you are away?",
+          "ru": "Что делают агенты, пока вас нет?",
+          "zh": "你不在的时候，agent 在做什么？",
+          "es": "¿Qué hacen los agentes mientras no estás?",
+          "pt": "O que os agentes fazem enquanto você está fora?",
+          "ja": "あなたがいない間、エージェントは何をしていますか？"
+        },
+        "short": {
+          "en": "Unattended runs",
+          "ru": "Без присмотра",
+          "zh": "无人值守",
+          "es": "Sin supervisión",
+          "pt": "Sem supervisão",
+          "ja": "無人実行"
+        },
+        "tierLabels": {
+          "en": [
+            "Every night",
+            "Sometimes",
+            "Want to, but scared",
+            "No way"
+          ],
+          "ru": [
+            "Каждую ночь",
+            "Иногда",
+            "Хочу, но страшно",
+            "Ни за что"
+          ],
+          "zh": [
+            "每晚",
+            "有时",
+            "想，但不敢",
+            "绝不"
+          ],
+          "es": [
+            "Cada noche",
+            "A veces",
+            "Quiero, pero da miedo",
+            "Ni loco"
+          ],
+          "pt": [
+            "Toda noite",
+            "Às vezes",
+            "Quero, mas dá medo",
+            "Nem pensar"
+          ],
+          "ja": [
+            "毎晩",
+            "ときどき",
+            "したいが怖い",
+            "ありえない"
+          ]
         }
       },
       {
@@ -117,6 +657,60 @@
         "title": {
           "en": "Steering the agent",
           "ru": "Управление агентом"
+        },
+        "question": {
+          "en": "How do you steer an agent mid-task?",
+          "ru": "Как вы направляете агента по ходу работы?",
+          "zh": "任务进行中你怎么引导 agent？",
+          "es": "¿Cómo diriges a un agente a mitad de la tarea?",
+          "pt": "Como você conduz um agente no meio da tarefa?",
+          "ja": "作業の途中でエージェントをどう舵取りしますか？"
+        },
+        "short": {
+          "en": "Steering",
+          "ru": "Управление",
+          "zh": "引导",
+          "es": "Dirección",
+          "pt": "Condução",
+          "ja": "舵取り"
+        },
+        "tierLabels": {
+          "en": [
+            "On reflex",
+            "When it drifts",
+            "Catch it too late",
+            "Let it finish"
+          ],
+          "ru": [
+            "На автомате",
+            "Когда поехало не туда",
+            "Спохватываюсь поздно",
+            "Пусть доделает"
+          ],
+          "zh": [
+            "条件反射",
+            "跑偏时",
+            "发现太晚",
+            "让它做完"
+          ],
+          "es": [
+            "Por reflejo",
+            "Cuando se desvía",
+            "Me doy cuenta tarde",
+            "Que termine"
+          ],
+          "pt": [
+            "No automático",
+            "Quando desvia",
+            "Percebo tarde",
+            "Deixo terminar"
+          ],
+          "ja": [
+            "反射的に",
+            "脱線したら",
+            "気づくのが遅い",
+            "最後までやらせる"
+          ]
         }
       },
       {
@@ -125,6 +719,60 @@
         "title": {
           "en": "Staying hands-on",
           "ru": "Своими руками"
+        },
+        "question": {
+          "en": "How do you keep your own skills sharp?",
+          "ru": "Как вы сохраняете собственные навыки?",
+          "zh": "你怎么保持自己的技能不生疏？",
+          "es": "¿Cómo mantienes afiladas tus propias habilidades?",
+          "pt": "Como você mantém suas próprias habilidades afiadas?",
+          "ja": "自分のスキルをどう磨き続けていますか？"
+        },
+        "short": {
+          "en": "Hands-on",
+          "ru": "Своими руками",
+          "zh": "亲自动手",
+          "es": "Manos a la obra",
+          "pt": "Mão na massa",
+          "ja": "自分の手で"
+        },
+        "tierLabels": {
+          "en": [
+            "Every day",
+            "Now and then",
+            "I should",
+            "Skills are obsolete"
+          ],
+          "ru": [
+            "Каждый день",
+            "Иногда",
+            "Надо бы",
+            "Навыки больше не нужны"
+          ],
+          "zh": [
+            "每天",
+            "偶尔",
+            "应该做",
+            "技能已经过时"
+          ],
+          "es": [
+            "Cada día",
+            "De vez en cuando",
+            "Debería",
+            "Las habilidades sobran"
+          ],
+          "pt": [
+            "Todo dia",
+            "De vez em quando",
+            "Eu deveria",
+            "Habilidade ficou obsoleta"
+          ],
+          "ja": [
+            "毎日",
+            "たまに",
+            "やるべきだが",
+            "スキルはもう不要"
+          ]
         }
       },
       {
@@ -145,6 +793,60 @@
         "title": {
           "en": "Review rules",
           "ru": "Правила ревью"
+        },
+        "question": {
+          "en": "What are your team’s rules for reviewing agent code?",
+          "ru": "Какие у команды правила ревью кода агентов?",
+          "zh": "你的团队评审 agent 代码有哪些规则？",
+          "es": "¿Qué reglas tiene tu equipo para revisar el código de agentes?",
+          "pt": "Quais são as regras da sua equipe para revisar código de agentes?",
+          "ja": "チームには、エージェントのコードをレビューするどんなルールがありますか？"
+        },
+        "short": {
+          "en": "Review rules",
+          "ru": "Правила ревью",
+          "zh": "评审规则",
+          "es": "Reglas de revisión",
+          "pt": "Regras de revisão",
+          "ja": "レビューのルール"
+        },
+        "tierLabels": {
+          "en": [
+            "Team rule",
+            "Want to adopt",
+            "Security theatre",
+            "Slows the team down"
+          ],
+          "ru": [
+            "Правило в команде",
+            "Хотим ввести",
+            "Театр безопасности",
+            "Тормозит команду"
+          ],
+          "zh": [
+            "团队规定",
+            "想引入",
+            "安全表演",
+            "拖慢团队"
+          ],
+          "es": [
+            "Regla del equipo",
+            "Queremos adoptarla",
+            "Teatro de seguridad",
+            "Frena al equipo"
+          ],
+          "pt": [
+            "Regra do time",
+            "Queremos adotar",
+            "Teatro de segurança",
+            "Trava o time"
+          ],
+          "ja": [
+            "チームのルール",
+            "導入したい",
+            "セキュリティ劇場",
+            "チームが遅くなる"
+          ]
         }
       },
       {
@@ -153,6 +855,60 @@
         "title": {
           "en": "Risk and ownership",
           "ru": "Риск и ответственность"
+        },
+        "question": {
+          "en": "Who owns what the agent ships?",
+          "ru": "Кто отвечает за то, что выпустил агент?",
+          "zh": "agent 发布的东西由谁负责？",
+          "es": "¿Quién responde por lo que publica el agente?",
+          "pt": "Quem responde pelo que o agente coloca em produção?",
+          "ja": "エージェントがリリースしたものの責任は誰が持ちますか？"
+        },
+        "short": {
+          "en": "Ownership",
+          "ru": "Ответственность",
+          "zh": "归属",
+          "es": "Responsabilidad",
+          "pt": "Responsabilidade",
+          "ja": "責任"
+        },
+        "tierLabels": {
+          "en": [
+            "We do this",
+            "We should",
+            "Red tape",
+            "Not our scale"
+          ],
+          "ru": [
+            "Так у нас",
+            "Надо бы",
+            "Бюрократия",
+            "Не наш масштаб"
+          ],
+          "zh": [
+            "我们就这样",
+            "应该这样",
+            "官僚主义",
+            "不适合我们的规模"
+          ],
+          "es": [
+            "Así lo hacemos",
+            "Deberíamos",
+            "Burocracia",
+            "No es nuestra escala"
+          ],
+          "pt": [
+            "Fazemos assim",
+            "Deveríamos",
+            "Burocracia",
+            "Não é nossa escala"
+          ],
+          "ja": [
+            "うちはこう",
+            "やるべき",
+            "お役所仕事",
+            "うちの規模ではない"
+          ]
         }
       },
       {
@@ -161,6 +917,60 @@
         "title": {
           "en": "Contributions to open-source projects",
           "ru": "Вклады в открытые проекты"
+        },
+        "question": {
+          "en": "How do you take contributions written by agents?",
+          "ru": "Как вы принимаете вклады, написанные агентами?",
+          "zh": "你怎么对待由 agent 写的贡献？",
+          "es": "¿Cómo aceptas contribuciones escritas por agentes?",
+          "pt": "Como você recebe contribuições escritas por agentes?",
+          "ja": "エージェントが書いたコントリビューションをどう受け入れますか？"
+        },
+        "short": {
+          "en": "Open-source PRs",
+          "ru": "PR в open source",
+          "zh": "开源 PR",
+          "es": "PR de código abierto",
+          "pt": "PRs de código aberto",
+          "ja": "オープンソースの PR"
+        },
+        "tierLabels": {
+          "en": [
+            "Project rule",
+            "Reasonable",
+            "Unenforceable",
+            "Scares people off"
+          ],
+          "ru": [
+            "Правило проекта",
+            "Разумно",
+            "Не проверишь",
+            "Отпугивает людей"
+          ],
+          "zh": [
+            "项目规定",
+            "合理",
+            "无法核查",
+            "把人吓跑"
+          ],
+          "es": [
+            "Regla del proyecto",
+            "Razonable",
+            "Imposible de verificar",
+            "Ahuyenta a la gente"
+          ],
+          "pt": [
+            "Regra do projeto",
+            "Razoável",
+            "Impossível de checar",
+            "Afasta as pessoas"
+          ],
+          "ja": [
+            "プロジェクトのルール",
+            "妥当",
+            "確かめようがない",
+            "人が離れる"
+          ]
         }
       },
       {
@@ -169,6 +979,60 @@
         "title": {
           "en": "Hiring",
           "ru": "Найм"
+        },
+        "question": {
+          "en": "How do you hire when agents write the code?",
+          "ru": "Как вы нанимаете, когда код пишут агенты?",
+          "zh": "代码由 agent 来写时，你怎么招人？",
+          "es": "¿Cómo contratas cuando los agentes escriben el código?",
+          "pt": "Como você contrata quando os agentes escrevem o código?",
+          "ja": "エージェントがコードを書くとき、どう採用しますか？"
+        },
+        "short": {
+          "en": "Hiring",
+          "ru": "Найм",
+          "zh": "招聘",
+          "es": "Contratación",
+          "pt": "Contratação",
+          "ja": "採用"
+        },
+        "tierLabels": {
+          "en": [
+            "How we hire",
+            "Want to try",
+            "Tests nothing",
+            "I'd walk out"
+          ],
+          "ru": [
+            "Так нанимаем",
+            "Хотим попробовать",
+            "Ничего не проверяет",
+            "Ушёл бы с интервью"
+          ],
+          "zh": [
+            "我们这样招人",
+            "想试试",
+            "什么也考不出",
+            "我会离场"
+          ],
+          "es": [
+            "Así contratamos",
+            "Queremos probarlo",
+            "No mide nada",
+            "Me iría de la entrevista"
+          ],
+          "pt": [
+            "Contratamos assim",
+            "Queremos testar",
+            "Não mede nada",
+            "Sairia da entrevista"
+          ],
+          "ja": [
+            "こうやって採用している",
+            "試したい",
+            "何も測れない",
+            "面接を途中で帰る"
+          ]
         }
       }
     ],
@@ -202,7 +1066,61 @@
         ]
       }
     ],
-    "updated": "2026-11-27"
+    "approachesQuestion": {
+      "en": "How much of the code do you hand to agents?",
+      "ru": "Какую часть кода вы отдаёте агентам?",
+      "zh": "你把多少代码交给 agent？",
+      "es": "¿Cuánto del código dejas en manos de agentes?",
+      "pt": "Quanto do código você entrega aos agentes?",
+      "ja": "コードのどれくらいをエージェントに任せますか？"
+    },
+    "approachesShort": {
+      "en": "Approaches",
+      "ru": "Подходы",
+      "zh": "方法",
+      "es": "Enfoques",
+      "pt": "Abordagens",
+      "ja": "アプローチ"
+    },
+    "approachesTierLabels": {
+      "en": [
+        "How I work",
+        "For prototypes",
+        "Hype",
+        "Dangerous"
+      ],
+      "ru": [
+        "Так и работаю",
+        "Для прототипов",
+        "Хайп",
+        "Опасно"
+      ],
+      "zh": [
+        "我就这么干",
+        "做原型用",
+        "炒作",
+        "危险"
+      ],
+      "es": [
+        "Así trabajo",
+        "Para prototipos",
+        "Hype",
+        "Peligroso"
+      ],
+      "pt": [
+        "É assim que trabalho",
+        "Para protótipos",
+        "Hype",
+        "Perigoso"
+      ],
+      "ja": [
+        "これで働いている",
+        "プロトタイプ用",
+        "誇大宣伝",
+        "危険"
+      ]
+    },
+    "updated": "2026-12-13"
   },
   "entries": [
     {
@@ -287,12 +1205,25 @@
           "url": "https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model",
           "published": "2026-07-29",
           "checkedAt": "2026-11-16"
+        },
+        {
+          "n": 6,
+          "role": "why",
+          "quote": "Agents built on the same or similar models tend to make the same mistakes, so a team of them has less independent judgment than a team of people",
+          "quoteLang": "en",
+          "author": "Barrett Lattimer, Derek Chong, Ananjan Nandi et al.",
+          "work": "Agent Management Science: The New Science of Managing Agents",
+          "url": "https://agent-sciences.org/blog/ams/",
+          "published": "2026-12-01",
+          "checkedAt": "2026-12-04"
         }
       ],
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 4,
+      "quoteExplains": true
     },
     {
       "id": "harness-engineering",
@@ -361,7 +1292,9 @@
         "en": "Named by Mitchell Hashimoto",
         "ru": "Название дал Митчелл Хашимото"
       },
-      "group": "agent-setup-upkeep"
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "memory-file",
@@ -430,7 +1363,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "agent-instructions"
+      "group": "agent-instructions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "orchestrator-worker",
@@ -502,7 +1437,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 3,
+      "quoteExplains": true
     },
     {
       "id": "software-factory",
@@ -568,7 +1505,9 @@
         "en": "The name goes back to Bob Bemer's 1968 paper «The economics of program production», where it meant standardized, tool-supported production of software by people",
         "ru": "Название восходит к докладу Боба Бемера «The economics of program production» 1968 года, где так называлось стандартизованное производство софта людьми с общими инструментами"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "vibe-coding",
@@ -614,7 +1553,9 @@
         "ru": "Термин ввёл Андрей Карпаты в посте в X",
         "en": "Coined by Andrej Karpathy in a post on X"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "plan-first-before-coding",
@@ -682,7 +1623,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 3,
+      "quoteExplains": true
     },
     {
       "id": "iterate-on-ai-output-yourself",
@@ -732,7 +1675,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "pivot-when-assistant-struggles",
@@ -782,7 +1727,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "steering"
+      "group": "steering",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "critical-paths-assistant-rest",
@@ -821,7 +1768,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "spec-driven-development-iterate",
@@ -876,7 +1825,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "choose-right-model-for-the-task",
@@ -915,7 +1866,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "prompting"
+      "group": "prompting",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "centralize-assistant-instructions",
@@ -965,7 +1918,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "agent-instructions"
+      "group": "agent-instructions",
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "interrupt-and-redirect-often",
@@ -1015,7 +1970,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "steering"
+      "group": "steering",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "ai-coding-partner",
@@ -1057,7 +2014,9 @@
         "rubber-duck-debugging"
       ],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "learning-oriented-ai-interaction",
@@ -1096,7 +2055,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "build-fast-foolproof-tools",
@@ -1146,7 +2107,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "run-multiple-agents-parallel",
@@ -1222,7 +2185,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 4,
+      "quoteExplains": true
     },
     {
       "id": "run-without-permissions",
@@ -1272,7 +2237,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "async-agent-work",
@@ -1333,7 +2300,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "feature-sessions",
@@ -1434,7 +2403,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 3,
+      "quoteExplains": true
     },
     {
       "id": "smart-model-escalation",
@@ -1473,7 +2444,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "prompting"
+      "group": "prompting",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "choose-boring-stable-libraries",
@@ -1525,7 +2498,9 @@
         "choose-boring-technology"
       ],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "ai-technology-exploration",
@@ -1575,7 +2550,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "prompting"
+      "group": "prompting",
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "brain-first-coding",
@@ -1614,7 +2591,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "prototype-first-development",
@@ -1666,7 +2645,9 @@
         "spike-solution"
       ],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "visual-iteration-technique",
@@ -1705,7 +2686,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "iterative-ui-refinement",
@@ -1755,7 +2738,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "prompting"
+      "group": "prompting",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "offload-tedious-tasks",
@@ -1816,7 +2801,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "steering"
+      "group": "steering",
+      "leadQuote": 3,
+      "quoteExplains": false
     },
     {
       "id": "keep-code-dead-simple",
@@ -1857,7 +2844,9 @@
         "kiss"
       ],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "context-priming",
@@ -1896,7 +2885,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "precise-function-specification",
@@ -1968,7 +2959,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "providing-context-for-unfamiliar-apis",
@@ -2018,7 +3011,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "conservative-dependency-management",
@@ -2068,7 +3063,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "log-everything-for-debugging",
@@ -2118,7 +3115,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "ai-feedback-loops",
@@ -2179,7 +3178,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "comprehensive-testing-mandate",
@@ -2218,7 +3219,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "test-driven-development-ai",
@@ -2270,7 +3273,9 @@
         "tdd"
       ],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "agent-self-review",
@@ -2333,7 +3338,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "critical-code-review-strategy",
@@ -2409,7 +3416,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 3,
+      "quoteExplains": true
     },
     {
       "id": "conversational-code-refinement",
@@ -2459,7 +3468,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "steering"
+      "group": "steering",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "kiss",
@@ -2506,7 +3517,9 @@
         "ru": "Приписывается авиаинженеру Келли Джонсону (Lockheed)",
         "en": "Attributed to aircraft engineer Kelly Johnson (Lockheed)"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "pair-programming",
@@ -2567,7 +3580,9 @@
         "ru": "Стало известно как часть экстремального программирования",
         "en": "Became known as part of Extreme Programming"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "rubber-duck-debugging",
@@ -2617,7 +3632,9 @@
         "ru": "Описан Эндрю Хантом и Дэвидом Томасом в книге «Программист-прагматик»",
         "en": "Described by Andrew Hunt and David Thomas in The Pragmatic Programmer"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "tdd",
@@ -2681,7 +3698,9 @@
         "ru": "Сформулирована Кентом Беком в книге «Test-Driven Development: By Example»",
         "en": "Formulated by Kent Beck in Test-Driven Development: By Example"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "pull-request",
@@ -2734,7 +3753,9 @@
         "ru": "Введён GitHub",
         "en": "Introduced by GitHub"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "choose-boring-technology",
@@ -2793,7 +3814,9 @@
         "en": "Set out by Dan McKinley in «Choose Boring Technology»",
         "ru": "Изложил Дэн Маккинли в посте «Choose Boring Technology»"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "plan-and-progress-file",
@@ -2854,7 +3877,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "scheduled-background-agents",
@@ -2941,7 +3966,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "session-log-review",
@@ -3004,7 +4031,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-setup-upkeep"
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-review-on-every-pull-request",
@@ -3067,7 +4096,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-review"
+      "group": "team-review",
+      "leadQuote": 3,
+      "quoteExplains": true
     },
     {
       "id": "browser-verification-by-agent",
@@ -3106,7 +4137,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "disposable-agent-machine",
@@ -3167,7 +4200,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "cli-instead-of-mcp",
@@ -3239,7 +4274,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "cli-help-tuned-by-agent-runs",
@@ -3281,7 +4318,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "instruction-file-evals",
@@ -3303,7 +4342,9 @@
       },
       "firstAppeared": null,
       "coinedHere": false,
-      "seeAlso": [],
+      "seeAlso": [
+        "self-improving-harness"
+      ],
       "rootsIn": [],
       "sources": [
         {
@@ -3316,11 +4357,24 @@
           "url": "https://www.datadoghq.com/blog/ai-development-golden-paths/",
           "published": "2026-09-09",
           "checkedAt": "2026-11-15"
+        },
+        {
+          "n": 2,
+          "role": "why",
+          "quote": "Upon re-evaluation, only 22% of these edits retained an advantage of at least one standard error over their parents, while 71% fell within one standard error and 7% performed worse by more than one standard error.",
+          "quoteLang": "en",
+          "author": "Barrett Lattimer, Derek Chong, Ananjan Nandi et al.",
+          "work": "Agent Management Science: The New Science of Managing Agents",
+          "url": "https://agent-sciences.org/blog/ams/",
+          "published": "2026-12-01",
+          "checkedAt": "2026-12-04"
         }
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-setup-upkeep"
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "instruction-file-load-check",
@@ -3370,7 +4424,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-setup-upkeep"
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "repeated-prompt-to-command",
@@ -3409,7 +4465,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-instructions"
+      "group": "agent-instructions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "repository-as-system-of-record",
@@ -3472,7 +4530,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "context-compaction",
@@ -3511,7 +4571,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "parallel-attempts",
@@ -3563,7 +4625,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "worktree-bootable-app",
@@ -3613,7 +4677,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-security-review",
@@ -3652,7 +4718,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "vertical-slices-for-agents",
@@ -3704,7 +4772,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-use-disclosure",
@@ -3754,7 +4824,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-contributions"
+      "group": "team-contributions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "contributor-reviews-generated-code",
@@ -3793,7 +4865,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-contributions"
+      "group": "team-contributions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "own-words-in-review",
@@ -3843,7 +4917,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-contributions"
+      "group": "team-contributions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "approved-agents-in-project-spaces",
@@ -3893,7 +4969,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-contributions"
+      "group": "team-contributions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "extractive-contribution-handling",
@@ -3943,7 +5021,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-contributions"
+      "group": "team-contributions",
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "generated-contribution-ban",
@@ -3993,7 +5073,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-contributions"
+      "group": "team-contributions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "analyze-not-create",
@@ -4043,7 +5125,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-contributions"
+      "group": "team-contributions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-configuration-ownership",
@@ -4082,7 +5166,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-ownership"
+      "group": "team-ownership",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-delivery-metrics",
@@ -4121,7 +5207,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-ownership"
+      "group": "team-ownership",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "extra-approval-for-agent-prs",
@@ -4173,7 +5261,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-review"
+      "group": "team-review",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "unassisted-practice",
@@ -4212,7 +5302,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "interview-build-session",
@@ -4262,7 +5354,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-hiring"
+      "group": "team-hiring",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "interview-agent-direction",
@@ -4323,7 +5417,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-hiring"
+      "group": "team-hiring",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "interview-own-tools",
@@ -4384,7 +5480,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-hiring"
+      "group": "team-hiring",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "interview-draft-review",
@@ -4423,7 +5521,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-hiring"
+      "group": "team-hiring",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "interview-without-agents",
@@ -4484,7 +5584,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-hiring"
+      "group": "team-hiring",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-setup-audit",
@@ -4523,7 +5625,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-setup-upkeep"
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "tests-as-data-files",
@@ -4562,7 +5666,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "mutation-testing-of-agent-written-tests",
@@ -4614,7 +5720,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "tests-protected-from-agent-edits",
@@ -4675,7 +5783,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "intent-review",
@@ -4719,7 +5829,9 @@
         "en": "Named by Vinay Perneti and Emma Webb (Augment Code)",
         "ru": "Название дали Винай Пернети и Эмма Уэбб (Augment Code)"
       },
-      "group": "team-review"
+      "group": "team-review",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "knowledge-base-from-project-history",
@@ -4758,7 +5870,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "smallest-scope-agent-controls",
@@ -4799,7 +5913,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-instructions"
+      "group": "agent-instructions",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "voluntary-review-of-model-prs",
@@ -4838,7 +5954,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-review"
+      "group": "team-review",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "ratcheted-benchmarks",
@@ -4888,7 +6006,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "benchmark-hill-climbing",
@@ -4949,7 +6069,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 3,
+      "quoteExplains": false
     },
     {
       "id": "voted-review-findings",
@@ -4999,7 +6121,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "every-review-finding-answered",
@@ -5060,7 +6184,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-review"
+      "group": "team-review",
+      "leadQuote": 3,
+      "quoteExplains": true
     },
     {
       "id": "prompter-as-reviewer",
@@ -5112,7 +6238,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-review"
+      "group": "team-review",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "approval-per-commit",
@@ -5162,7 +6290,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-review"
+      "group": "team-review",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "untrusted-content-quarantine",
@@ -5212,7 +6342,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-task-claiming",
@@ -5262,7 +6394,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "agent-loop",
@@ -5332,7 +6466,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "agent-readable-test-output",
@@ -5382,7 +6518,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "known-good-oracle",
@@ -5432,7 +6570,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "one-verifier-per-rule",
@@ -5482,7 +6622,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "disjoint-evidence-hypotheses",
@@ -5521,7 +6663,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "html-output",
@@ -5582,7 +6726,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "steering"
+      "group": "steering",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "throwaway-editor-with-export",
@@ -5621,7 +6767,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "spec-walkthrough-with-reviewer",
@@ -5660,7 +6808,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "shared-experiment-log",
@@ -5699,7 +6849,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "agent-gated-feature-flags",
@@ -5751,7 +6903,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "named-owner-per-agent-thread",
@@ -5790,7 +6944,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "team-ownership"
+      "group": "team-ownership",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "self-contained-task-with-proof",
@@ -5840,7 +6996,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "encourage-bolder-attempts",
@@ -5890,7 +7048,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "prompting"
+      "group": "prompting",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "gotchas-in-instructions",
@@ -5940,7 +7100,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-instructions"
+      "group": "agent-instructions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "progressive-disclosure",
@@ -5990,7 +7152,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-instructions"
+      "group": "agent-instructions",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "prune-constraints-after-model-upgrade",
@@ -6029,7 +7193,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "agent-setup-upkeep"
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "code-slice-explainer",
@@ -6068,7 +7234,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "lookups-on-smaller-subagents",
@@ -6118,7 +7286,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "prompting"
+      "group": "prompting",
+      "leadQuote": 2,
+      "quoteExplains": true
     },
     {
       "id": "trace-driven-performance-fixes",
@@ -6168,7 +7338,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "read-only-database-for-agent",
@@ -6207,7 +7379,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "before-and-after-reproduction",
@@ -6257,7 +7431,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "warm-agent-environment-pool",
@@ -6307,7 +7483,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "observable-long-running-commands",
@@ -6346,7 +7524,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "unattended-runs"
+      "group": "unattended-runs",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "source-traceability",
@@ -6385,7 +7565,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "confidence-markers-on-extracted-facts",
@@ -6435,7 +7617,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "retrospective",
@@ -6480,7 +7664,9 @@
       "seededFrom": "pre-llm",
       "opposites": [],
       "origin": null,
-      "group": "agent-setup-upkeep"
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "architecture-decision-records",
@@ -6528,7 +7714,9 @@
         "en": "Proposed by Michael Nygard in 2011 (per Edy Silva, Codeminer42).",
         "ru": "Предложены Майклом Найгардом в 2011 году (по Эди Силве, Codeminer42)."
       },
-      "group": "context-memory"
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "n-version-programming",
@@ -6576,7 +7764,9 @@
         "en": "Proposed by Liming Chen and Algirdas Avizienis in 1978 (per Ron, Baudry and Monperrus).",
         "ru": "Предложено Лимином Чэнем и Альгирдасом Авиженисом в 1978 году (по Рону, Бодри и Монперрюсу)."
       },
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "tracer-bullets",
@@ -6635,7 +7825,9 @@
         "en": "From The Pragmatic Programmer (per Matt Pocock).",
         "ru": "Из книги The Pragmatic Programmer (по Мэтту Пококу)."
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "mutation-testing",
@@ -6675,7 +7867,9 @@
       "seededFrom": "pre-llm",
       "opposites": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "code-walkthrough",
@@ -6734,7 +7928,9 @@
         "en": "Described as the «structured walk-through» in an IBM overview of programming technologies (earliest source found)",
         "ru": "Описан как «structured walk-through» в обзоре IBM о технологиях программирования (самый ранний найденный источник)"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "linters-over-documentation",
@@ -6782,7 +7978,9 @@
         "en": "The checker lint was described by S. C. Johnson at Bell Laboratories",
         "ru": "Программу проверки lint описал С. Джонсон в Bell Laboratories"
       },
-      "group": "agent-instructions"
+      "group": "agent-instructions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "feature-flags",
@@ -6846,7 +8044,9 @@
         "en": "Described by Ross Harmes on the Flickr engineering blog (earliest source found)",
         "ru": "Описаны Россом Хармсом в инженерном блоге Flickr (самый ранний найденный источник)"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "alert-first-investigation-by-agent",
@@ -6896,7 +8096,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "alert-triage-agent-chain",
@@ -6935,7 +8137,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "risk-based-review",
@@ -6998,7 +8202,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "team-ownership"
+      "group": "team-ownership",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "ci-workflow-files-high-risk",
@@ -7037,7 +8243,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "team-ownership"
+      "group": "team-ownership",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "track-record-before-unreviewed-landing",
@@ -7087,7 +8295,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "team-ownership"
+      "group": "team-ownership",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "ci-rounds-cap",
@@ -7126,7 +8336,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "unread-throwaway-code",
@@ -7165,7 +8377,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "steering"
+      "group": "steering",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "codebase-audit-with-agent",
@@ -7204,7 +8418,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "retyping-agent-code-by-hand",
@@ -7243,7 +8459,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "human"
+      "group": "human",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "parallel-thread-ceiling",
@@ -7293,7 +8511,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "sessions"
+      "group": "sessions",
+      "leadQuote": 1,
+      "quoteExplains": true
     },
     {
       "id": "take-home-session-transcripts",
@@ -7332,7 +8552,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "team-hiring"
+      "group": "team-hiring",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "take-home-for-work-with-agents",
@@ -7382,7 +8604,9 @@
       "opposites": [],
       "rootsIn": [],
       "origin": null,
-      "group": "team-hiring"
+      "group": "team-hiring",
+      "leadQuote": 1,
+      "quoteExplains": false
     },
     {
       "id": "evals-on-own-tasks",
@@ -7456,7 +8680,9 @@
       ],
       "opposites": [],
       "origin": null,
-      "group": "prompting"
+      "group": "prompting",
+      "leadQuote": 2,
+      "quoteExplains": false
     },
     {
       "id": "spike-solution",
@@ -7512,7 +8738,421 @@
         "en": "Named by Kent Beck, as Ward Cunningham tells it on the C2 wiki",
         "ru": "Название дал Кент Бек, как рассказывает Уорд Каннингем на вики C2"
       },
-      "group": null
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": false
+    },
+    {
+      "id": "grilling",
+      "stages": [
+        "req-plan"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Grilling",
+        "ru": "Допрос о плане"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "Before acting on a plan, the agent interviews the developer about it to resolve what is ambiguous. [1]",
+        "ru": "Прежде чем действовать по плану, агент расспрашивает о нём разработчика, чтобы снять неясности. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "Grilling is a technique in which a coding agent interviews you about a plan before acting to resolve potential areas of ambiguity.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Grilling",
+          "url": "https://www.thoughtworks.com/radar/techniques/grilling",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "agent-pipeline-responsibility",
+      "stages": [
+        "code-review"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Agent pipeline responsibility",
+        "ru": "Ответственность агента за сборку"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "The agent reads the build status and logs through its tools and helps fix failures, and pre-push and server-side gates stop it from pushing broken changes. [1]",
+        "ru": "Агент видит статус и логи сборки через свои инструменты и помогает чинить сбои, а проверки перед push и на сервере не дают ему отправить сломанные изменения. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "Expose pipeline status and logs through the agent's tools so it can see what went wrong and help fix it. Enforce important rules mechanically with pre-push and server-side gates to prevent agents from pushing broken changes.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Agent pipeline responsibility",
+          "url": "https://www.thoughtworks.com/radar/techniques/agent-pipeline-responsibility",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "semantic-review-of-agent-edited-prose",
+      "stages": [
+        "code-review"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Semantic review of agent-edited prose",
+        "ru": "Смысловое ревью текстов, правленных агентом"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "When an agent edits a document, a model reports what changed in meaning, such as facts, conflicts, acceptance criteria and scope, on top of the text diff. [1]",
+        "ru": "Когда агент правит документ, модель поверх текстового диффа сообщает, что изменилось по смыслу: факты, противоречия, критерии приёмки, объём работ. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "Semantic review of AI-edited prose adds a layer on top of the text diff: an LLM analyzes changes in meaning, such as altered facts, conflicting statements, redefined acceptance criteria and changes in scope.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Semantic review of AI-edited prose",
+          "url": "https://www.thoughtworks.com/radar/techniques/semantic-review-of-ai-edited-prose",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "reviewable-lint-exceptions",
+      "stages": [
+        "test-qa"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Reviewable exceptions to lint rules",
+        "ru": "Исключения из правил линтера на ревью"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "The lint message allows the agent to raise a threshold slightly when it finds a refactoring unnecessary or impossible in a particular case. [1]",
+        "ru": "Сообщение линтера разрешает агенту немного поднять порог, если он считает рефакторинг в конкретном случае ненужным или невозможным. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "For thresholds, like the maximum number of lines, or the maximum allowed cyclomatic complexity, I told the agent in the lint message that it may slightly increase the thresholds if it thinks that a refactoring is unnecessary or impossible in a particular case.",
+          "quoteLang": "en",
+          "author": "Birgitta Böckeler",
+          "work": "Maintainability sensors for coding agents",
+          "url": "https://martinfowler.com/articles/sensors-for-coding-agents.html",
+          "published": "2026-05-27",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": null,
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "generated-glossary",
+      "stages": [
+        "general"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Generated glossary",
+        "ru": "Сгенерированный глоссарий"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "The agent produces a glossary of specialised vocabulary, with alternative definitions and their contexts where a term is used in different ways. [1]",
+        "ru": "Агент составляет глоссарий специальных терминов, а там, где термин употребляют по-разному, даёт разные определения и их контекст. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "Once we have a list of specialized vocabulary we can ask the agent to produce a glossary, with definitions for each term. Some terms may be used in different ways, in which case the LLM should provide alternative definitions, with a note as to what context the differences appear in.",
+          "quoteLang": "en",
+          "author": "Martin Fowler",
+          "work": "Generated Glossary",
+          "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
+          "published": "2026-11-12",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "context-profiling",
+      "stages": [
+        "general"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Context profiling",
+        "ru": "Профилирование контекста"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "Before optimising, developers analyse where the tokens of their agent sessions go, for example file reads or tool calls. [1]",
+        "ru": "Прежде чем оптимизировать, разработчики смотрят, на что уходят токены в сессиях агента: например, на чтение файлов или вызовы инструментов. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "Context profiling means analyzing where your token spend is going (for example, are tokens being spent on file reads or MCP tool calls?). Intuition is a poor guide to identifying which optimizations are worthwhile, especially when you factor in caching, model tiers and promotional pricing.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Context profiling",
+          "url": "https://www.thoughtworks.com/radar/techniques/context-profiling",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "graph-grounded-codebase-reasoning",
+      "stages": [
+        "general"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Graph-grounded codebase reasoning",
+        "ru": "Граф кодовой базы как контекст"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "Code, documentation and their relationships are represented as a graph, and the agent retrieves the relevant part of it as context. [1]",
+        "ru": "Код, документация и связи между ними представлены графом, и агент берёт из него нужную часть как контекст. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "Graph-grounded codebase reasoning addresses this by representing code, documentation and relationships as a structured graph, allowing agents to retrieve relevant subgraphs as context.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Graph-grounded codebase reasoning",
+          "url": "https://www.thoughtworks.com/radar/techniques/graph-grounded-codebase-reasoning",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": "context-memory",
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "agent-suggestion-box",
+      "stages": [
+        "general"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Agent suggestion box",
+        "ru": "Ящик предложений для агента"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "A running agent has a place to report the problems it meets, such as a bug in a tool or a missing dependency. [1]",
+        "ru": "У работающего агента есть место, куда он сообщает о проблемах: об ошибке в инструменте или о недостающей зависимости. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "An agent suggestion box gives a running agent somewhere to report the problems it encounters, such as a bug in a tool or a dependency missing from its environment.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Agent suggestion box",
+          "url": "https://www.thoughtworks.com/radar/techniques/agent-suggestion-box",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "self-improving-harness",
+      "stages": [
+        "general"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Self-improving harness",
+        "ru": "Самоулучшающаяся обвязка"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "Agents analyse execution traces and evaluation feedback and propose or make improvements to the prompts, skills, tools and workflows around the model. [1]",
+        "ru": "Агенты разбирают трассы выполнения и результаты оценок и предлагают или вносят улучшения в промпты, навыки, инструменты и процессы вокруг модели. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [
+        "instruction-file-evals"
+      ],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "A self-improving harness uses agents to analyze execution traces and evaluation feedback, then propose or implement improvements to the system surrounding the model, including prompts, context strategies, workflows, skills, tools, memory and middleware.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Self-improving harness",
+          "url": "https://www.thoughtworks.com/radar/techniques/self-improving-harness",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": "agent-setup-upkeep",
+      "leadQuote": 1,
+      "quoteExplains": true
+    },
+    {
+      "id": "unattended-overnight-builds",
+      "stages": [
+        "general"
+      ],
+      "kind": "practice",
+      "title": {
+        "en": "Unattended overnight agentic builds",
+        "ru": "Ночная работа агента без присмотра"
+      },
+      "aliases": {
+        "en": [],
+        "ru": []
+      },
+      "definition": {
+        "en": "The team gives an agent a feature-sized piece of work when it leaves for the evening and reviews the result the next morning. [1]",
+        "ru": "Уходя вечером, команда отдаёт агенту работу размером с фичу, а утром проверяет результат. [1]"
+      },
+      "firstAppeared": null,
+      "coinedHere": false,
+      "seeAlso": [],
+      "sources": [
+        {
+          "n": 1,
+          "role": "support",
+          "quote": "Unattended overnight agentic builds refers to the practice of giving a coding agent a feature-sized piece of work when the team leaves for the evening and reviewing what it produced the next morning.",
+          "quoteLang": "en",
+          "author": "Thoughtworks",
+          "work": "Technology Radar, November 2026: Unattended overnight agentic builds",
+          "url": "https://www.thoughtworks.com/radar/techniques/unattended-overnight-agentic-builds",
+          "published": "2026-11-04",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "opposites": [],
+      "rootsIn": [],
+      "origin": null,
+      "group": "unattended-runs",
+      "leadQuote": 1,
+      "quoteExplains": true
     }
   ]
 }
